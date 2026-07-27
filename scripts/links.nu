@@ -77,12 +77,10 @@ def getRelativePath [fromFile: string, toFile: string] {
 }
 
 mut edits = false;
-print $deadLinkFiles
+# print $deadLinkFiles
 for deadLinkFile in ($deadLinkFiles | columns) {
     let deadLinks = $deadLinkFiles | get $deadLinkFile
-    # print ""
-    # print $deadLinkFile
-    # print $deadLinks
+    print "" $deadLinkFile ($deadLinks | table)
     mut addNewLine = not ($file2hasDefinition | get $deadLinkFile)
     for deadLink in $deadLinks {
         let title = $deadLink | str substring 1..-2
@@ -111,7 +109,7 @@ for file in ($file2Definition | columns) {
     }
     print $file
     for definition in $definitions {
-        print $definition.attrs
+        # print $definition.attrs
         if $definition.attrs.label in $title2file {
             let file2 = ($title2file | get $definition.attrs.label)
             # print 'files: ' $file $file2
