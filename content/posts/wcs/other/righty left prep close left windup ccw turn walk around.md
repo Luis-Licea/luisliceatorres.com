@@ -1,7 +1,6 @@
 ---
 title: "righty left prep close left windup ccw turn walk around"
 date: 2026-07-24T00:36:12-05:00
-draft: true
 description: ""
 ---
 

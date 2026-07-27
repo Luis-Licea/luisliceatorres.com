@@ -1,0 +1,7 @@
+---
+title: "cw"
+date: 2026-07-27T01:31:39-05:00
+description: ""
+---
+
+Clockwise (abbreviation)
