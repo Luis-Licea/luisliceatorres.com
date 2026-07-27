@@ -63,7 +63,7 @@ for file in $files {
         if ($links | is-empty) {
             continue;
         }
-        $deadLinkFiles = ($deadLinkFiles | upsert $file $links)
+        $deadLinkFiles = ($deadLinkFiles | upsert $file ($links | uniq))
     } catch {|error|
         print $file
         print (open --raw $file)
