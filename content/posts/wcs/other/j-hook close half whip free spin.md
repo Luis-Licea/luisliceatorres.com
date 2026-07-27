@@ -28,3 +28,10 @@ Next pattern:
 
 - [righty whip neck wrap outside wrist clip down-out over down]
 - [righty left prep neck wrap pop unwrap down-out over down]
+
+[j-hook]: ../preps/j-hook.md
+[free spin]: ../left-side-pass/free-spin.md
+[open]: ../position/open.md
+[righty]: ../handhold/righty.md
+[righty whip nek wrap outside wrist clip down-out over down]: ../whip/handshake%20whip%20neck-wrap%20outside%20wrist%20clip%20weirdver%20down.md
+[righty whip neck wrap outside wrist clip down-out over down]: ../whip/handshake%20whip%20neck-wrap%20outside%20wrist%20clip%20weird%20over%20down.md

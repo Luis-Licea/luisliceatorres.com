@@ -24,3 +24,13 @@ description: ""
 Next pattern:
 
 - [j-hook close half whip right windup free spin]
+
+[open]: ../position/open.md
+[left prep]: ../preps/left%20prep.md
+[righty]: ../handhold/righty.md
+[left]: ../handhold/left.md
+[left]: ../handhold/left.md
+[open]: ../position/open.md
+[left]: ../handhold/left.md
+[j-hook-close-half-whp-right-windup-free-spin]: j-hook%20close%20half%20whip%20free%20spin.md
+[j-hook close half whip right windup free spin]: j-hook%20close%20half%20whip%20free%20spin.md

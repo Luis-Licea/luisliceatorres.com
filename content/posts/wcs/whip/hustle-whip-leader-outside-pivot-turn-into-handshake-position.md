@@ -15,3 +15,5 @@ A pattern that Howard Rodriguez taught me.
 - On 7&8 do another 0.5 turns (steps 2 and 3 and another 2 in a salsa right turn) as her right hand slides down your right shoulder and hand into a {{% a "righty" %}} position looking at 9 o'clock.
 
 A good pattern to do after this one is a {{% a "trusty left-side pass" %}}.
+
+[right shoulder]: ../position/right-shoulder.md

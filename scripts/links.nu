@@ -10,6 +10,7 @@ let files = git ls-files -z 'content/posts/wcs/*.md' | split row (char nul) | dr
 mut file2title = {}
 mut title2file = {}
 mut file2hasDefinition = {}
+mut file2Definition = {}
 for file in $files {
     # print $file
     let entries = open $file
@@ -21,21 +22,8 @@ for file in $files {
     $file2title = ($file2title | upsert $file $title)
     $title2file = ($title2file | upsert $title $file)
     $file2hasDefinition = ($file2hasDefinition | upsert $file ($entries | where type == definition or type == footnote | is-not-empty))
+    $file2Definition = ($file2Definition | upsert $file ($entries | where type == definition))
 }
-
-# def checkMatter [file: string] {
-#     let matter = open $file | get 0.attrs.value | from yaml
-#     let hasTitle = $matter.title | is-not-empty
-#     let hasDate = $matter.date | is-not-empty
-#     let hasTags = $matter.tags | is-not-empty
-#     let hasCategories = $matter.tags | is-not-empty
-#     # let hasRhythm = $matter.params?.rhythm | is-not-empty
-#     if not $hasTitle or not $hasDate or not $hasTags or not $hasCategories {
-#         error make {
-#             msg: $file
-#         }
-#     }
-# }
 
 # Check that if post titles appear in other posts.
 # Cross-link urls found in all posts, for example sugar-push-to-closed -> and closed -> sugar-push-to-closed.
@@ -85,6 +73,11 @@ for file in $files {
         exit 1
     }
 }
+def getRelativePath [fromFile: string, toFile: string] {
+    mut path = realpath $fromFile --relative-to (dirname $toFile)
+    $path = $path | str replace --all ' ' '%20'
+    return $path
+}
 
 print $deadLinkFiles
 for deadLinkFile in ($deadLinkFiles | columns) {
@@ -102,10 +95,11 @@ for deadLinkFile in ($deadLinkFiles | columns) {
         let file = $title2file | get $title
         # print $deadLinkFile
         # let path = $deadLinkFile | path relative-to $file
-        mut path = realpath $file --relative-to (dirname $deadLinkFile)
+        # mut path = realpath $file --relative-to (dirname $deadLinkFile)
         # mut path = realpath $deadLinkFile --relative-to $file
         # $path = $path | str substring 0..-4 | str replace --all ' ' '%20'
-        $path = $path | str replace --all ' ' '%20'
+        # $path = $path | str replace --all ' ' '%20'
+        let path = getRelativePath $file $deadLinkFile
         # print $path
         if $addNewLine {
             "\n" | save --append $deadLinkFile
@@ -113,4 +107,32 @@ for deadLinkFile in ($deadLinkFiles | columns) {
         }
         $"($deadLink): ($path)\n" | save --append $deadLinkFile
     }
+}
+
+
+for file in ($file2Definition | columns) {
+    let definitions = $file2Definition | get $file
+    if ($definitions | is-empty) {
+        continue
+    }
+    print $file
+    for definition in $definitions {
+        print $definition.attrs
+        if $definition.attrs.label in $title2file {
+            let file2 = ($title2file | get $definition.attrs.label)
+            # print 'files: ' $file $file2
+            let path = getRelativePath $file2 $file
+            # print $path
+            if $path != $definition.attrs.url {
+                let currentDef = $"[($definition.attrs.label)]: ($definition.attrs.url)"
+                let expectedDef = $"[($definition.attrs.label)]: ($path)"
+                print $"($file) saw ($currentDef), expected ($expectedDef)"
+                let correctedText = open --raw $file | str replace $currentDef $expectedDef
+                $correctedText | save --force $file
+            }
+        }
+        # print $definition.position.start
+    }
+    # print ($definitions | get 0.position)
+    # print ($definitions | get 0.attrs)
 }
