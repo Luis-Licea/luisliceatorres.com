@@ -7,8 +7,8 @@ tags: West Coast Swing
 ---
 
 This is a two-handed cross-handhold. The left hand is in a {{% a "palm-left"
-%}} {{% a "lefty" %}} handshake over the right hand in a {{% a "palm-down" %}} {{% a "righty" %}}.
+%}} [lefty] handshake over the right hand in a [palm-down] [righty].
 
 Patterns:
 
-- {{% a "righty whip neck wrap outside wrist clip down-out over down" %}}
+- [righty whip neck wrap outside wrist clip down-out over down]

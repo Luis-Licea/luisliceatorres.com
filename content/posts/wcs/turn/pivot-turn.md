@@ -8,4 +8,4 @@ tags: West Coast Swing
 
 A stationary 180 degree turn in which the weight changes from one foot to the other.
 
-This turn is different from a {{% a "chain turn" %}} because it involves stepping on the whole foot, including the heels.
+This turn is different from a [chain turn] because it involves stepping on the whole foot, including the heels.

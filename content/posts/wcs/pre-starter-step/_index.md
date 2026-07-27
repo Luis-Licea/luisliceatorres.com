@@ -9,7 +9,7 @@ tags: West Coast Swing
 
 Use pre-starter steps to find the beat in the music and to verify the follower is also feeling the beat.
 
-You can {{% a "lock the knee" %}} or {{% a "left diagonal tap right diagonal tap" %}} while counting 5678.
+You can [lock the knee] or [left diagonal tap right diagonal tap] while counting 5678.
 
 Use pre-starter steps at the beginning of a song for two accomplish two goals.
 

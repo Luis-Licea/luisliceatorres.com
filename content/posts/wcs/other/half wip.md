@@ -9,9 +9,9 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-- Start in an {{% a "open" %}} position.
+- Start in an [open] position.
 - On 1, step back with the left foot.
-- On 2, step back, left, and outside of the slot while giving a {{% a "j-hook" %}} prep.
+- On 2, step back, left, and outside of the slot while giving a [j-hook] prep.
 - On 3, place your right hand under the follower's right forearm (or under the wrist?) and lead a semi-circle from 9:00 to 3:00.
 - On 4, finish the semi-circle.
-- End in a {{% a "roman" %}} handhold.
+- End in a [roman] handhold.

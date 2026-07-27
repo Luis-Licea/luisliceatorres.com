@@ -12,5 +12,5 @@ tags: West Coast Swing
 
 Reached via:
 
-- {{% a "contemporary hustle whip" %}}
-- {{% a "right-side inside pass into parallel position" %}}
+- [contemporary hustle whip]
+- [right-side inside pass into parallel position]

@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-- Start from an {{% a "open" %}} position.
+- Start from an [open] position.
 - On 1, for the footwork, step backwards and to the right 45 degrees counter-clockwise
 - on step 2 step step backwards and to the right 45 degrees counter-clockwise.
 - On step 3&4 step back and then front with the left leg, such that step 4 goes back into the slot at a 45 degree angle.

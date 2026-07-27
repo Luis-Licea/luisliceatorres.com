@@ -6,6 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-It is similar to a {{% a "free spin" %}}.
+It is similar to a [free spin].
 
-- Start in a {{% a "right" %}} handhold.
+- Start in a [right] handhold.

@@ -9,7 +9,7 @@ tags:
   - 8 beat
 ---
 
-- Start in an {{% a "open" %}} position
+- Start in an [open] position
 - On 1, step back with the left foot
 - On 1, [j-hook]
 - On 2, step forward toward 12:00 (this make this pattern close)

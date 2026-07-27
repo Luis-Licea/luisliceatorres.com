@@ -10,16 +10,16 @@ tags: West Coast Swing
 
 Hairbrush switcheroo:
 
-2. {{% a "sugar push left shoulder slide" %}}
-3. {{% a "lefty fold RAG free spin" %}}
+2. [sugar push left shoulder slide]
+3. [lefty fold RAG free spin]
 
 Right triplet:
 
-1. {{% a "right left-side pass inside chain turn" %}}
+1. [right left-side pass inside chain turn]
 2. [roll-in-roll-out]
-3. {{% a "free spin" %}}
+3. [free spin]
 
 Around the world:
 
-1. [{{% a "hustle whip outside pivot turn" %}}] into {{% a "righty" %}}
-2. {{% a "trusty left-side pass" %}}
+1. [[hustle whip outside pivot turn]] into [righty]
+2. [trusty left-side pass]

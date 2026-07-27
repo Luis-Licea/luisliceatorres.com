@@ -6,8 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-This is the same as the {{% a "righty" %}} position with the {{% a "palm-up" %}}.
+This is the same as the [righty] position with the [palm-up].
 
 Reached via:
 
-- {{% a "sugar push right shoulder slide" %}}
+- [sugar push right shoulder slide]

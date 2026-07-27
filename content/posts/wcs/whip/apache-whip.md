@@ -6,14 +6,14 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-Not to be confused with the {{% a "behind-the-back whip" %}}.
+Not to be confused with the [behind-the-back whip].
 
-- Start in an {{% a "open" %}} position.
+- Start in an [open] position.
 - Same on 1
 - Same on 2
 - On 3&4
   - put the follower's right hand behind her lower back
-  - grab her right hand with your right hand into a {{% a "righty-down-out" %}}.
+  - grab her right hand with your right hand into a [righty-down-out].
   - [Watch video](https://m.youtube.com/watch?v=fVUUG6ny4vI&pp=ygUbd2VzdCBjb2FzdCBzd2luZyB3ZWlyZCB3aGlw)
 
 Paraphrased advice from Damon D'Amico:

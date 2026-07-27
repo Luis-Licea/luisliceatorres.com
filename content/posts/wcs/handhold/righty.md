@@ -8,9 +8,9 @@ tags: West Coast Swing
 
 Leader right to follower right handhold.
 
-This is the same as the {{% a "open" %}} position, but it requires a right-to-right hand connection instead of a left-to-right hand connection, sort of like the characters |/|.
+This is the same as the [open] position, but it requires a right-to-right hand connection instead of a left-to-right hand connection, sort of like the characters |/|.
 
 Reached via:
 
-- {{% a "right-side inside turn lead inside turn into righty position" %}}
-- {{% a "sugar push right shoulder slide" %}}
+- [right-side inside turn lead inside turn into righty position]
+- [sugar push right shoulder slide]

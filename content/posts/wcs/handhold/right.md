@@ -8,8 +8,8 @@ tags: West Coast Swing
 
 Leader right to follower left handhold.
 
-This is mirror image of the {{% a "open" %}} position. The leader's right-hand ring finger and middle fingers (pointing to the left) are held by the follower's left hand (pointing down) at xiphoid level, sort of like the characters |\_|.
+This is mirror image of the [open] position. The leader's right-hand ring finger and middle fingers (pointing to the left) are held by the follower's left hand (pointing down) at xiphoid level, sort of like the characters |\_|.
 
 Reached via:
 
-- {{% a "right right-side inside turn" %}}
+- [right right-side inside turn]

@@ -12,7 +12,7 @@ This is a stylized version of the regular triple-step anchor step. You should be
 
 - At the end of an anchor, the follower's hips should be pointing slightly to the left because the weight is on the left foot and the right foot is on front.
 - The follower should not square her hips on step 1.
-- The follower should square the hips on step 2 unless there is a prep. For example, a {{% a "left prep" %}} will move the hips to the right.
+- The follower should square the hips on step 2 unless there is a prep. For example, a [left prep] will move the hips to the right.
 - On the 5&6, the follower may choose to move slightly to the left and to allow the movement to lead the follower to settle on the left hip with the hips pointing slightly to the left, at 11 o'clock.
 - The lady should make sure to close her hips on step 1 if taking a step forward would result on a big un-lady-like gap.
 

@@ -10,5 +10,5 @@ The leader stands slightly to the left of the follower, maintaining a double han
 
 Reached via:
 
-- {{% a "two-arm turn-in" %}}
-- [{{% a "hustle whip outside pivot turn" %}}]
+- [two-arm turn-in]
+- [[hustle whip outside pivot turn]]

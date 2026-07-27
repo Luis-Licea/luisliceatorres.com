@@ -7,4 +7,4 @@ tags: West Coast Swing
 ---
 
 This is a two-handed cross-handhold. The left hand is in a {{% a "lefty"
-%}} handshake over the right hand in a {{% a "righty" %}} handshake.
+%}} handshake over the right hand in a [righty] handshake.
