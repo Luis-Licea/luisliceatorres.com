@@ -18,9 +18,6 @@ def checkMatter [file: string] {
     }
 }
 
-# Check that if post titles appear in other posts.
-# Cross-link urls found in all posts, for example sugar-push-to-closed -> and closed -> sugar-push-to-closed.
-# Remove possible duplicated posts.
 # Place posts, like positions and handholds, in the correct places.
 # Use spaces in filenames
 # Can sequences be auto-generated?

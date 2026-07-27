@@ -25,9 +25,6 @@ for file in $files {
     $file2Definition = ($file2Definition | upsert $file ($entries | where type == definition))
 }
 
-# Check that if post titles appear in other posts.
-# Cross-link urls found in all posts, for example sugar-push-to-closed -> and closed -> sugar-push-to-closed.
-# Remove possible duplicated posts.
 # Place posts, like positions and handholds, in the correct places.
 # Use spaces in filenames
 # Can sequences be auto-generated?
@@ -79,6 +76,7 @@ def getRelativePath [fromFile: string, toFile: string] {
     return $path
 }
 
+mut edits = false;
 print $deadLinkFiles
 for deadLinkFile in ($deadLinkFiles | columns) {
     let deadLinks = $deadLinkFiles | get $deadLinkFile
@@ -94,11 +92,6 @@ for deadLinkFile in ($deadLinkFiles | columns) {
         }
         let file = $title2file | get $title
         # print $deadLinkFile
-        # let path = $deadLinkFile | path relative-to $file
-        # mut path = realpath $file --relative-to (dirname $deadLinkFile)
-        # mut path = realpath $deadLinkFile --relative-to $file
-        # $path = $path | str substring 0..-4 | str replace --all ' ' '%20'
-        # $path = $path | str replace --all ' ' '%20'
         let path = getRelativePath $file $deadLinkFile
         # print $path
         if $addNewLine {
@@ -106,6 +99,7 @@ for deadLinkFile in ($deadLinkFiles | columns) {
             $addNewLine = false;
         }
         $"($deadLink): ($path)\n" | save --append $deadLinkFile
+        $edits = true;
     }
 }
 
@@ -129,10 +123,14 @@ for file in ($file2Definition | columns) {
                 print $"($file) saw ($currentDef), expected ($expectedDef)"
                 let correctedText = open --raw $file | str replace $currentDef $expectedDef
                 $correctedText | save --force $file
+                $edits = true;
             }
         }
-        # print $definition.position.start
     }
-    # print ($definitions | get 0.position)
-    # print ($definitions | get 0.attrs)
+}
+
+if $edits {
+    error make {
+        msg: "Some edits were made. Consider committing them before pushing."
+    }
 }

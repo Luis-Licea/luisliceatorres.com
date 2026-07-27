@@ -29,3 +29,9 @@ Update the `HUGO_VERSION` variable in `main.yaml`.
 ```sh
 hugo mod get -u
 ```
+
+## Set git hooks
+
+```sh
+git config --local core.hooksPath .githooks/
+```
