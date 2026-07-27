@@ -18,3 +18,7 @@ I think Damon calls it a Dallas turn.
 Next pattern suggestion:
 
 - [head drape into starter] position
+
+[righty]: ../handhold/righty.md
+[right prep]: ../preps/right%20prep.md
+[head drape into starter]: ../sugar-push/head%20drape%20into%20starter.md

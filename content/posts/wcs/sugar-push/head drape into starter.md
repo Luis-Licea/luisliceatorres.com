@@ -16,3 +16,10 @@ tags: West Coast Swing
 Next pattern suggestion:
 
 - [closed right-side pass redirect]
+
+[righty]: ../handhold/righty.md
+[head drape]: head%20drape.md
+[closed]: ../position/closed.md
+[open]: ../position/open.md
+[starter]: ../position/starter.md
+[closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md

@@ -17,3 +17,10 @@ Leads to:
 
 - [hairbrush]
 - [righty reverse whip]
+
+[righty]: ../handhold/righty.md
+[left-down-out]: left-down-out.md
+[chuck turn into righty-down-out]: ../sugar-push/chuck-turn-into-weird-handshake.md
+[apache whip]: ../whip/apache-whip.md
+[hairbrush]: ../sugar-push/hairbrush.md
+[righty reverse whip]: ../whip/handshake-reverse-whip.md

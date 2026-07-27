@@ -7,3 +7,7 @@ tags: West Coast Swing
 ---
 
 Use it from an [open] hold to to rotate the follower clockwise 180 degrees into a [back-to-front] position during a [single-arm turn-in]. It consists of pulling the follower's arm on 1 and pushing it on 2.
+
+[open]: ../position/open.md
+[back-to-front]: ../position/back-to-front.md
+[single-arm turn-in]: ../sugar-push/single-arm-turn-in.md

@@ -13,3 +13,6 @@ tags: West Coast Swing
 - Post on 6 for the anchor step.
 
 You may do a [car-wash whip] exit.
+
+[parallel]: ../position/parallel.md
+[car-wash whip]: car-wash-whip.md

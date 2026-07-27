@@ -16,3 +16,7 @@ Variations:
 - This pattern can be done from a [parallel] position while holding both hands throughout the entire rotation.
 
 - [righty sugar push shoulder catch into lefty]
+
+[open]: ../position/open.md
+[parallel]: ../position/parallel.md
+[righty sugar push shoulder catch into lefty]: handshake-sugar-push-shoulder-catch-into-scout.md

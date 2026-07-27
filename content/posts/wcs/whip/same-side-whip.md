@@ -15,3 +15,6 @@ tags: West Coast Swing
 - On 6, step into the slot with your left foot once the follower has walked past you.
 - On 7&8, triple step.
 - End in an angled k-anchor [open] position.
+
+[open]: ../position/open.md
+[j-hook]: ../preps/j-hook.md

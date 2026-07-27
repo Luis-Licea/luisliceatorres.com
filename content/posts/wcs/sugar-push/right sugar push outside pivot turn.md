@@ -11,3 +11,5 @@ tags: West Coast Swing
 - On step 3&4 do compression on 3& and begin the clockwise turn around her head on 4 as you step forwards.
 - Anchor on 5&6.
 - End in a [right] position.
+
+[right]: ../handhold/right.md

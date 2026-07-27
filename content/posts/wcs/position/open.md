@@ -9,3 +9,5 @@ tags: West Coast Swing
 The leader and the follower are away from each other.
 
 - Opposite of [closed].
+
+[closed]: closed.md

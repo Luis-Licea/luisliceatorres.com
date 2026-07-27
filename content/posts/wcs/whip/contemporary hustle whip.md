@@ -17,3 +17,8 @@ The contemporary hustle whip is different from the regular [hustle whip] because
 - On 6 move your left hand so it is parallel with the right hand.
 - Anchor on the 7&8.
 - End in a [parallel] position.
+
+[hustle whip]: hustle%20whip.md
+[parallel]: ../position/parallel.md
+[open]: ../position/open.md
+[j-hook]: ../preps/j-hook.md

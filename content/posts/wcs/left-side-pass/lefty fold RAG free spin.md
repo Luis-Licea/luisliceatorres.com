@@ -26,3 +26,9 @@ As for the handwork:
 - On 5&6, for styling, you may choose to hold the follower's left forearm with your right hand.
 - On 7&8 give the follower a counter-clockwise spin.
 - On 9&10 catch the follower's hand. You should end in an [open] position.
+
+[lefty]: ../handhold/lefty.md
+[fold]: fold.md
+[open]: ../position/open.md
+[left prep]: ../preps/left%20prep.md
+[free spin]: free-spin.md

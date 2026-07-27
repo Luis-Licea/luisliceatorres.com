@@ -11,3 +11,7 @@ tags: West Coast Swing
 - On 3 do tap step diagonally forward at 1 o'clock with your right foot and on 4 step diagonally backward with your right foot so you step in place as you change weight onto your left leg. You should be in the original position. Note that tap steps do not require a weight change, meaning that a 4-beat groove cycle only requires 2 weight changes.
 
 This groove can be turned into a [forward tap forward triple].
+
+[open]: ../position/open.md
+[closed]: ../position/closed.md
+[forward tap forward triple]: ../starter-step/forward%20tap%20forward%20triple.md

@@ -26,3 +26,8 @@ For the handwork, you should be able to do this pattern with your left hand in y
 Next pattern suggestion:
 
 - [righty reverse whip]
+
+[starter]: ../position/starter.md
+[righty-down-out]: ../position/righty-down-out.md
+[right-side check]: ../two-beat-step/right-side%20check.md
+[righty reverse whip]: ../whip/handshake-reverse-whip.md

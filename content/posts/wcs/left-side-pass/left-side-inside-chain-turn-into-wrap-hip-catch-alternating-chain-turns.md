@@ -45,3 +45,8 @@ This pattern has three exits:
 - As you do so, your left hand hand can go from a regular position when grabbing the left hip, to a weird position when grabbing the right hip. You are not so much grabbing as you are hooking the hip and pulling on it to generate the rotation. The belly and hip areas are safe. Anything below or above that is not.
 
 The initial 7&8 inside chain turn is done with the left hand, but you must switch to using your right hand because this allows you to perform the exits more cleanly.
+
+[parallel]: ../position/parallel.md
+[closed]: ../position/closed.md
+[open]: ../position/open.md
+[starter]: ../position/starter.md

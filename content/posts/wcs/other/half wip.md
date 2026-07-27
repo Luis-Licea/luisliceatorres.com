@@ -15,3 +15,7 @@ tags: West Coast Swing
 - On 3, place your right hand under the follower's right forearm (or under the wrist?) and lead a semi-circle from 9:00 to 3:00.
 - On 4, finish the semi-circle.
 - End in a [roman] handhold.
+
+[open]: ../position/open.md
+[j-hook]: ../preps/j-hook.md
+[roman]: ../handhold/roman.md

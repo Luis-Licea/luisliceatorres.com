@@ -19,3 +19,7 @@ Next patter suggestions:
 - [closed fold]
 - whip with an inside turn into a head duck
 - head-duck left-side redirect
+
+[closed]: ../position/closed.md
+[starter]: ../position/starter.md
+[closed fold]: ../left-side-pass/closed%20fold.md

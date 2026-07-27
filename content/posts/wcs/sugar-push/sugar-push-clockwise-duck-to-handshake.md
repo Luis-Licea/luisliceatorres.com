@@ -14,3 +14,5 @@ Alternative name: Back-to-neck hand-slide
 - On 5&6 you may skip the triple.
 - By 6 you should be perpendicular to the follower, looking at 9 o'clock.
 - You should end in [righty] position.
+
+[righty]: ../handhold/righty.md

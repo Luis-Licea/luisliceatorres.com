@@ -21,3 +21,5 @@ This is a stylized version of the regular triple-step anchor step. You should be
 - Steps 1 and 2 should be with open legs, like you are straddling over a puddle, or like your balls are so big you couldn't close your legs even if you wanted.
 
 Whenever you square your hips, you walk out of an anchor step looking like an I. The goal is to look like a K or a Ʞ.
+
+[left prep]: ../preps/left%20prep.md

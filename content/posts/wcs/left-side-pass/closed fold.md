@@ -8,3 +8,6 @@ tags: West Coast Swing
 
 - A [fold] from [closed] position.
 - On 1 and 2 steps backwards because you're in close position you need two steps backwards instead of one.
+
+[fold]: fold.md
+[closed]: ../position/closed.md

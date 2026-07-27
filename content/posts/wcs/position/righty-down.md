@@ -7,3 +7,6 @@ tags: West Coast Swing
 ---
 
 This is the same as the [righty] position with the [palm-down].
+
+[righty]: ../handhold/righty.md
+[palm-down]: ../handhold/palm-down.md

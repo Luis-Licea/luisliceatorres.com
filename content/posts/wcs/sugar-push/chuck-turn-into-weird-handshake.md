@@ -13,3 +13,6 @@ A pattern that _Chuck_ Anders taught me.
 - On 5&6 do 0.5 turns clockwise so you will face 9 o'clock by the end of the pattern. The handwork is the same up to step 4.
 - On 5&6 bring both of your hands to your lower back to swap the follower's right hand from your left hand to your right hand. The swap should happen around 5&.
 - End in a [righty-down-out].
+
+[open]: ../position/open.md
+[righty-down-out]: ../position/righty-down-out.md

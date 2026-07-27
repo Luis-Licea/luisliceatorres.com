@@ -22,3 +22,14 @@ Leads to:
 - [left-side starter inside chain turn into open position]
 - [fold]
 - [closed right-side pass redirect]
+
+[closed]: closed.md
+[continuous whip into starter position]: ../whip/continuous%20whip%20into%20starter%20position.md
+[right-side inside turn into starter position]: ../right-side-pass/right-side%20inside%20turn%20into%20starter%20position.md
+[head drape into starter]: ../sugar-push/head%20drape%20into%20starter.md
+[left-side outside pass]: ../left-side-pass/left-side-outside-pass.md
+[left-side starter outside turn into a righty-down-out position]: ../left-side-pass/left-side%20starter%20outside%20turn%20into%20a%20righty-down-out%20position.md
+[righty reverse whip]: ../whip/handshake-reverse-whip.md
+[left-side starter inside chain turn into open position]: ../left-side-pass/left-side%20starter%20inside%20chain%20turn%20into%20open%20position.md
+[fold]: ../left-side-pass/fold.md
+[closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md

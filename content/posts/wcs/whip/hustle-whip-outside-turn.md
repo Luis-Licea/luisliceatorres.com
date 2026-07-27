@@ -12,3 +12,6 @@ tags: West Coast Swing
 Next pattern suggestion:
 
 - You may be able to skip the anchor step and go directly onto a [free spin]
+
+[right]: ../handhold/right.md
+[free spin]: ../left-side-pass/free-spin.md

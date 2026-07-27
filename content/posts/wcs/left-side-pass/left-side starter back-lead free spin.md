@@ -12,3 +12,7 @@ tags: West Coast Swing
 - On 3 flex your wrist to lead the follower towards 5 o'clock. The right hand will disconnect from the shoulder blade on 3 and the follower will enter into a [free spin].
 
 Typically for an [free spin], you would use your right hand to lead a [left prep] on 1.5 and lead the follower into the turn. In this case you are doing the same prep with the same hand and on the same beats, but from a [starter] position.
+
+[starter]: ../position/starter.md
+[left prep]: ../preps/left%20prep.md
+[free spin]: free-spin.md

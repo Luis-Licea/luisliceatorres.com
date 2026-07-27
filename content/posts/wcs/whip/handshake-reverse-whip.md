@@ -14,3 +14,8 @@ tags: West Coast Swing
 - On 6 step across the slot towards 9 o'clock, not diagonally
 - On 7&8 anchor step.
 - End in a [open] position.
+
+[righty]: ../handhold/righty.md
+[L-hook]: ../preps/l-hook.md
+[starter]: ../position/starter.md
+[open]: ../position/open.md

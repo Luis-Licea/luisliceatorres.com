@@ -17,3 +17,10 @@ Use it in a:
 - [righty reverse whip]
 - [free spin]
 - [fold]
+
+[left prep]: left%20prep.md
+[left-side inside chain turn]: ../left-side-pass/left-side%20inside%20chain%20turn.md
+[right-side inside chain turn]: ../right-side-pass/right-side%20inside%20chain%20turn.md
+[righty reverse whip]: ../whip/handshake-reverse-whip.md
+[free spin]: ../left-side-pass/free-spin.md
+[fold]: ../left-side-pass/fold.md

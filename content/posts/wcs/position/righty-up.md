@@ -11,3 +11,7 @@ This is the same as the [righty] position with the [palm-up].
 Reached via:
 
 - [sugar push right shoulder slide]
+
+[righty]: ../handhold/righty.md
+[palm-up]: ../handhold/palm-up.md
+[sugar push right shoulder slide]: ../sugar-push/sugar-push-right-shoulder-slide.md

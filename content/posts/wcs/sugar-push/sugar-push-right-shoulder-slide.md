@@ -14,3 +14,7 @@ tags: West Coast Swing
 - On 3&4 keep your left hand at the right shoulder while offering your right hand by placing it under-and-in-front of your left elbow. The follower's hand should slide down your left forearm onto your right hand by the end of 4.
 
 - End be in a [righty] or a [righty-up] position by the end of 5&6.
+
+[open]: ../position/open.md
+[righty]: ../handhold/righty.md
+[righty-up]: ../position/righty-up.md

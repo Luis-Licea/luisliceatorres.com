@@ -14,3 +14,7 @@ As for the handwork:
 
 - on beats 1 thru 3 do a [left prep] at waist level.
 - On 3&4 use you left-hand middle and ring fingers and a sign-of-horn for the handle on beats. You may also do a bracelet around the follower's wrist using your pinky and thumb as she rotates on 3&4.
+
+[open]: ../position/open.md
+[left-side pass]: left-side-pass.md
+[left prep]: ../preps/left%20prep.md

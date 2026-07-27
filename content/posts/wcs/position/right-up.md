@@ -7,3 +7,6 @@ tags: West Coast Swing
 ---
 
 This is a mirror image of the [left] [palm-up] position.
+
+[left]: ../handhold/left.md
+[palm-up]: ../handhold/palm-up.md

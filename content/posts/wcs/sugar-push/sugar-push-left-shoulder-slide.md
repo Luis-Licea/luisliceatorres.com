@@ -12,3 +12,8 @@ tags: West Coast Swing
 - At the end of 2, the back your right hand should be pressed against the left side of your neck, so release the follower's left hand because it has been positioned in your left shoulder. Depending on the follower's arm-reach and your height, you will need to bend your back on 1 and 2 so that the follower is able to have the left hand go over your head and reach the left shoulder. On 3&4 keep your right hand at the left shoulder while offering your left hand by placing it under-and-in-front of your right elbow.
 - The follower's hand should slide down your right forearm onto your right left by the end of 4.
 - You should be in an regular [lefty] or a [lefty-up] by the end of 5&6.
+
+[right]: ../handhold/right.md
+[parallel]: ../position/parallel.md
+[lefty]: ../handhold/lefty.md
+[lefty-up]: ../position/lefty-up.md

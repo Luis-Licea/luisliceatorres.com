@@ -62,3 +62,12 @@ From Luke:
 
 - When stepping backward in a sugar push, do it as if doing a moonwalk, because your feet should remain connected to the slot.
 - When doing a telemark, which is technically a scroll, cut across the slot on 5&6. Do not step around the slot.
+
+[j-hook]: preps/j-hook.md
+[hustle whip]: whip/hustle%20whip.md
+[left-side pass]: left-side-pass/left-side-pass.md
+[free spin]: left-side-pass/free-spin.md
+[left-side inside chain turn]: left-side-pass/left-side%20inside%20chain%20turn.md
+[right-side outside chain turn]: right-side-pass/right-side%20outside%20chain%20turn.md
+[sugar tuck pirouette]: sugar-push/sugar-tuck-pirouette.md
+[open]: position/open.md

@@ -13,3 +13,7 @@ tags: West Coast Swing
 - On 4 gently push her back in between her shoulder blades so she knows to walk under the arm.
 - Steps 5&6 are an anchor step.
 - End in a [back-to-front] position.
+
+[open]: ../position/open.md
+[piston prep]: ../preps/piston.md
+[back-to-front]: ../position/back-to-front.md

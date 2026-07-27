@@ -32,3 +32,5 @@ Alternative explanation:
 - End up in a [righty] position.
 
 [sugar push]: sugar-push.md
+[open]: ../position/open.md
+[righty]: ../handhold/righty.md

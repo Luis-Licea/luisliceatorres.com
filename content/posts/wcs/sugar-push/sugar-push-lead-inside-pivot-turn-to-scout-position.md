@@ -13,3 +13,6 @@ tags: West Coast Swing
 - End in a [lefty] position.
 
 [sugar push]: sugar-push.md
+[open]: ../position/open.md
+[right]: ../handhold/right.md
+[lefty]: ../handhold/lefty.md

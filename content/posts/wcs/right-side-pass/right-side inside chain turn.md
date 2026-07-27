@@ -11,3 +11,6 @@ tags: West Coast Swing
 - On 1.5 give a [left prep] toward her right ear and immediately begin spinning her counter-clockwise for 2.5 turns. If you give two preps instead of one, then the turning will begin on step 3, and by that time it will be too late.
 - On 2 begin the spinning.
 - End in a [open] position.
+
+[open]: ../position/open.md
+[left prep]: ../preps/left%20prep.md

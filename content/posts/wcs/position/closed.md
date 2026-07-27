@@ -14,7 +14,7 @@ In general, in a [closed] position, the leader's wrist should rest against the c
 
 Reached via:
 
-- right left-side pass inside chain turn
+- [right left-side pass inside chain turn]
 - [sugar push inside pivot turn into closed position]
 - [right-side pass into closed position]
 - [left-side inside chain turn into closed position]
@@ -22,3 +22,10 @@ Reached via:
 Leads to:
 
 - [closed right-side pass redirect]
+
+[closed]: closed.md
+[sugar push inside pivot turn into closed position]: ../sugar-push/sugar-push-inside-pivot-turn-to-closed-position.md
+[right-side pass into closed position]: ../right-side-pass/right-side%20pass%20into%20closed%20position.md
+[left-side inside chain turn into closed position]: ../left-side-pass/left-side%20inside%20chain%20turn%20into%20closed%20position.md
+[closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md
+[right left-side pass inside chain turn]: ../right-side-pass/right%20left-side%20inside%20chain%20turn.md

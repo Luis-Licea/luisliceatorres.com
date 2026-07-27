@@ -13,3 +13,7 @@ tags: West Coast Swing
 - On steps 5&6 uncross your right leg while moving slightly in the 6 o'clock direction. Your steps will be smaller because you should already be in a [starter] position.
 
 On steps 3& you should be in a shadow position, meaning the follower's back should be in front of you, so place your right-hand fingertips in between the follower's shoulder blades. Make there is no gap between you right-hand wrist and the follower's armpit once you go into [starter] position.
+
+[open]: ../position/open.md
+[right-side inside turn]: right-side-inside-turn.md
+[starter]: ../position/starter.md

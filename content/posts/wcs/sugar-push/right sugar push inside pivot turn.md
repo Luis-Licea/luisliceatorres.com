@@ -13,3 +13,6 @@ tags: West Coast Swing
 - On step 3&4 do compression on 3& and begin the counter-clockwise turn around her head on 4 as you step forwards.
 - Anchor on 5&6.
 - End in a [right] position.
+
+[sugar push inside pivot turn]: sugar-push-inside-pivot-turn.md
+[right]: ../handhold/right.md

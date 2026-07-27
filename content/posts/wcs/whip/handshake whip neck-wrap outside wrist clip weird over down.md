@@ -15,3 +15,8 @@ tags: West Coast Swing
 - On 6, begin the clockwise wrist-clip. Your left arm should be at stomach level and the right arm should be above the head.
 - On 7&8 perform the wrist-clip.
 - End in a [down-out over down] handhold.
+
+[righty]: ../handhold/righty.md
+[left prep]: ../preps/left%20prep.md
+[lower]: ../handhold/lower.md
+[down-out over down]: ../handhold/down-out%20over%20down.md

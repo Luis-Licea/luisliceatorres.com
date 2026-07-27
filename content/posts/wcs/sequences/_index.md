@@ -23,3 +23,11 @@ Around the world:
 
 1. [[hustle whip outside pivot turn]] into [righty]
 2. [trusty left-side pass]
+
+[sugar push left shoulder slide]: ../sugar-push/sugar-push-left-shoulder-slide.md
+[lefty fold RAG free spin]: ../left-side-pass/lefty%20fold%20RAG%20free%20spin.md
+[right left-side pass inside chain turn]: ../right-side-pass/right%20left-side%20inside%20chain%20turn.md
+[free spin]: ../left-side-pass/free-spin.md
+[hustle whip outside pivot turn]: ../whip/hustle%20whip%20outside%20pivot%20turn.md
+[righty]: ../handhold/righty.md
+[trusty left-side pass]: ../left-side-pass/trusty%20left-side%20pass.md

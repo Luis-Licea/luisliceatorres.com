@@ -15,3 +15,8 @@ This pattern is based on the [sugar push outside pivot turn]. These are the main
 - On 5, lead half a turn and perform wrist clip. The left arm must be placed on the wrist, not at hand-level, otherwise there will be a collision.
 - On &6 perform another half-turn.
 - End in a [lefty-down-out] over a [righty].
+
+[sugar push outside pivot turn]: sugar-push-outside-pivot-turn.md
+[righty]: ../handhold/righty.md
+[lower]: ../handhold/lower.md
+[lefty-down-out]: ../position/lefty-down-out.md

@@ -17,3 +17,6 @@ Fix footwork.
 - On 5&6, anchor step. End in an [open] position.
 
 For the follower, step 4 should be towards 12 o'clock so the 5&6 can be a proper anchor.
+
+[closed]: ../position/closed.md
+[open]: ../position/open.md

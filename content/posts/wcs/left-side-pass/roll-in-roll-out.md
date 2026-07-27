@@ -9,3 +9,6 @@ tags: West Coast Swing
 It is similar to a [free spin].
 
 - Start in a [right] handhold.
+
+[free spin]: free-spin.md
+[right]: ../handhold/right.md

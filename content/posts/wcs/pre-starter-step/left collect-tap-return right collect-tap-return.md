@@ -18,3 +18,8 @@ tags: West Coast Swing
 You can repeat steps 1 and 2 as many times as you would like.
 
 Stay inside the slot while stepping side to side. If you step outside the slot, the follower will triple step progressively to adjust her center of mass because you are doing a progressive step.
+
+[open]: ../position/open.md
+[closed]: ../position/closed.md
+[left check]: ../anchor/left%20check.md
+[starter]: ../position/starter.md

@@ -12,3 +12,6 @@ tags: West Coast Swing
 - The leader places the back of the left hand on the follower's left shoulder in order to lead a whip or some other pattern. [^1]
 
 [^1]: Hypothetical, I haven't tried it yet.
+
+[right hammerlock]: right-hammerlock.md
+[closed]: closed.md

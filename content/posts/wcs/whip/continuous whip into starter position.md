@@ -20,3 +20,12 @@ Next pattern suggestion:
 - [left-side starter back-lead free spin], which is an intermediate exit.
 - [left-side outside pass]
 - [left-side starter outside turn into a righty-down-out position] and a [righty reverse whip]
+
+[open]: ../position/open.md
+[continuous whip]: continuous%20whip.md
+[starter]: ../position/starter.md
+[left-side starter inside chain turn into open position]: ../left-side-pass/left-side%20starter%20inside%20chain%20turn%20into%20open%20position.md
+[left-side starter back-lead free spin]: ../left-side-pass/left-side%20starter%20back-lead%20free%20spin.md
+[left-side outside pass]: ../left-side-pass/left-side-outside-pass.md
+[left-side starter outside turn into a righty-down-out position]: ../left-side-pass/left-side%20starter%20outside%20turn%20into%20a%20righty-down-out%20position.md
+[righty reverse whip]: handshake-reverse-whip.md

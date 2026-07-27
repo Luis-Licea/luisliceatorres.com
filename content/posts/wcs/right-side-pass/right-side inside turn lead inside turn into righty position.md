@@ -36,3 +36,7 @@ Handwork:
 - Your right bicep should be aligned with your right ear.
 - If you are facing 12 o'clock relative to the floor, then your right hand fingers must be pointing at 3 o'clock and the palm of your hand must be parallel to the floor.
 - To lower your right arm, bend your elbow in the 12 o'clock direction while your right hand palm slides across the back of your head, neck, and right shoulder while your right hand fingers point more or less towards the ceiling, perpendicular to the floor.
+
+[right-side inside turn]: right-side-inside-turn.md
+[open]: ../position/open.md
+[righty]: ../handhold/righty.md

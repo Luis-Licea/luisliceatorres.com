@@ -10,3 +10,7 @@ tags: West Coast Swing
 - On 3& the follower faces 9 o'clock.
 - On 4 the leader steps across while rotating 0.5 turns clockwise to face 3 o'clock.
 - On 5&6 rotate 0.25 turns clockwise to face 6 o'clock while extending your left arm to grab the follower's right arm and reach an [open] position.
+
+[right]: ../handhold/right.md
+[free spin]: free-spin.md
+[open]: ../position/open.md

@@ -18,3 +18,7 @@ tags: West Coast Swing
 - Your right hand should not lose contact throughout the turn because the follower does not know how much to turn.
 - Between 1.5 and the end of 2 you will nee to turn your hand while maintaining contact.
 - Your right hand fingers will basically from 9 o'clock to 3 o'clock counter-clockwise before your palm can turn and be placed on the follower's left shoulder.
+
+[left shoulder-lock]: ../position/left-shoulder-lock.md
+[starter]: ../position/starter.md
+[open]: ../position/open.md

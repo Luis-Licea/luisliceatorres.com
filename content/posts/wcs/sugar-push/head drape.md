@@ -19,3 +19,11 @@ If you start in a [lefty] position, the [head drape] would end in an [open] posi
 Next pattern suggestion:
 
 - [head drape into starter] position
+
+[hairbrush]: hairbrush.md
+[righty]: ../handhold/righty.md
+[lefty]: ../handhold/lefty.md
+[right]: ../handhold/right.md
+[head drape]: head%20drape.md
+[open]: ../position/open.md
+[head drape into starter]: head%20drape%20into%20starter.md

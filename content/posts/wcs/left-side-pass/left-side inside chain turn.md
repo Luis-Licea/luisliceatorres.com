@@ -11,3 +11,7 @@ tags: West Coast Swing
 - On step 1 go straight back (maybe raising your hand to her shoulder level).
 - On 2 do [left prep] at the follower's face level.
 - On 3&4 lead 1.5 chain turns. You should end in an [open] position.
+
+[left-side pass]: left-side-pass.md
+[open]: ../position/open.md
+[left prep]: ../preps/left%20prep.md

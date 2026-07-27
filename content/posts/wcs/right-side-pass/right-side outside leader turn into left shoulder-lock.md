@@ -12,3 +12,8 @@ tags: West Coast Swing
 Consider performing the 5&6 as an [cross-legged outside turn].
 
 This pattern can be followed by a [left shoulder-lock reverse whip].
+
+[open]: ../position/open.md
+[left shoulder-lock]: ../position/left-shoulder-lock.md
+[cross-legged outside turn]: ../two-beat-step/cross-legged%20outside%20turn.md
+[left shoulder-lock reverse whip]: ../whip/left%20shoulder-lock%20reverse%20whip.md

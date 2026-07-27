@@ -18,3 +18,8 @@ Whenever you are in a [closed] or [starter] position, your first two steps are h
 - Steps 5&6 are an anchor step. You should end in an [open] position.
 
 [^2]: This needs to be verified.
+
+[closed]: ../position/closed.md
+[starter]: ../position/starter.md
+[left prep]: ../preps/left%20prep.md
+[open]: ../position/open.md

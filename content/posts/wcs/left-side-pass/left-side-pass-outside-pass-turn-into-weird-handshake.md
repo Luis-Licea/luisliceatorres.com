@@ -19,3 +19,10 @@ Next pattern suggestions:
 
 - [hairbrush]
 - [righty reverse whip]
+
+[starter]: ../position/starter.md
+[closed]: ../position/closed.md
+[left-down-out]: ../position/left-down-out.md
+[righty-down-out]: ../position/righty-down-out.md
+[hairbrush]: ../sugar-push/hairbrush.md
+[righty reverse whip]: ../whip/handshake-reverse-whip.md

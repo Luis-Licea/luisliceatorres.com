@@ -15,3 +15,9 @@ tags: West Coast Swing
 - End in a [right] position.
 
 If you start in a [lefty] position, the [head drape] would end in an [open] position.
+
+[head drape]: head%20drape.md
+[righty]: ../handhold/righty.md
+[lefty]: ../handhold/lefty.md
+[right]: ../handhold/right.md
+[open]: ../position/open.md

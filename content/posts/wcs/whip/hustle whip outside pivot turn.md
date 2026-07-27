@@ -12,3 +12,7 @@ tags: West Coast Swing
 - On 5, lower your right hand so the follower is able to turn clockwise. Your left hand should be at her right-ear level and at shoulder-width.
 - On 6, as she is passing by, draw a clockwise halo over her head without releasing your right-hand grip.
 - End in a [left hammerlock] position with both hands in a [left-down-out] position, with the right hand against the follower's right hip.
+
+[hustle whip]: hustle%20whip.md
+[left hammerlock]: ../position/left%20hammerlock.md
+[left-down-out]: ../position/left-down-out.md

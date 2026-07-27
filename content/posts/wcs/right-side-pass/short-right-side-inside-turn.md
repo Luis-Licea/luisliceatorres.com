@@ -18,3 +18,7 @@ It is like an L in Tetris, whereas a regular right-side pass is the straight pie
 - On 3.5 step towards 3:00.
 - On 4 step towards 3:00 across the slot.
 - On 6&6 [front-check] or [back-check].
+
+[right-side inside turn]: right-side-inside-turn.md
+[front-check]: ../two-beat-step/front-check.md
+[back-check]: ../two-beat-step/back-check.md

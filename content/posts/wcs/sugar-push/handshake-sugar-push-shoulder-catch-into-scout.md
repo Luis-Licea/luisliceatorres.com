@@ -14,3 +14,5 @@ A pattern that Zach taught me.
 - On 5 and 6 release the follower's right hand as you step to the left of the slot and face 3 o'clock. Do not push the shoulder forward at any point; this will throw the followers off balance.
 - On 7 and 8 just a hold while facing 3 o'clock as you stand in split weight with both feet. There are no steps.
 - End in a perpendicular [lefty] position.
+
+[lefty]: ../handhold/lefty.md

@@ -14,3 +14,5 @@ tags: West Coast Swing
 - On 5&6, anchor step. End in an [open] position.
 
 Note, if you do a 3&4 as the lead, there will be barely any weight on the & step when you stand on your left foot, so it is better to do a 3 and 4 with a collect-tap-return step.
+
+[open]: ../position/open.md

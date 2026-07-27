@@ -14,3 +14,8 @@ tags: West Coast Swing
 - Steps 5, 6, 7&8 are normal, as in, 5 is forward at 12 o'clock and 6 is to the left at 9 o'clock.
 - End in a [lefty] position.
 - [Watch video](https://m.youtube.com/watch?v=ZpEKKNSNg50&pp=ygUVd2VpcmQgd2hpcCB3ZXN0IGNvYXN0)
+
+[open]: ../position/open.md
+[left-down-out]: ../position/left-down-out.md
+[righty]: ../handhold/righty.md
+[lefty]: ../handhold/lefty.md

@@ -10,3 +10,8 @@ tags: West Coast Swing
 - The footwork is the same as a [right-side inside turn].
 - The handwork is different.
 - On step 1, [right prep]. Do not do a prep for step 2, instead, go directly into a [j-hook] (rotating clockwise) over her head. You have to be fast. It takes 2.5 chain turns.
+
+[open]: ../position/open.md
+[right-side inside turn]: right-side-inside-turn.md
+[right prep]: ../preps/right%20prep.md
+[j-hook]: ../preps/j-hook.md

@@ -11,3 +11,5 @@ The leader's ring and middle fingers point down. The hand looks like the sign of
 Reached via:
 
 - Sugar tuck from [open] position
+
+[open]: open.md

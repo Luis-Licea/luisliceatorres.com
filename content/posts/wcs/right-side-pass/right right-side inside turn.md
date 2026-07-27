@@ -12,3 +12,6 @@ tags: West Coast Swing
 - The footwork for the leader is the same as in a right-side pass.
 - The handwork is the mirrored equivalent from a [left-side outside pass].
 - You end in a [right] position.
+
+[right]: ../handhold/right.md
+[left-side outside pass]: ../left-side-pass/left-side-outside-pass.md

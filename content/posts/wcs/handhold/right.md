@@ -13,3 +13,6 @@ This is mirror image of the [open] position. The leader's right-hand ring finger
 Reached via:
 
 - [right right-side inside turn]
+
+[open]: ../position/open.md
+[right right-side inside turn]: ../right-side-pass/right%20right-side%20inside%20turn.md

@@ -22,3 +22,7 @@ Note: The count for the follower will be different on 5. They will do 5& instead
 Next pattern suggestion:
 
 - [right-side outside chain turn]
+
+[behind-the-back whip]: behind-the-back-whip.md
+[righty]: ../handhold/righty.md
+[right-side outside chain turn]: ../right-side-pass/right-side%20outside%20chain%20turn.md

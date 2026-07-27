@@ -25,3 +25,7 @@ When performing an Apache whip, in addition to
 - If you attempt the hand switch on 4, you are undermining the follower.
 - On 5, do not take your right hand off the follower's back to perform the hand switch because this is confusing for the follower.
 - On 5, for the hand switch, while the right hand is pressed against the follower's left shoulder blade and the right wrist is under the armpit with no gap, all you have to do is change the direction of your right hand from 9 o'clock to 6 o'clock while lifting your right-hand fingers, assuming the imaginary clock is mounted on the follower's back. Then bring the follower's right hand under those fingers using your left hand.
+
+[behind-the-back whip]: behind-the-back-whip.md
+[open]: ../position/open.md
+[righty-down-out]: ../position/righty-down-out.md

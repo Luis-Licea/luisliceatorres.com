@@ -23,3 +23,7 @@ Examples:
 - A double handed sugar tuck with a left hand release into a [right] handhold.[^1]
 
 [^1]: This is a hypothetical move. I have not actually tried it. :smile_cat:
+
+[righty]: righty.md
+[behind-the-back whip]: ../whip/behind-the-back-whip.md
+[right]: right.md

@@ -14,3 +14,5 @@ tags: West Coast Swing
 - On step 4 step back into the slot into [closed] position.
 
 [Bob Bowlby]: https://www.youtube.com/watch?v=7RMxJcnNXws
+[left prep]: ../preps/left%20prep.md
+[closed]: ../position/closed.md
