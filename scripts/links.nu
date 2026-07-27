@@ -21,7 +21,11 @@ for file in $files {
 
     $file2title = ($file2title | upsert $file $title)
     $title2file = ($title2file | upsert $title $file)
-    $file2hasDefinition = ($file2hasDefinition | upsert $file ($entries | where type == definition or type == footnote | is-not-empty))
+
+    # Add a newline if a definition is not found last.
+    let hasDefLast = ($entries | where type == definition or type == footnote | last | default {type: 'none'} | get type) == definition
+
+    $file2hasDefinition = ($file2hasDefinition | upsert $file $hasDefLast)
     $file2Definition = ($file2Definition | upsert $file ($entries | where type == definition))
 }
 
