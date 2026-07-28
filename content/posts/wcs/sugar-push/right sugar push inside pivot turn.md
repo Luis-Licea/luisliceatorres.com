@@ -18,3 +18,4 @@ tags: West Coast Swing
 
 [sugar push inside pivot turn]: sugar-push-inside-pivot-turn.md
 [right]: ../handhold/right.md
+[Sugar pushes]: _index.md

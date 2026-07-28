@@ -20,3 +20,4 @@ The footwork and most of the handwork is the same as in a [right-side inside tur
 [right-side inside turn]: right-side-inside-turn.md
 [open]: ../position/open.md
 [closed]: ../position/closed.md
+[Right-side passes]: _index.md

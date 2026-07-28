@@ -17,3 +17,4 @@ Fix footwork.
 - On 5&6, the follower will do an anchor step while facing 6:00 and you should be back in [starter] position.
 
 [starter]: ../position/starter.md
+[Redirects]: _index.md

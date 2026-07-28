@@ -105,3 +105,5 @@ tags: West Coast Swing
     <textarea id="front-matter" readonly="" disable="true" wrap="off" rows="8" ></textarea>
     <button class="copy" onclick="copyToClipboard('front-matter')">Copy</button>
 </div>
+
+[West Coast Swing Notes]: _index.md

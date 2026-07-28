@@ -24,3 +24,4 @@ A [right] unconnected [right-side inside chain turn].
 [left-side pass]: left-side-pass.md
 [left prep]: ../preps/left%20prep.md
 [open]: ../position/open.md
+[Left-side passes]: _index.md

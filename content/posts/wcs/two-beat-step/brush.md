@@ -19,3 +19,5 @@ A brush to the left with the left leg or to the right with the right leg also lo
 You can probably brush to the left and to the right with either leg.
 
 A brush forward is different from a brush backward or to the side because it looks like a kick that goes back a couple of inches in the air (winding up) and brushes the floor as it goes forward looking as a kick. Again, the kick happens on 1 and returning to place happens on 2 while the foot is in mid air. This time the pitch goes back on 1, meaning the chest goes slightly backwards while the hips go forwards. The pitch is undone on 2 by styling it like body roll with the forward going forward and the chest following it before the hips go back to place.
+
+[Two beat step]: _index.md

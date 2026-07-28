@@ -17,3 +17,4 @@ The dancer faces 6:00 with the left foot pointing at 6:00 and the right foot poi
 After the turn, the dancer still faces 6:00 with both feet close together pointing at 3:00.
 
 [pivot turn]: pivot-turn.md
+[Turn]: _index.md

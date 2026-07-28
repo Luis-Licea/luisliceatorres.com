@@ -19,3 +19,4 @@ On steps 3& you should be in a shadow position, meaning the follower's back shou
 [open]: ../position/open.md
 [right-side inside turn]: right-side-inside-turn.md
 [starter]: ../position/starter.md
+[Right-side passes]: _index.md

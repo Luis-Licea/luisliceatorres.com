@@ -16,3 +16,5 @@ A 180 degree traveling turn that happens in 2 beats.
 - End with with the left foot pointing at 11:00 and the right foot pointing at 12:00.
 
 This is the footwork that the follower should do a the beginning of a whip.
+
+[Turn]: _index.md

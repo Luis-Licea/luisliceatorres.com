@@ -28,3 +28,4 @@ Next pattern suggestion:
 [behind-the-back whip]: behind-the-back-whip.md
 [righty]: ../handhold/righty.md
 [right-side outside chain turn]: ../right-side-pass/right-side%20outside%20chain%20turn.md
+[Whips]: _index.md

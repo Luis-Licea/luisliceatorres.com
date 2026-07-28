@@ -21,3 +21,4 @@ tags: West Coast Swing
 [car-wash whip]: car-wash-whip.md
 [right]: ../handhold/right.md
 [open]: ../position/open.md
+[Whips]: _index.md

@@ -11,3 +11,5 @@ tags:
 ← [Anchors]
 
 - Step towards 7:30.
+
+[Anchors]: _index.md

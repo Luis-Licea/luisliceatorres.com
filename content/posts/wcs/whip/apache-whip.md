@@ -31,3 +31,4 @@ When performing an Apache whip, in addition to
 [behind-the-back whip]: behind-the-back-whip.md
 [open]: ../position/open.md
 [righty-down-out]: ../position/righty-down-out.md
+[Whips]: _index.md

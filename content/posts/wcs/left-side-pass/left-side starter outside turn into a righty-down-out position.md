@@ -33,3 +33,4 @@ Next pattern suggestion:
 [righty-down-out]: ../position/righty-down-out.md
 [right-side check]: ../two-beat-step/right-side%20check.md
 [righty reverse whip]: ../whip/handshake-reverse-whip.md
+[Left-side passes]: _index.md

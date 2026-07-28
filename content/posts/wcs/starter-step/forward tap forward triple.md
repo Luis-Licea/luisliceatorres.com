@@ -25,3 +25,4 @@ Next patter suggestions:
 [closed]: ../position/closed.md
 [starter]: ../position/starter.md
 [closed fold]: ../left-side-pass/closed%20fold.md
+[Starter steps]: _index.md

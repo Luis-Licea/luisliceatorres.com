@@ -21,3 +21,4 @@ tags: West Coast Swing
 [chain turn]: ../turn/chain-turn.md
 [pivot turn]: ../turn/pivot-turn.md
 [palm-up-elbow-up]: ../handhold/palm-up-elbow-up.md
+[Whips]: _index.md

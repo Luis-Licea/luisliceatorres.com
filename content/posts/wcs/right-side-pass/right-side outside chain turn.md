@@ -17,3 +17,4 @@ tags: West Coast Swing
 [right-side inside turn]: right-side-inside-turn.md
 [right prep]: ../preps/right%20prep.md
 [j-hook]: ../preps/j-hook.md
+[Right-side passes]: _index.md

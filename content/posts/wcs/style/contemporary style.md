@@ -20,3 +20,5 @@ Examples:
 - Use floaty arm gestures.
 - Go up and down, like it is waltz.
 - Replace triple steps with rondes.
+
+[Style]: _index.md

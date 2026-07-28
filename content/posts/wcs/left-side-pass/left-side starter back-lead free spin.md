@@ -18,3 +18,4 @@ Typically for an [free spin], you would use your right hand to lead a [left prep
 [starter]: ../position/starter.md
 [left prep]: ../preps/left%20prep.md
 [free spin]: free-spin.md
+[Left-side passes]: _index.md

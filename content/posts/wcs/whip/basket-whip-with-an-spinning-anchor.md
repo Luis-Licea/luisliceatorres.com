@@ -13,3 +13,4 @@ tags: West Coast Swing
 - On step 5 raise the left hand on and release the right hand, turning the follower from step 6 thru 8 with plenty of energy so she can do a double spin. Make sure to draw a halo around her head twice.
 
 [basket whip]: basket-whip.md
+[Whips]: _index.md

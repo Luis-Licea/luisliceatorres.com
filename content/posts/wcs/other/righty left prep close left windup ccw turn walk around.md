@@ -35,3 +35,4 @@ Next pattern:
 [left]: ../handhold/left.md
 [j-hook-close-half-whp-right-windup-free-spin]: j-hook%20close%20half%20whip%20free%20spin.md
 [j-hook close half whip right windup free spin]: j-hook%20close%20half%20whip%20free%20spin.md
+[Other]: _index.md

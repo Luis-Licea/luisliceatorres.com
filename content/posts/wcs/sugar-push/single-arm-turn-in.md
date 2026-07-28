@@ -19,3 +19,4 @@ tags: West Coast Swing
 [open]: ../position/open.md
 [piston prep]: ../preps/piston.md
 [back-to-front]: ../position/back-to-front.md
+[Sugar pushes]: _index.md

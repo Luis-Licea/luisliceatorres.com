@@ -19,3 +19,4 @@ A regular [left-side pass] has a slot that looks like a line. This pattern has a
 
 [left-side pass]: left-side-pass.md
 [open]: ../position/open.md
+[Left-side passes]: _index.md

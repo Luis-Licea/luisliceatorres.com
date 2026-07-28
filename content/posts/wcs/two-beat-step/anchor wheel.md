@@ -13,3 +13,4 @@ tags: West Coast Swing
 The anchor wheel describes the anchor step variations that can be applied to anchor steps in sugar pushes, left-side passes, right-side passes, and whips.
 
 [back-check]: back-check.md
+[Two beat step]: _index.md

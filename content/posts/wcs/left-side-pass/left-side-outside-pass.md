@@ -15,3 +15,4 @@ Also known as passing tuck.
 - By step 6 the hands should go back down to about xiphoid-level.
 
 [open]: ../position/open.md
+[Left-side passes]: _index.md

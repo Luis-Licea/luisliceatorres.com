@@ -17,3 +17,4 @@ Reached via:
 [righty]: ../handhold/righty.md
 [palm-up]: ../handhold/palm-up.md
 [sugar push right shoulder slide]: ../sugar-push/sugar-push-right-shoulder-slide.md
+[Positions]: _index.md

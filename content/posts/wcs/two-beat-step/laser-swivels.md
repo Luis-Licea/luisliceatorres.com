@@ -11,3 +11,5 @@ tags: West Coast Swing
 Just like in Lindy Hop.
 
 Imagine that you are shooting lasers out of your ankles.
+
+[Two beat step]: _index.md

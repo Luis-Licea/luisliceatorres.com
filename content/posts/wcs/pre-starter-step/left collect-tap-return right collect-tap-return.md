@@ -25,3 +25,4 @@ Stay inside the slot while stepping side to side. If you step outside the slot, 
 [closed]: ../position/closed.md
 [left check]: ../anchor/left%20check.md
 [starter]: ../position/starter.md
+[Pre-starter steps]: _index.md

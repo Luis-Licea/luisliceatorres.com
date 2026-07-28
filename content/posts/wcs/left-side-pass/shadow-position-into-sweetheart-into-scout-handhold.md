@@ -36,3 +36,4 @@ Reached via:
 [free spin]: free-spin.md
 [lefty fold RAG free spin]: lefty%20fold%20RAG%20free%20spin.md
 [whip with two outside turns into over-rotated open position]: ../whip/whip%20with%20two%20outside%20turns%20into%20over-rotated%20open%20position.md
+[Left-side passes]: _index.md

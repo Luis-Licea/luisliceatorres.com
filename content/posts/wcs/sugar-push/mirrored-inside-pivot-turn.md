@@ -22,3 +22,4 @@ Variations:
 [open]: ../position/open.md
 [parallel]: ../position/parallel.md
 [righty sugar push shoulder catch into lefty]: handshake-sugar-push-shoulder-catch-into-scout.md
+[Sugar pushes]: _index.md

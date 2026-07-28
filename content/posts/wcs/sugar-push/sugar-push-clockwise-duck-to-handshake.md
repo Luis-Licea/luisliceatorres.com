@@ -18,3 +18,4 @@ Alternative name: Back-to-neck hand-slide
 - You should end in [righty] position.
 
 [righty]: ../handhold/righty.md
+[Sugar pushes]: _index.md

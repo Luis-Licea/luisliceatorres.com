@@ -26,3 +26,4 @@ Use it in a:
 [righty reverse whip]: ../whip/handshake-reverse-whip.md
 [free spin]: ../left-side-pass/free-spin.md
 [fold]: ../left-side-pass/fold.md
+[Preparation]: _index.md

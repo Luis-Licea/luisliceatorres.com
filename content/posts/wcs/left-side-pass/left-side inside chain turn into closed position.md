@@ -17,3 +17,4 @@ For the handwork,
 [open]: ../position/open.md
 [left-side inside chain turn]: left-side%20inside%20chain%20turn.md
 [closed]: ../position/closed.md
+[Left-side passes]: _index.md

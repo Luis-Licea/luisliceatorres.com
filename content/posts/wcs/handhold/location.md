@@ -61,3 +61,5 @@ An arm location can be described using the following directions:
 ```
 
 Fo example, the arm location for open position is: e5,5 w3,11, m5,11 f1-5 9,2
+
+[Handhold configurations]: _index.md

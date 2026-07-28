@@ -9,3 +9,5 @@ tags: West Coast Swing
 ← [Two beat step]
 
 Instead of stepping in place for the & step, step to the left, outside the slot, with your left foot.
+
+[Two beat step]: _index.md

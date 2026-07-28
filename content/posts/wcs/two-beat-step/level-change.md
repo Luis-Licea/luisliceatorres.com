@@ -35,3 +35,5 @@ On a left-side pass or a right-side pass, do the 3&4 such that you bend your kne
 On a left-side pass or a right-side pass, do the 5&6 such that you bend your knees on 5& and go back to normal on step 6 as you step on the slot.
 
 On a whip it would be 7&.
+
+[Two beat step]: _index.md

@@ -15,3 +15,4 @@ Reached via:
 - Sugar tuck from [open] position
 
 [open]: open.md
+[Positions]: _index.md

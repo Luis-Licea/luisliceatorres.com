@@ -18,3 +18,4 @@ A pattern that _Chuck_ Anders taught me.
 
 [open]: ../position/open.md
 [righty-down-out]: ../position/righty-down-out.md
+[Sugar pushes]: _index.md

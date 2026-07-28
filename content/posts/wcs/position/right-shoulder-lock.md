@@ -17,3 +17,4 @@ tags: West Coast Swing
 
 [right hammerlock]: right-hammerlock.md
 [closed]: closed.md
+[Positions]: _index.md

@@ -11,3 +11,5 @@ tags: West Coast Swing
 Also known as a hook-step.
 
 Instead of stepping in place for the & step, step behind your left foot with with your right foot.
+
+[Two beat step]: _index.md

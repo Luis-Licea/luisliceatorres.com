@@ -23,3 +23,4 @@ This pattern is based on the [sugar push outside pivot turn]. These are the main
 [lower]: ../handhold/lower.md
 [lefty-down-out]: ../position/lefty-down-out.md
 [half turn]: ../turn/half-turn.md
+[Sugar pushes]: _index.md

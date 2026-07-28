@@ -11,3 +11,4 @@ tags: West Coast Swing
 Use it to rotate the follower clockwise 180 degrees into a [starter] position during a whip.
 
 [starter]: ../position/starter.md
+[Preparation]: _index.md

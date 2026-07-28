@@ -16,3 +16,4 @@ tags: West Coast Swing
 
 [hustle whip]: hustle%20whip.md
 [open]: ../position/open.md
+[Whips]: _index.md

@@ -42,3 +42,4 @@ Handwork:
 [right-side inside turn]: right-side-inside-turn.md
 [open]: ../position/open.md
 [righty]: ../handhold/righty.md
+[Right-side passes]: _index.md

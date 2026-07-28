@@ -26,3 +26,4 @@ From here you can step across as if doing a [continuous whip] and repeating step
 [left-side inside chain turn]: ../left-side-pass/left-side%20inside%20chain%20turn.md
 [starter]: ../position/starter.md
 [continuous whip]: ../whip/continuous%20whip.md
+[Dips]: _index.md

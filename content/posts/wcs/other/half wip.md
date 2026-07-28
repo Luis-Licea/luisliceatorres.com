@@ -21,3 +21,4 @@ tags: West Coast Swing
 [open]: ../position/open.md
 [j-hook]: ../preps/j-hook.md
 [roman]: ../handhold/roman.md
+[Other]: _index.md

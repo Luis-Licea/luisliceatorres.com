@@ -18,3 +18,4 @@ You may do a [car-wash whip] exit.
 
 [parallel]: ../position/parallel.md
 [car-wash whip]: car-wash-whip.md
+[Whips]: _index.md

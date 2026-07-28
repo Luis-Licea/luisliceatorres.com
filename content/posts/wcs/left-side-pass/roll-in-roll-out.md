@@ -14,3 +14,4 @@ It is similar to a [free spin].
 
 [free spin]: free-spin.md
 [right]: ../handhold/right.md
+[Left-side passes]: _index.md

@@ -20,3 +20,4 @@ tags: West Coast Swing
 
 [open]: ../position/open.md
 [j-hook]: ../preps/j-hook.md
+[Whips]: _index.md

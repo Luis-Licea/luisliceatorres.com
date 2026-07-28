@@ -25,3 +25,4 @@ Handwork
 
 [open]: ../position/open.md
 [palm-down]: ../handhold/palm-down.md
+[Right-side passes]: _index.md

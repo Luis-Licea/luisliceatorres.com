@@ -24,3 +24,4 @@ The contemporary hustle whip is different from the regular [hustle whip] because
 [parallel]: ../position/parallel.md
 [open]: ../position/open.md
 [j-hook]: ../preps/j-hook.md
+[Whips]: _index.md

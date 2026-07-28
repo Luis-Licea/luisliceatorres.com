@@ -22,3 +22,4 @@ tags: West Coast Swing
 [left prep]: ../preps/left%20prep.md
 [lower]: ../handhold/lower.md
 [down-out over down]: ../handhold/down-out%20over%20down.md
+[Whips]: _index.md

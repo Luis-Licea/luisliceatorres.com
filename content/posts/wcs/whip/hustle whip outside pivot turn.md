@@ -18,3 +18,4 @@ tags: West Coast Swing
 [hustle whip]: hustle%20whip.md
 [left hammerlock]: ../position/left%20hammerlock.md
 [left-down-out]: ../position/left-down-out.md
+[Whips]: _index.md

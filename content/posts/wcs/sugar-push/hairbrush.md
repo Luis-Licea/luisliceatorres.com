@@ -23,3 +23,4 @@ If you start in a [lefty] position, the [head drape] would end in an [open] posi
 [lefty]: ../handhold/lefty.md
 [right]: ../handhold/right.md
 [open]: ../position/open.md
+[Sugar pushes]: _index.md

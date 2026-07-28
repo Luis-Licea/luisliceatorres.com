@@ -15,3 +15,4 @@ tags: West Coast Swing
 
 [closed]: ../position/closed.md
 [starter]: ../position/starter.md
+[Starter steps]: _index.md

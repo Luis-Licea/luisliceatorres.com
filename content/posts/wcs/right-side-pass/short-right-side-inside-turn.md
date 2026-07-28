@@ -24,3 +24,4 @@ It is like an L in Tetris, whereas a regular right-side pass is the straight pie
 [right-side inside turn]: right-side-inside-turn.md
 [front-check]: ../two-beat-step/front-check.md
 [back-check]: ../two-beat-step/back-check.md
+[Right-side passes]: _index.md

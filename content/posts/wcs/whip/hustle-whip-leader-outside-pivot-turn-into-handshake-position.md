@@ -22,3 +22,4 @@ A good pattern to do after this one is a [trusty left-side pass].
 [hustle whip]: hustle%20whip.md
 [righty]: ../handhold/righty.md
 [trusty left-side pass]: ../left-side-pass/trusty%20left-side%20pass.md
+[Whips]: _index.md

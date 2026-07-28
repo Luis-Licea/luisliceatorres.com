@@ -15,3 +15,5 @@ For the leader's footwork, there is no 3&4, it is only 3 and 4. Step 1 is back, 
 The follower also has the option to avoid the triple step by simply stepping forward on 1 with the right foot into point A, forward on 2 with the left foot while having the right foot plant fully flexed and still positioned on point A. Compression will happen on 3& like usual, and the right foot will rotate clockwise around point A on 4 to perform the outside turn.
 
 Followers also have the advanced option to perform no-triple sugar tucks by kicking with the right leg on 2 and using the leg's momentums to propel oneself through the turn.
+
+[Sugar pushes]: _index.md

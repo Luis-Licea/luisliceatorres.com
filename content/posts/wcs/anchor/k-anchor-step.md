@@ -25,3 +25,4 @@ This is a stylized version of the regular triple-step anchor step. You should be
 Whenever you square your hips, you walk out of an anchor step looking like an I. The goal is to look like a K or a Ʞ.
 
 [left prep]: ../preps/left%20prep.md
+[Anchors]: _index.md

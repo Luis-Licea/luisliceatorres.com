@@ -17,3 +17,4 @@ Pattern suggestion:
 - On a [right-side inside turn], replace steps 5&6 with a sweep.
 
 [right-side inside turn]: ../right-side-pass/right-side-inside-turn.md
+[Two beat step]: _index.md

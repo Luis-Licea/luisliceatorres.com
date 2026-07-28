@@ -17,3 +17,4 @@ Pattern suggestion:
 - On a [left-side pass], replace steps 5&6 with a sweep.
 
 [left-side pass]: ../left-side-pass/left-side-pass.md
+[Two beat step]: _index.md

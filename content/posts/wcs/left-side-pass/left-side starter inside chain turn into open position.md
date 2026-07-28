@@ -25,3 +25,4 @@ Whenever you are in a [closed] or [starter] position, your first two steps are h
 [starter]: ../position/starter.md
 [left prep]: ../preps/left%20prep.md
 [open]: ../position/open.md
+[Left-side passes]: _index.md

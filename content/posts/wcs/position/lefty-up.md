@@ -12,3 +12,4 @@ This is the same as the [righty] position with the [palm-up].
 
 [righty]: ../handhold/righty.md
 [palm-up]: ../handhold/palm-up.md
+[Positions]: _index.md

@@ -13,3 +13,4 @@ tags: West Coast Swing
 
 [hustle whip inside pass turn into open position]: hustle%20whip%20inside%20pass%20turn%20into%20open%20position.md
 [parallel]: ../position/parallel.md
+[Whips]: _index.md

@@ -20,3 +20,5 @@ In the context of an anchor:
 In any other context:
 
 - Step towards 9:00 with the left foo.
+
+[Anchors]: _index.md

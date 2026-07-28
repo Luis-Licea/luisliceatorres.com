@@ -7,3 +7,5 @@ description: ""
 ← [Turn]
 
 Clockwise (abbreviation)
+
+[Turn]: _index.md

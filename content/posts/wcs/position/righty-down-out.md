@@ -26,3 +26,4 @@ Leads to:
 [apache whip]: ../whip/apache-whip.md
 [hairbrush]: ../sugar-push/hairbrush.md
 [righty reverse whip]: ../whip/handshake-reverse-whip.md
+[Positions]: _index.md

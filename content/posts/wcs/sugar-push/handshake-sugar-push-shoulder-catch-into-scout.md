@@ -18,3 +18,4 @@ A pattern that Zach taught me.
 - End in a perpendicular [lefty] position.
 
 [lefty]: ../handhold/lefty.md
+[Sugar pushes]: _index.md

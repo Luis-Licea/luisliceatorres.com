@@ -31,3 +31,4 @@ Next pattern suggestion:
 [left-side outside pass]: ../left-side-pass/left-side-outside-pass.md
 [left-side starter outside turn into a righty-down-out position]: ../left-side-pass/left-side%20starter%20outside%20turn%20into%20a%20righty-down-out%20position.md
 [righty reverse whip]: handshake-reverse-whip.md
+[Whips]: _index.md

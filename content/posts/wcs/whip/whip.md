@@ -19,3 +19,4 @@ Start in an [open] position. On 1 you step back while performing a small [j-hook
 
 [open]: ../position/open.md
 [j-hook]: ../preps/j-hook.md
+[Whips]: _index.md

@@ -31,3 +31,4 @@ Leads to:
 [left-side inside chain turn into closed position]: ../left-side-pass/left-side%20inside%20chain%20turn%20into%20closed%20position.md
 [closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md
 [right left-side pass inside chain turn]: ../right-side-pass/right%20left-side%20inside%20chain%20turn.md
+[Positions]: _index.md

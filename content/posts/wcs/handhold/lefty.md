@@ -29,3 +29,4 @@ Examples:
 [righty]: righty.md
 [behind-the-back whip]: ../whip/behind-the-back-whip.md
 [right]: right.md
+[Handhold configurations]: _index.md

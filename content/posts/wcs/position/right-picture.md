@@ -15,3 +15,4 @@ Reached via:
 - [righty-down-out left-side pass inside chain turn right picture hold walk around into open position]
 
 [righty-down-out left-side pass inside chain turn right picture hold walk around into open position]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open%20position.md
+[Positions]: _index.md

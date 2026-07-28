@@ -29,3 +29,4 @@ Next pattern suggestion:
 [head drape]: head%20drape.md
 [open]: ../position/open.md
 [head drape into starter]: head%20drape%20into%20starter.md
+[Sugar pushes]: _index.md

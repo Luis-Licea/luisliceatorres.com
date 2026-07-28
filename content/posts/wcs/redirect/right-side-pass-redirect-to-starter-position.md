@@ -14,3 +14,4 @@ Quickly going from facing 3:00 to 9:00 makes this pattern look dynamic.
 
 [right-side pass redirect]: right-side-pass-redirect.md
 [starter]: ../position/starter.md
+[Redirects]: _index.md

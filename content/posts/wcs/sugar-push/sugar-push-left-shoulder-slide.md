@@ -19,3 +19,4 @@ tags: West Coast Swing
 [parallel]: ../position/parallel.md
 [lefty]: ../handhold/lefty.md
 [lefty-up]: ../position/lefty-up.md
+[Sugar pushes]: _index.md

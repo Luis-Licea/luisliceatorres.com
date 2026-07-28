@@ -17,3 +17,4 @@ tags: West Coast Swing
 [left-side pass]: left-side-pass.md
 [open]: ../position/open.md
 [left prep]: ../preps/left%20prep.md
+[Left-side passes]: _index.md

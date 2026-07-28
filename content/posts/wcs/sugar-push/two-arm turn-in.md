@@ -12,3 +12,4 @@ Same as [single-arm turn-in], but use both hands to do a [left hammerlock]. It i
 
 [single-arm turn-in]: single-arm-turn-in.md
 [left hammerlock]: ../position/left%20hammerlock.md
+[Sugar pushes]: _index.md

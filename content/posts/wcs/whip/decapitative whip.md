@@ -16,3 +16,4 @@ tags: West Coast Swing
 [righty reverse whip]: handshake-reverse-whip.md
 [righty]: ../handhold/righty.md
 [j-hook]: ../preps/j-hook.md
+[Whips]: _index.md

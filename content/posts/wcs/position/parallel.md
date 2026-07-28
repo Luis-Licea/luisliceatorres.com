@@ -19,3 +19,4 @@ Reached via:
 
 [contemporary hustle whip]: ../whip/contemporary%20hustle%20whip.md
 [right-side inside pass into parallel position]: ../right-side-pass/right-side%20inside%20pass%20into%20parallel%20position.md
+[Positions]: _index.md

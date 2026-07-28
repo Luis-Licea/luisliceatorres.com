@@ -24,3 +24,4 @@ tags: West Coast Swing
 [left shoulder-lock]: ../position/left-shoulder-lock.md
 [starter]: ../position/starter.md
 [open]: ../position/open.md
+[Whips]: _index.md

@@ -14,3 +14,4 @@ It looks like a [basket whip] with a tuck turn exit.
 - On step 5 raise the left hand (like in a tuck turn) and release the right hand, turning the follower from steps 6 thru 8.
 
 [basket whip]: basket-whip.md
+[Whips]: _index.md

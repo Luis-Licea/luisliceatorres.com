@@ -12,3 +12,4 @@ A leader [left hammerlock]. A [closed] position variation. The leader stands fac
 
 [left hammerlock]: left%20hammerlock.md
 [closed]: closed.md
+[Positions]: _index.md

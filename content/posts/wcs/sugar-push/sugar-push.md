@@ -43,3 +43,4 @@ Footwork:
 - There are 12 knee flexes. At the knee flexes two and four are independent of each other.
 
 [open]: ../position/open.md
+[Sugar pushes]: _index.md

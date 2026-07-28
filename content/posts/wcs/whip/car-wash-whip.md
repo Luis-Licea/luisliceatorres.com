@@ -15,3 +15,4 @@ tags: West Coast Swing
 
 [right]: ../handhold/right.md
 [parallel]: ../position/parallel.md
+[Whips]: _index.md

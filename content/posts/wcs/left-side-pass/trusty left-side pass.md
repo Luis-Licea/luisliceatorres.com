@@ -17,3 +17,4 @@ A pattern that Ray _Trusty_ taught me.
 
 [righty]: ../handhold/righty.md
 [open]: ../position/open.md
+[Left-side passes]: _index.md

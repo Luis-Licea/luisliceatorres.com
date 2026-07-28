@@ -36,3 +36,4 @@ Alternative explanation:
 [sugar push]: sugar-push.md
 [open]: ../position/open.md
 [righty]: ../handhold/righty.md
+[Sugar pushes]: _index.md

@@ -19,3 +19,4 @@ tags: West Coast Swing
 [parallel]: ../position/parallel.md
 [basket whip]: basket-whip.md
 [righty]: ../handhold/righty.md
+[Whips]: _index.md

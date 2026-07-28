@@ -28,3 +28,4 @@ Next pattern suggestions:
 [righty-down-out]: ../position/righty-down-out.md
 [hairbrush]: ../sugar-push/hairbrush.md
 [righty reverse whip]: ../whip/handshake-reverse-whip.md
+[Left-side passes]: _index.md

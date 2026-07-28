@@ -12,3 +12,4 @@ This is a mirror image of the [left] [palm-down] position.
 
 [left]: ../handhold/left.md
 [palm-down]: ../handhold/palm-down.md
+[Positions]: _index.md

@@ -11,3 +11,4 @@ tags: West Coast Swing
 Similar to a [righty], but rather than grasping the palm, you grasp the wrist.
 
 [righty]: righty.md
+[Handhold configurations]: _index.md

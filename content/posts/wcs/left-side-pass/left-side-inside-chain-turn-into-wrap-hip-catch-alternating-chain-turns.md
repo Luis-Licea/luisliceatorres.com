@@ -52,3 +52,4 @@ The initial 7&8 inside chain turn is done with the left hand, but you must switc
 [closed]: ../position/closed.md
 [open]: ../position/open.md
 [starter]: ../position/starter.md
+[Left-side passes]: _index.md

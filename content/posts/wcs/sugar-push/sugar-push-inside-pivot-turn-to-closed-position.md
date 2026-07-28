@@ -14,3 +14,4 @@ Specifically, during the turn, place your right-hand fingers in between the foll
 
 [sugar push inside pivot turn]: sugar-push-inside-pivot-turn.md
 [closed]: ../position/closed.md
+[Sugar pushes]: _index.md

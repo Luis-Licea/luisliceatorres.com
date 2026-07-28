@@ -18,3 +18,4 @@ tags: West Coast Swing
 [open]: ../position/open.md
 [right-side inside turn]: right-side-inside-turn.md
 [parallel]: ../position/parallel.md
+[Right-side passes]: _index.md

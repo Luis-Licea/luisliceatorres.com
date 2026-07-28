@@ -34,3 +34,4 @@ As for the handwork:
 [open]: ../position/open.md
 [left prep]: ../preps/left%20prep.md
 [free spin]: free-spin.md
+[Left-side passes]: _index.md

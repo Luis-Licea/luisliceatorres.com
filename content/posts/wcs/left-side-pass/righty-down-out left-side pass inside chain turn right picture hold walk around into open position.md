@@ -22,3 +22,4 @@ tags: West Coast Swing
 [right picture]: ../position/right-picture.md
 [left prep]: ../preps/left%20prep.md
 [open]: ../position/open.md
+[Left-side passes]: _index.md

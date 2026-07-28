@@ -18,3 +18,4 @@ Reached via:
 
 [open]: ../position/open.md
 [right right-side inside turn]: ../right-side-pass/right%20right-side%20inside%20turn.md
+[Handhold configurations]: _index.md

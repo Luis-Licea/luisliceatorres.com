@@ -9,3 +9,5 @@ tags: West Coast Swing
 ← [Handhold configurations]
 
 The left and right hand can be oriented so the palm points to the right.
+
+[Handhold configurations]: _index.md

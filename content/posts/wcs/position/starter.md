@@ -35,3 +35,4 @@ Leads to:
 [left-side starter inside chain turn into open position]: ../left-side-pass/left-side%20starter%20inside%20chain%20turn%20into%20open%20position.md
 [fold]: ../left-side-pass/fold.md
 [closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md
+[Positions]: _index.md

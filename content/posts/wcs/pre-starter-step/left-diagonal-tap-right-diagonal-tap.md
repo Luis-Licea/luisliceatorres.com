@@ -17,3 +17,4 @@ This groove can be turned into a [forward tap forward triple].
 [open]: ../position/open.md
 [closed]: ../position/closed.md
 [forward tap forward triple]: ../starter-step/forward%20tap%20forward%20triple.md
+[Pre-starter steps]: _index.md

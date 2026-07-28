@@ -16,3 +16,4 @@ tags: West Coast Swing
 [right]: ../handhold/right.md
 [free spin]: free-spin.md
 [open]: ../position/open.md
+[Left-side passes]: _index.md

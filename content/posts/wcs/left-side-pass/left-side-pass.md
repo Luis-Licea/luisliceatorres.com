@@ -15,3 +15,4 @@ tags: West Coast Swing
 - On steps 5&6 do an anchor step, such that another 45 degrees are added on step 5.
 
 [open]: ../position/open.md
+[Left-side passes]: _index.md

@@ -14,3 +14,4 @@ Make sure this hand preparation is done at waist level, not a chest level, so it
 
 [righty]: ../handhold/righty.md
 [closed]: ../position/closed.md
+[Preparation]: _index.md

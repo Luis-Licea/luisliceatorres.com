@@ -20,3 +20,4 @@ As for the handwork:
 [open]: ../position/open.md
 [left-side pass]: left-side-pass.md
 [left prep]: ../preps/left%20prep.md
+[Left-side passes]: _index.md

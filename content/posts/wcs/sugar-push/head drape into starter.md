@@ -25,3 +25,4 @@ Next pattern suggestion:
 [open]: ../position/open.md
 [starter]: ../position/starter.md
 [closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md
+[Sugar pushes]: _index.md

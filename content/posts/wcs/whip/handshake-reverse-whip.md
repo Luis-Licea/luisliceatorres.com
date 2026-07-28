@@ -21,3 +21,4 @@ tags: West Coast Swing
 [L-hook]: ../preps/l-hook.md
 [starter]: ../position/starter.md
 [open]: ../position/open.md
+[Whips]: _index.md

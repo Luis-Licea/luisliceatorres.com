@@ -17,3 +17,4 @@ Next pattern suggestion:
 
 [right]: ../handhold/right.md
 [free spin]: ../left-side-pass/free-spin.md
+[Whips]: _index.md

@@ -17,3 +17,4 @@ tags: West Coast Swing
 
 [right]: ../handhold/right.md
 [left-side outside pass]: ../left-side-pass/left-side-outside-pass.md
+[Right-side passes]: _index.md

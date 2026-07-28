@@ -24,3 +24,4 @@ Next pattern suggestion:
 [righty]: ../handhold/righty.md
 [right prep]: ../preps/right%20prep.md
 [head drape into starter]: ../sugar-push/head%20drape%20into%20starter.md
+[Right-side passes]: _index.md
