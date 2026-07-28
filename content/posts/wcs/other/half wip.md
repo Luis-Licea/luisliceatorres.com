@@ -1,5 +1,5 @@
 ---
-title: "half hip"
+title: "half whip"
 date: 2026-06-26T00:41:17-05:00
 params:
   beats: 4
