@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Whips]
-
 A pattern that Howard Rodriguez taught me.
 
 - The footwork and handwork are the same as a regular [hustle whip] up to step 4.

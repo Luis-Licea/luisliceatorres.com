@@ -8,8 +8,6 @@ tags:
   - Anchor Wheel
 ---
 
-← [Anchors]
-
 - Step towards 10:30.
 
 [Anchors]: _index.md

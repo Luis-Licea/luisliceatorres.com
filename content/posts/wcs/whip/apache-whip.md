@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Whips]
-
 Not to be confused with the [behind-the-back whip].
 
 - Start in an [open] position.

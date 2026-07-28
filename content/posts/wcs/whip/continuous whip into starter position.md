@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Whips]
-
 - Start in an [open] position.
 - Then go into a [continuous whip] after 3& or the first 5.
 - Then settle on 6 to go into a [starter] position.

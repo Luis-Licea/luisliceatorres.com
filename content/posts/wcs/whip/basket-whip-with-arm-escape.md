@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Whips]
-
 - Start from an [open] or [parallel] position.
 - Everything is the same as a [basket whip] up to 4.
 - Don't let your right hand go of the follower's left hand for the entire pattern.

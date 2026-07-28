@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Anchors]
-
 An improved anchor step that Damon D'Amico taught me.
 
 This is a stylized version of the regular triple-step anchor step. You should be able to use it all the time instead of a regular anchor step.

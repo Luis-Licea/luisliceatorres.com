@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [West Coast Swing Notes]
-
 This page is meant to create new front matter boiler plate for Hugo posts.
 
 <style>
@@ -106,4 +104,4 @@ tags: West Coast Swing
     <button class="copy" onclick="copyToClipboard('front-matter')">Copy</button>
 </div>
 
-[West Coast Swing Notes]: _index.md
+[West Coast Swing Notes]: ../_index.md

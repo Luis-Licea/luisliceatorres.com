@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Positions]
-
 This is a mirror image of the [left] [palm-up] position.
 
 [left]: ../handhold/left.md

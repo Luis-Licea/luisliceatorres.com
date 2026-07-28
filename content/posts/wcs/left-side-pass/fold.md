@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Left-side passes]
-
 - Start from an [open] position. The footwork can be the same as in a [left-side pass]. However, it looks better if on step 4 your body faces 9 o'clock because the follower is also facing 9 o'clock.
 - On 5&6 anchor step to face 6 o'clock while the follower faces 12 o'clock.
 - End in an [open] position.

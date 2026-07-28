@@ -7,8 +7,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Right-side passes]
-
 The footwork is the same as a right side pass up to but not including four.
 
 - On 4, step on left foot so weight is directly under left foot.

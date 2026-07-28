@@ -9,8 +9,6 @@ tags:
   - 8 beat
 ---
 
-← [Other]
-
 - Start in an [open] position
 - On 1, step back with the left foot
 - On 1, [j-hook]

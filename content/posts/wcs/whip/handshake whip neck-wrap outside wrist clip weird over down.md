@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Whips]
-
 - Start in a [righty] position.
 - On 1, step back.
 - On 2, lead a [left prep]? Is it a chain turn or a pivot turn or just a turn?

@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Two beat step]
-
 A slide is different from a sweep because a sweep does not require your to build momentum by lifting your free leg and standing on the ball of your other foot. Also, a sweep is a circular clockwise or counter-clockwise motion, whereas a slide is unidirectional.
 
 There are at least 10 general ways in which you can slide, with 5 ways for each foot.

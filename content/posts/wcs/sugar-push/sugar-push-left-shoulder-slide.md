@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Sugar pushes]
-
 - Start in a [right] or [parallel] position.
 - The footwork is the same as in a sugar push. The only difference is the handwork and the middle-body work.
 - The handwork on 1 and 2 is bringing your right hand over your head and then to your left shoulder. The palm of your hand should point up and be parallel to the floor on 1 to create a frame that looks like an upside-down L (Γo) so that your head will go under the frame. In specific, your right hand should be about 1 inch above your head and the palm of your left hand should be horizontal and your fingers should point at 3 o'clock whenever the hand is over your head, and your right wrist should be aligned with your left ear.

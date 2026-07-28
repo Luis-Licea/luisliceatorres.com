@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Turn]
-
 A 180 degree traveling turn that happens in 2 beats.
 
 - Begin facing 6:00 while anchoring on the left foot.

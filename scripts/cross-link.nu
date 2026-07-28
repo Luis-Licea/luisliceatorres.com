@@ -26,12 +26,12 @@ for file in $files {
     if $root != $rootFile {
         error make { msg: $"Unexpected root: ($root)" }
     }
-    print $"($file): ($index)"
+    # print $"($file): ($index)"
     let title = $file2title | get $index
     let goBack = $"($arrow) [($rootTitle)] ($arrow) [($title)]"
 
     let contents = open --raw $file
-    if not ($contents | str contains '←') {
+    if not ($contents | str contains $arrow) {
         let fixedContent = $contents | str replace --regex '(?s)(-{3})(.*?)?(-{3})' $"$0\n\n($goBack)"
         $fixedContent | save $file --force
     } else {

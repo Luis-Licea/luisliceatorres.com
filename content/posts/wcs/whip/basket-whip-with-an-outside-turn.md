@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Whips]
-
 It looks like a [basket whip] with a tuck turn exit.
 
 - It is the same as a [basket whip] up to step 4.

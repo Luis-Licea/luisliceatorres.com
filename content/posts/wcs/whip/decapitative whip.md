@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Whips]
-
 - A variation of a [righty reverse whip].
 - It requires a [righty] hold.
 - Do a [j-hook], but on step 3 don't release her right hand, go over her head.

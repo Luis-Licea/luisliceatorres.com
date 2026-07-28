@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Whips]
-
 - It requires a [right] hold or a [parallel] hold.
 - Be in a [right] hold by step 4.
 - Same as whip up to step 4, on 5 don't do a hook step, do a cross step forward. Then turn counter-clockwise on 6 and do an anchor step 7&8. I think in step 5 you switch hands (from left to right) and bring your right hand to your lower back, signaling her to go back.

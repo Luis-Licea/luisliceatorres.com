@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Sugar pushes]
-
 Alternate names:
 
 - Sugar push clockwise hand change

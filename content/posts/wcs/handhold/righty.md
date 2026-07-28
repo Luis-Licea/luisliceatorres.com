@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Handhold configurations]
-
 Leader right to follower right handhold.
 
 This is the same as the [open] position, but it requires a right-to-right hand connection instead of a left-to-right hand connection, sort of like the characters |/|.

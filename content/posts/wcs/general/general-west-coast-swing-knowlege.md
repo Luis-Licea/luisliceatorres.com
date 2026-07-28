@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [West Coast Swing Notes]
-
 ## General West Coast Swing knowledge
 
 - There are 6 pattern types:
@@ -40,4 +38,4 @@ There are many elements in West Coast Swing dancing:
 - A collect-tap-return step involves collecting the free foot, tapping with the free foot, and returning the free foot to its original position.
 - Replacing your foot means taking it off the ground and placing it back on the same spot.
 
-[West Coast Swing Notes]: _index.md
+[West Coast Swing Notes]: ../_index.md

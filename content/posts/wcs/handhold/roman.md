@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Handhold configurations]
-
 Similar to a [righty], but rather than grasping the palm, you grasp the wrist.
 
 [righty]: righty.md

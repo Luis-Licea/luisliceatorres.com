@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Sugar pushes]
-
 - The footwork is the same as a [sugar push inside pivot turn].
 
 - Start in a [right] position.

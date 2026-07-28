@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Sugar pushes]
-
 Alternative name: Back-to-neck hand-slide
 
 - Start in [open position].

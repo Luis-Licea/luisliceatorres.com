@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Two beat step]
-
 A brush step is different from a sweep because it does not have a rotating motion about the hip. A brush is also different from a slide because a slide is a progressive move, whereas a brush is an stationary move that resembles a kick.
 
 This pattern takes 2 beats. The pawing takes 1 beat, and the kicking and coming back to a stable stance takes 1 beat.

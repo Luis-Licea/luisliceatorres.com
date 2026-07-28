@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Whips]
-
 - The footwork is the same as in a whip.
 - For the handwork, a [parallel] handhold is necessary.
 - Open the arms on 1,2 and close them by 3&.

@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Two beat step]
-
 Also known as a hook-step.
 
 Instead of stepping in place for the & step, step behind your left foot with with your right foot.

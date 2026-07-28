@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Whips]
-
 A pattern that Zach taught me.
 
 The contemporary hustle whip is different from the regular [hustle whip] because you do not "open the newspaper" on the 1-and-2 or 5-and-6. If the follower is not ready, opening the newspaper can hurt the follower (that is what Amber told me). The contemporary hustle whip is also different because it does not require a [parallel] handhold at the start.

@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Turn]
-
 A traveling 180 degree turn in which the weight changes from one foot to the other.
 
 This turn is different from a [pivot turn] because it happens on the ball of the foot or the toes. It does not involve the heels.

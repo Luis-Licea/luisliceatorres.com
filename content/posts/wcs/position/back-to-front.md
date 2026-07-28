@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Positions]
-
 The follower and the leader face in the same direction while the follower stands in front of the leader while holding the leader's hand in a regular handhold at waist-level.
 
 Reached via:

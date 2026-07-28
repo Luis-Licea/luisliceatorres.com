@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Positions]
-
 This is the same as the [righty] position with the [palm-up].
 
 Reached via:

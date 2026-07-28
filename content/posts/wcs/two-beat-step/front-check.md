@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Two beat step]
-
 Also known as a cross-step.
 
 Instead of stepping in place for the & step, step on front of your left foot with with your right foot.

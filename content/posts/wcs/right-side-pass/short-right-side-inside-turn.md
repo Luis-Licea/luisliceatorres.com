@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Right-side passes]
-
 Also known as a short right-side pass.
 
 A variation of the [right-side inside turn].

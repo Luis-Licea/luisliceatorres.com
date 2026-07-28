@@ -6,8 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-← [Positions]
-
 The leader’s left-hand ring and middle fingers point to the left at 9:00 while the leader faces 12:00.
 
 [Positions]: _index.md
