@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 - Start in an [open] position.
 - On 1-4, do a {{%a "same-side whip" %}}.
@@ -22,4 +22,4 @@ tags: West Coast Swing
 [pivot turn]: ../turn/pivot-turn.md
 [palm-up-elbow-up]: ../handhold/palm-up-elbow-up.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

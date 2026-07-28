@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Sugar pushes]
+→ [West Coast Swing] → [Sugar pushes]
 
 This pattern is based on the [sugar push outside pivot turn]. These are the main differences:
 
@@ -24,4 +24,4 @@ This pattern is based on the [sugar push outside pivot turn]. These are the main
 [lefty-down-out]: ../position/lefty-down-out.md
 [half turn]: ../turn/half-turn.md
 [Sugar pushes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

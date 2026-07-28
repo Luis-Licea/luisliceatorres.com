@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Dips]
+→ [West Coast Swing] → [Dips]
 
 This is an 6 beat pattern elongated into an 8 beat pattern because the anchor step is 4 beats to allow the follower to go into [closed] position. The actual dip happens on beat 5.
 
@@ -27,4 +27,4 @@ From here you can step across as if doing a [continuous whip] and repeating step
 [starter]: ../position/starter.md
 [continuous whip]: ../whip/continuous%20whip.md
 [Dips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

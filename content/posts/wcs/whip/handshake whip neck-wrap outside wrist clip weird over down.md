@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 - Start in a [righty] position.
 - On 1, step back.
@@ -23,4 +23,4 @@ tags: West Coast Swing
 [lower]: ../handhold/lower.md
 [down-out over down]: ../handhold/down-out%20over%20down.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

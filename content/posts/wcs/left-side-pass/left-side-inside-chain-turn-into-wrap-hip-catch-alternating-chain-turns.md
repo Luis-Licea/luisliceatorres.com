@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Left-side passes]
+→ [West Coast Swing] → [Left-side passes]
 
 - Start in a [parallel] position.
 - Step 1 is back and to the right.
@@ -53,4 +53,4 @@ The initial 7&8 inside chain turn is done with the left hand, but you must switc
 [open]: ../position/open.md
 [starter]: ../position/starter.md
 [Left-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Sugar pushes]
+→ [West Coast Swing] → [Sugar pushes]
 
 - Start in a [right] or [parallel] position.
 - The footwork is the same as in a sugar push. The only difference is the handwork and the middle-body work.
@@ -20,4 +20,4 @@ tags: West Coast Swing
 [lefty]: ../handhold/lefty.md
 [lefty-up]: ../position/lefty-up.md
 [Sugar pushes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

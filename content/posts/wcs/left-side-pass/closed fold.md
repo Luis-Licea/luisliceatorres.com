@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Left-side passes]
+→ [West Coast Swing] → [Left-side passes]
 
 - A [fold] from [closed] position.
 - On 1 and 2 steps backwards because you're in close position you need two steps backwards instead of one.
@@ -14,4 +14,4 @@ tags: West Coast Swing
 [fold]: fold.md
 [closed]: ../position/closed.md
 [Left-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Left-side passes]
+→ [West Coast Swing] → [Left-side passes]
 
 A [right] unconnected [right-side inside chain turn].
 
@@ -25,4 +25,4 @@ A [right] unconnected [right-side inside chain turn].
 [left prep]: ../preps/left%20prep.md
 [open]: ../position/open.md
 [Left-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

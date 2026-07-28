@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Left-side passes]
+→ [West Coast Swing] → [Left-side passes]
 
 Also known as a tuck turn.
 
@@ -29,4 +29,4 @@ Next pattern suggestions:
 [hairbrush]: ../sugar-push/hairbrush.md
 [righty reverse whip]: ../whip/handshake-reverse-whip.md
 [Left-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Redirects]
+→ [West Coast Swing] → [Redirects]
 
 Fix footwork.
 
@@ -23,4 +23,4 @@ For the follower, step 4 should be towards 12 o'clock so the 5&6 can be a proper
 [closed]: ../position/closed.md
 [open]: ../position/open.md
 [Redirects]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

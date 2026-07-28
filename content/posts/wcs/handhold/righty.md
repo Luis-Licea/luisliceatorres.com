@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Handhold configurations]
+→ [West Coast Swing] → [Handhold configurations]
 
 Leader right to follower right handhold.
 
@@ -21,4 +21,4 @@ Reached via:
 [right-side inside turn lead inside turn into righty position]: ../right-side-pass/right-side%20inside%20turn%20lead%20inside%20turn%20into%20righty%20position.md
 [sugar push right shoulder slide]: ../sugar-push/sugar-push-right-shoulder-slide.md
 [Handhold configurations]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Two beat step]
+→ [West Coast Swing] → [Two beat step]
 
 [Chuck Anders] introduced me to the concept of the anchor wheel, and how the anchor triple-step can be replaced with a side-, a front-, or a [back-check].
 
@@ -14,4 +14,4 @@ The anchor wheel describes the anchor step variations that can be applied to anc
 
 [back-check]: back-check.md
 [Two beat step]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Left-side passes]
+→ [West Coast Swing] → [Left-side passes]
 
 - The footwork is the same as a [left-side pass]. The handwork is different.
 - Start from an [open] position.
@@ -18,4 +18,4 @@ tags: West Coast Swing
 [open]: ../position/open.md
 [left prep]: ../preps/left%20prep.md
 [Left-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

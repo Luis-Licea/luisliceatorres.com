@@ -8,11 +8,11 @@ tags:
   - Anchor Wheel
 ---
 
-→ [West Coast Swing Notes] → [Anchors]
+→ [West Coast Swing] → [Anchors]
 
 Instead of stepping in place for the & step, step to the right, outside the slot, with your right foot.
 
 - Step towards 6:00.
 
 [Anchors]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

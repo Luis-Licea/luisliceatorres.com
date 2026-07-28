@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 A pattern that Zach taught me.
 
@@ -25,4 +25,4 @@ The contemporary hustle whip is different from the regular [hustle whip] because
 [open]: ../position/open.md
 [j-hook]: ../preps/j-hook.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

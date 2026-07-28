@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Right-side passes]
+→ [West Coast Swing] → [Right-side passes]
 
 Technically speaking this is a right side inside turn.
 
@@ -26,4 +26,4 @@ Handwork
 [open]: ../position/open.md
 [palm-down]: ../handhold/palm-down.md
 [Right-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

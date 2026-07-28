@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 It looks like a [basket whip] with a tuck turn exit.
 
@@ -15,4 +15,4 @@ It looks like a [basket whip] with a tuck turn exit.
 
 [basket whip]: basket-whip.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Left-side passes]
+→ [West Coast Swing] → [Left-side passes]
 
 - A pattern that [Bob Bowlby] and Joan Peeples taught me.
 
@@ -19,4 +19,4 @@ tags: West Coast Swing
 [left prep]: ../preps/left%20prep.md
 [closed]: ../position/closed.md
 [Left-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

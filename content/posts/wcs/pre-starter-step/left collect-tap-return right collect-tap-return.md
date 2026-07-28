@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Pre-starter steps]
+→ [West Coast Swing] → [Pre-starter steps]
 
 - Start an [open] or [closed] position or standing in split-weight.
 - On 1 do a [left check] at 9:00 with your left foot and put your weight on your left foot.
@@ -26,4 +26,4 @@ Stay inside the slot while stepping side to side. If you step outside the slot, 
 [left check]: ../anchor/left%20check.md
 [starter]: ../position/starter.md
 [Pre-starter steps]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

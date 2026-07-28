@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Sugar pushes]
+→ [West Coast Swing] → [Sugar pushes]
 
 The footwork is the same as a [sugar push inside pivot turn], and the handwork is the same up to step 3&. For the handwork, on 3& you should see the follower's back, so place your right hand onto the followers left shoulder blade to achieve a [closed] position as the turn finishes and you step forward on 4.
 
@@ -15,4 +15,4 @@ Specifically, during the turn, place your right-hand fingers in between the foll
 [sugar push inside pivot turn]: sugar-push-inside-pivot-turn.md
 [closed]: ../position/closed.md
 [Sugar pushes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

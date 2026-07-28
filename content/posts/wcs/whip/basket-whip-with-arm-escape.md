@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 - Start from an [open] or [parallel] position.
 - Everything is the same as a [basket whip] up to 4.
@@ -20,4 +20,4 @@ tags: West Coast Swing
 [basket whip]: basket-whip.md
 [righty]: ../handhold/righty.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

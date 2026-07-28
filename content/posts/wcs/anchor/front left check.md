@@ -8,9 +8,9 @@ tags:
   - Anchor Wheel
 ---
 
-→ [West Coast Swing Notes] → [Anchors]
+→ [West Coast Swing] → [Anchors]
 
 - Step towards 10:30.
 
 [Anchors]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

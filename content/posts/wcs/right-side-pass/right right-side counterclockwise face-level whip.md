@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Right-side passes]
+→ [West Coast Swing] → [Right-side passes]
 
 - Begin in a [right] position.
 - On 1 step back with left foot.
@@ -15,4 +15,4 @@ tags: West Coast Swing
 [right]: ../handhold/right.md
 [left prep]: ../preps/left%20prep.md
 [Right-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

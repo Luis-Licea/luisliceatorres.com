@@ -6,9 +6,9 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Turn]
+→ [West Coast Swing] → [Turn]
 
 A traveling turn that uses normal, cross, or hook steps.
 
 [Turn]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

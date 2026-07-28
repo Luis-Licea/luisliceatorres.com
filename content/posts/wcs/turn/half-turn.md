@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Turn]
+→ [West Coast Swing] → [Turn]
 
 A 180 degree traveling turn that happens in 2 beats.
 
@@ -18,4 +18,4 @@ A 180 degree traveling turn that happens in 2 beats.
 This is the footwork that the follower should do a the beginning of a whip.
 
 [Turn]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

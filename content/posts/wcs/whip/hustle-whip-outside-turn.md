@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 - The outside turn requires a [right] handhold.
 - On 5 release your left hand and use your right hand to lead a 1.5 outside turn into an anchor step. You should end in a [right] position.
@@ -18,4 +18,4 @@ Next pattern suggestion:
 [right]: ../handhold/right.md
 [free spin]: ../left-side-pass/free-spin.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

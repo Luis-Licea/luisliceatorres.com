@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Starter steps]
+→ [West Coast Swing] → [Starter steps]
 
 - Start in [closed] position.
 - On 1&2 do a triple step with your left foot pointing at 10:00 as you move in the 9:00 direction.
@@ -16,4 +16,4 @@ tags: West Coast Swing
 [closed]: ../position/closed.md
 [starter]: ../position/starter.md
 [Starter steps]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

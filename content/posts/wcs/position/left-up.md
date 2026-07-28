@@ -6,9 +6,9 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Positions]
+→ [West Coast Swing] → [Positions]
 
 The leader's ring and middle fingers point up.
 
 [Positions]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

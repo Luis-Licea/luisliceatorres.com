@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Anchors]
+→ [West Coast Swing] → [Anchors]
 
 An improved anchor step that Damon D'Amico taught me.
 
@@ -26,4 +26,4 @@ Whenever you square your hips, you walk out of an anchor step looking like an I.
 
 [left prep]: ../preps/left%20prep.md
 [Anchors]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

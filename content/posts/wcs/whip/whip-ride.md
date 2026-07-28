@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 A leader cannot lead a ride, but he can strongly coax the follower onto a ride. In a ride, the follower stands on one leg as the lead walks around her while maintaining a closed position, causing her to rotate in place. Maintaining balance is very difficult for the follower. Both the lead and the follower must know what they are doing.
 
@@ -18,4 +18,4 @@ By not being able to lead a ride, I mean to say that there is nothing that the l
 - Every step after the 4 must be a half-step. In other words, 4 & 5 & 6 & 7 & 8, as opposed to 4 5 6 7 8. Short, shuffling, smooth, fast steps are better for balance than single 1-beat steps. Make sure not the push or pull the follower off-balance. She is merely using your right arm as a rest while you both rotate. You are providing angular momentum with your right arm, but not pushing or pulling, just holding.
 
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

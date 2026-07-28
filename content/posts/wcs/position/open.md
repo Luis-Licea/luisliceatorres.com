@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Positions]
+→ [West Coast Swing] → [Positions]
 
 The leader and the follower are away from each other.
 
@@ -14,4 +14,4 @@ The leader and the follower are away from each other.
 
 [closed]: closed.md
 [Positions]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

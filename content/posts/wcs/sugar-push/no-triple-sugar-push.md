@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Sugar pushes]
+→ [West Coast Swing] → [Sugar pushes]
 
 This is a sugar tuck but the 3&4 becomes a 3 and 4 step-tap because the & goes away.
 
@@ -17,4 +17,4 @@ The follower also has the option to avoid the triple step by simply stepping for
 Followers also have the advanced option to perform no-triple sugar tucks by kicking with the right leg on 2 and using the leg's momentums to propel oneself through the turn.
 
 [Sugar pushes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

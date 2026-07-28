@@ -6,10 +6,10 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Handhold configurations]
+→ [West Coast Swing] → [Handhold configurations]
 
 When in [palm-up] position, the left and right hand can be rotated 360 degrees so the palm and elbow point up.
 
 [palm-up]: palm-up.md
 [Handhold configurations]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

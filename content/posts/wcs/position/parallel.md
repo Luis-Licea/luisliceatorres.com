@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Positions]
+→ [West Coast Swing] → [Positions]
 
 - A specific two-arm handhold.
 - The leader's left hand ring finger and middle finger point to the right, holding the follower's right hand (pointing down) at xiphoid level.
@@ -20,4 +20,4 @@ Reached via:
 [contemporary hustle whip]: ../whip/contemporary%20hustle%20whip.md
 [right-side inside pass into parallel position]: ../right-side-pass/right-side%20inside%20pass%20into%20parallel%20position.md
 [Positions]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

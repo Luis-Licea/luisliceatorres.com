@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Dips]
+→ [West Coast Swing] → [Dips]
 
 - On 1 and 2 do a [piston prep] like in a [single-arm turn-in].
 - The step 2 is backwards with the right leg and the right leg should be ready to support your full weight and her weight, so position it in a stable position.
@@ -19,4 +19,4 @@ tags: West Coast Swing
 [piston prep]: ../preps/piston.md
 [single-arm turn-in]: ../sugar-push/single-arm-turn-in.md
 [Dips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Turn]
+→ [West Coast Swing] → [Turn]
 
 A traveling 180 degree turn in which the weight changes from one foot to the other.
 
@@ -18,4 +18,4 @@ After the turn, the dancer still faces 6:00 with both feet close together pointi
 
 [pivot turn]: pivot-turn.md
 [Turn]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

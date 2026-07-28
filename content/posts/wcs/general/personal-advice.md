@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [General]
+→ [West Coast Swing] → [General]
 
 This advice is not verbatim. It is paraphrased in the manner I understood it.
 
@@ -73,5 +73,5 @@ From Luke:
 [right-side outside chain turn]: ../right-side-pass/right-side%20outside%20chain%20turn.md
 [sugar tuck pirouette]: ../sugar-push/sugar-tuck-pirouette.md
 [open]: ../position/open.md
-[West Coast Swing Notes]: ../_index.md
 [General]: _index.md
+[West Coast Swing]: ../_index.md

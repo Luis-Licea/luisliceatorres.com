@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Right-side passes]
+→ [West Coast Swing] → [Right-side passes]
 
 - Start from an [open] position. This is a right-side pass with chain 2.5 turns instead of 1.5 turns.
 - On 1 step back and diagonally backward.
@@ -17,4 +17,4 @@ tags: West Coast Swing
 [open]: ../position/open.md
 [left prep]: ../preps/left%20prep.md
 [Right-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

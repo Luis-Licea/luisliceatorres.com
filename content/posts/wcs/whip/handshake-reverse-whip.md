@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 - Start in a [righty] hold.
 - Lead an [L-hook] between the 1 and 2. The follower should be facing 12 o'clock by the end of 2.
@@ -22,4 +22,4 @@ tags: West Coast Swing
 [starter]: ../position/starter.md
 [open]: ../position/open.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

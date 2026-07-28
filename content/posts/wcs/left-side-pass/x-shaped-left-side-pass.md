@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Left-side passes]
+→ [West Coast Swing] → [Left-side passes]
 
 A regular [left-side pass] has a slot that looks like a line. This pattern has a slot that looks like an _X_.
 
@@ -20,4 +20,4 @@ A regular [left-side pass] has a slot that looks like a line. This pattern has a
 [left-side pass]: left-side-pass.md
 [open]: ../position/open.md
 [Left-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

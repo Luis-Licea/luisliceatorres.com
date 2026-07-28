@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Left-side passes]
+→ [West Coast Swing] → [Left-side passes]
 
 - Start in a [starter] position.
 - On 1, is to lead the follower towards 6 o'clock using a flat right hand.
@@ -19,4 +19,4 @@ Typically for an [free spin], you would use your right hand to lead a [left prep
 [left prep]: ../preps/left%20prep.md
 [free spin]: free-spin.md
 [Left-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

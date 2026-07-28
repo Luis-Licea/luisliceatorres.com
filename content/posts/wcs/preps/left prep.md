@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Preparation]
+→ [West Coast Swing] → [Preparation]
 
 Pull straight back on 1 while engaging your latissimus dorsi, not your forearm or bicep muscles. Prep slightly to the left between 1 and 2, and rotate your hand counter-clockwise in a circular motion on 3.
 
@@ -27,4 +27,4 @@ Use it in a:
 [free spin]: ../left-side-pass/free-spin.md
 [fold]: ../left-side-pass/fold.md
 [Preparation]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 - It requires a [right] hold or a [parallel] hold.
 - Be in a [right] hold by step 4.
@@ -16,4 +16,4 @@ tags: West Coast Swing
 [right]: ../handhold/right.md
 [parallel]: ../position/parallel.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

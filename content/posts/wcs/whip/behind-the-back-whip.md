@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 - Use it from an [open] position.
 - On step 1 step back and to the left such that left foot points at 9:00 counter-clockwise.
@@ -22,4 +22,4 @@ tags: West Coast Swing
 [righty]: ../handhold/righty.md
 [lefty]: ../handhold/lefty.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

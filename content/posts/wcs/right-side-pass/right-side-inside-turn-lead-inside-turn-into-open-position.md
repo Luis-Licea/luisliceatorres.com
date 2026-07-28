@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Right-side passes]
+→ [West Coast Swing] → [Right-side passes]
 
 This is a variation of the [right-side inside turn lead inside turn into righty position]. The only difference is the handwork on the 4, 5&6.
 
@@ -16,4 +16,4 @@ This is a variation of the [right-side inside turn lead inside turn into righty 
 [right-side inside turn lead inside turn into righty position]: right-side%20inside%20turn%20lead%20inside%20turn%20into%20righty%20position.md
 [open]: ../position/open.md
 [Right-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

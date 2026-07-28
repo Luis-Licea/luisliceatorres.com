@@ -7,7 +7,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Right-side passes]
+→ [West Coast Swing] → [Right-side passes]
 
 The footwork is the same as a right side pass up to but not including four.
 
@@ -18,4 +18,4 @@ The footwork is the same as a right side pass up to but not including four.
 - On 6, point with right foot to the right and place foot down and move center of mass over right foot to create a body lead.
 
 [Right-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Preparation]
+→ [West Coast Swing] → [Preparation]
 
 Use it from a [righty] hold to rotate the follower counter-clockwise 180 degrees into a [closed] position during a whip.
 
@@ -15,4 +15,4 @@ Make sure this hand preparation is done at waist level, not a chest level, so it
 [righty]: ../handhold/righty.md
 [closed]: ../position/closed.md
 [Preparation]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

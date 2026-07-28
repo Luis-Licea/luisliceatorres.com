@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Two beat step]
+→ [West Coast Swing] → [Two beat step]
 
 A rond de jambe.
 
@@ -18,4 +18,4 @@ Pattern suggestion:
 
 [left-side pass]: ../left-side-pass/left-side-pass.md
 [Two beat step]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

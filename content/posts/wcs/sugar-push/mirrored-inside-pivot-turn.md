@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Sugar pushes]
+→ [West Coast Swing] → [Sugar pushes]
 
 Note that there are no triple steps in this pattern.
 
@@ -23,4 +23,4 @@ Variations:
 [parallel]: ../position/parallel.md
 [righty sugar push shoulder catch into lefty]: handshake-sugar-push-shoulder-catch-into-scout.md
 [Sugar pushes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

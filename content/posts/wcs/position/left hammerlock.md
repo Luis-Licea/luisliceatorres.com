@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Positions]
+→ [West Coast Swing] → [Positions]
 
 The leader stands slightly to the left of the follower, maintaining a double handhold where the leader's hands point down and the follower's left hand is behind the back pointing outside while the right hand is pointing down.
 
@@ -18,4 +18,4 @@ Reached via:
 [two-arm turn-in]: ../sugar-push/two-arm%20turn-in.md
 [hustle whip outside pivot turn]: ../whip/hustle%20whip%20outside%20pivot%20turn.md
 [Positions]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

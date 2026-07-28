@@ -4,7 +4,7 @@ date: 2026-07-24T00:36:12-05:00
 description: ""
 ---
 
-→ [West Coast Swing Notes] → [Other]
+→ [West Coast Swing] → [Other]
 
 - Start in an [open] [righty] position.
 - Start facing 9:00 while the follower faces 6:00.
@@ -36,4 +36,4 @@ Next pattern:
 [j-hook-close-half-whp-right-windup-free-spin]: j-hook%20close%20half%20whip%20free%20spin.md
 [j-hook close half whip right windup free spin]: j-hook%20close%20half%20whip%20free%20spin.md
 [Other]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

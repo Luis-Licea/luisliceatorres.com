@@ -6,9 +6,9 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Handhold configurations]
+→ [West Coast Swing] → [Handhold configurations]
 
 The left and right hand can be oriented so the palm points downwards.
 
 [Handhold configurations]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

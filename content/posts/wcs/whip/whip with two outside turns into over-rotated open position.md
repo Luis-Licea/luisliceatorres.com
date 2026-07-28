@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 - Start in a [open] position.
 - The footwork and handwork are exactly the same as a [whip with an outside turn] up to an including step 6. A common error is to begin leading the outside turn before 6 rather than at the end of 6. Perform a whip with two outside turns. On 7 step forward towards 12 o'clock such that your right foot points at 3 o'clock while leading one full outside pivot turn with the left hand,
@@ -18,4 +18,4 @@ Next pattern suggestions:
 
 [open]: ../position/open.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

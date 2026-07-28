@@ -9,7 +9,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Other]
+→ [West Coast Swing] → [Other]
 
 - Start in an [open] position.
 - On 1, step back with the left foot.
@@ -22,4 +22,4 @@ tags: West Coast Swing
 [j-hook]: ../preps/j-hook.md
 [roman]: ../handhold/roman.md
 [Other]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

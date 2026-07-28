@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Left-side passes]
+→ [West Coast Swing] → [Left-side passes]
 
 - Start in an over-rotated [open] position such that you face 3 o'clock as opposed to 12 o'clock and the follower faces 9 o'clock instead of 6 o'clock.
 
@@ -37,4 +37,4 @@ Reached via:
 [lefty fold RAG free spin]: lefty%20fold%20RAG%20free%20spin.md
 [whip with two outside turns into over-rotated open position]: ../whip/whip%20with%20two%20outside%20turns%20into%20over-rotated%20open%20position.md
 [Left-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

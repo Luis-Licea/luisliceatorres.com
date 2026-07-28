@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 - A variation of a [righty reverse whip].
 - It requires a [righty] hold.
@@ -17,4 +17,4 @@ tags: West Coast Swing
 [righty]: ../handhold/righty.md
 [j-hook]: ../preps/j-hook.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

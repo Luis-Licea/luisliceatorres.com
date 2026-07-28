@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Sugar pushes]
+→ [West Coast Swing] → [Sugar pushes]
 
 Also known as a Sugar Tuck.
 
@@ -18,4 +18,4 @@ Also known as a Sugar Tuck.
 - The turn should be completed in one beat so there is time for the follower to anchor on the 5&6.
 
 [Sugar pushes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 - The footwork is the same as a [hustle whip], and the handwork is the same up to step 4.
 - On step 4, apply tension to lead the follower forwards while raising your left hand.
@@ -19,4 +19,4 @@ tags: West Coast Swing
 [left hammerlock]: ../position/left%20hammerlock.md
 [left-down-out]: ../position/left-down-out.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

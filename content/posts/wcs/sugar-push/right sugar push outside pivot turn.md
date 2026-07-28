@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Sugar pushes]
+→ [West Coast Swing] → [Sugar pushes]
 
 - Start in a [right] position.
 - On step 2 raise your right hand to her face level and align your right hand a couple of inches above her forehead while your hand points at 10 o'clock.
@@ -16,4 +16,4 @@ tags: West Coast Swing
 
 [right]: ../handhold/right.md
 [Sugar pushes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

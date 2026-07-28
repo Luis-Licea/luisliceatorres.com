@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 - The footwork is the same as in a whip.
 - For the handwork, a [parallel] handhold is necessary.
@@ -19,4 +19,4 @@ You may do a [car-wash whip] exit.
 [parallel]: ../position/parallel.md
 [car-wash whip]: car-wash-whip.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

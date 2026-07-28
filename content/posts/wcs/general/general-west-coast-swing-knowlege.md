@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [General]
+→ [West Coast Swing] → [General]
 
 ## General West Coast Swing knowledge
 
@@ -40,5 +40,5 @@ There are many elements in West Coast Swing dancing:
 - A collect-tap-return step involves collecting the free foot, tapping with the free foot, and returning the free foot to its original position.
 - Replacing your foot means taking it off the ground and placing it back on the same spot.
 
-[West Coast Swing Notes]: ../_index.md
 [General]: _index.md
+[West Coast Swing]: ../_index.md

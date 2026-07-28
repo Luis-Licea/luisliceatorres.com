@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Two beat step]
+→ [West Coast Swing] → [Two beat step]
 
 A brush step is different from a sweep because it does not have a rotating motion about the hip. A brush is also different from a slide because a slide is a progressive move, whereas a brush is an stationary move that resembles a kick.
 
@@ -21,4 +21,4 @@ You can probably brush to the left and to the right with either leg.
 A brush forward is different from a brush backward or to the side because it looks like a kick that goes back a couple of inches in the air (winding up) and brushes the floor as it goes forward looking as a kick. Again, the kick happens on 1 and returning to place happens on 2 while the foot is in mid air. This time the pitch goes back on 1, meaning the chest goes slightly backwards while the hips go forwards. The pitch is undone on 2 by styling it like body roll with the forward going forward and the chest following it before the hips go back to place.
 
 [Two beat step]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

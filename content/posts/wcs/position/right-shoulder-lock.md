@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Positions]
+→ [West Coast Swing] → [Positions]
 
 - A leader [right hammerlock]
 - A [closed] position variation.
@@ -18,4 +18,4 @@ tags: West Coast Swing
 [right hammerlock]: right-hammerlock.md
 [closed]: closed.md
 [Positions]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

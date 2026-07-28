@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Positions]
+→ [West Coast Swing] → [Positions]
 
 This is the same as the [righty] position with the [left-down-out] handhold.
 
@@ -27,4 +27,4 @@ Leads to:
 [hairbrush]: ../sugar-push/hairbrush.md
 [righty reverse whip]: ../whip/handshake-reverse-whip.md
 [Positions]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

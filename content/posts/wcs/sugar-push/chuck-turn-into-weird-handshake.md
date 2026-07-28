@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Sugar pushes]
+→ [West Coast Swing] → [Sugar pushes]
 
 A pattern that _Chuck_ Anders taught me.
 
@@ -19,4 +19,4 @@ A pattern that _Chuck_ Anders taught me.
 [open]: ../position/open.md
 [righty-down-out]: ../position/righty-down-out.md
 [Sugar pushes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

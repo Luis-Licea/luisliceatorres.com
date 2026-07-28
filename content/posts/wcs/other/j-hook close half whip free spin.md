@@ -9,7 +9,7 @@ tags:
   - 8 beat
 ---
 
-→ [West Coast Swing Notes] → [Other]
+→ [West Coast Swing] → [Other]
 
 - Start in an [open] position
 - On 1, step back with the left foot
@@ -40,4 +40,4 @@ Next pattern:
 [half turn]: ../turn/half-turn.md
 [ccw]: ../turn/ccw.md
 [Other]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

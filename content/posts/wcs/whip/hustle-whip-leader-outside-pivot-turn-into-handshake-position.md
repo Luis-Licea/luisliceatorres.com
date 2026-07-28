@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Whips]
+→ [West Coast Swing] → [Whips]
 
 A pattern that Howard Rodriguez taught me.
 
@@ -23,4 +23,4 @@ A good pattern to do after this one is a [trusty left-side pass].
 [righty]: ../handhold/righty.md
 [trusty left-side pass]: ../left-side-pass/trusty%20left-side%20pass.md
 [Whips]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

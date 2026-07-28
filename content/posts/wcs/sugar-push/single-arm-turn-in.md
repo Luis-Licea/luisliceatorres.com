@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Sugar pushes]
+→ [West Coast Swing] → [Sugar pushes]
 
 - The footwork is the same as in a sugar push for the leader.
 - Start in an [open] hold.
@@ -20,4 +20,4 @@ tags: West Coast Swing
 [piston prep]: ../preps/piston.md
 [back-to-front]: ../position/back-to-front.md
 [Sugar pushes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md

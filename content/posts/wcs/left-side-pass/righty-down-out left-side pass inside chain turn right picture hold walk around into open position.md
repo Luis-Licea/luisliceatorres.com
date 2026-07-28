@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing Notes] → [Left-side passes]
+→ [West Coast Swing] → [Left-side passes]
 
 - Start form a [righty] or a [righty-down-out]. Lead an inside chain turn and then go into a [right picture] position and then do a two-step walk-around before anchoring back.
 - On steps 1 and 2, lead two steps back and [left prep] a [left-side pass inside chain turn].
@@ -23,4 +23,4 @@ tags: West Coast Swing
 [left prep]: ../preps/left%20prep.md
 [open]: ../position/open.md
 [Left-side passes]: _index.md
-[West Coast Swing Notes]: ../_index.md
+[West Coast Swing]: ../_index.md
