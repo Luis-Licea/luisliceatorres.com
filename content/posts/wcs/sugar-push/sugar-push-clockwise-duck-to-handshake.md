@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Sugar pushes]
+
 Alternative name: Back-to-neck hand-slide
 
 - Start in [open position].
@@ -17,3 +19,4 @@ Alternative name: Back-to-neck hand-slide
 
 [righty]: ../handhold/righty.md
 [Sugar pushes]: _index.md
+[West Coast Swing Notes]: ../_index.md

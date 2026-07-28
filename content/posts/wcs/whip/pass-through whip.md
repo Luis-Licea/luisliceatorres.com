@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Whips]
+
 - It is similar to a [car-wash whip].
 - It requires a [right] handhold.
 - In steps 1 and 2 raise your right hand over her head,
@@ -20,3 +22,4 @@ tags: West Coast Swing
 [right]: ../handhold/right.md
 [open]: ../position/open.md
 [Whips]: _index.md
+[West Coast Swing Notes]: ../_index.md

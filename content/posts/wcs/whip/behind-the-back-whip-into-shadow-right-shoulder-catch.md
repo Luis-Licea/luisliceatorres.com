@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Whips]
+
 Damon calls it a pikaboo whip.
 
 This pattern is the same as a [behind-the-back whip] up to but not including 4.
@@ -27,3 +29,4 @@ Next pattern suggestion:
 [righty]: ../handhold/righty.md
 [right-side outside chain turn]: ../right-side-pass/right-side%20outside%20chain%20turn.md
 [Whips]: _index.md
+[West Coast Swing Notes]: ../_index.md

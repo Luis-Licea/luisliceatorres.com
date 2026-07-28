@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Left-side passes]
+
 - Start from an [open] position.
 - On 1, for the footwork, step backwards and to the right 45 degrees counter-clockwise
 - on step 2 step step backwards and to the right 45 degrees counter-clockwise.
@@ -14,3 +16,4 @@ tags: West Coast Swing
 
 [open]: ../position/open.md
 [Left-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

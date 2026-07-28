@@ -9,6 +9,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Right-side passes]
+
 - Begin in an [lower] handhold.
 - On 1, step back with lef foot. 2 lead a whip with your left hand.
 - On 2, do a [j-hook] prep.
@@ -20,3 +22,4 @@ tags: West Coast Swing
 [j-hook]: ../preps/j-hook.md
 [upper]: ../handhold/upper.md
 [Right-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

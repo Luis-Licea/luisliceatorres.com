@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Whips]
+
 - From an [open] hold, for steps 1 thru 4, do a right-side pass into [closed] position.
 - You must not let the follower step back on step 4. You have to pull her so she steps forward, otherwise she will already be anchored on her right foot. In other words, on step 4, she must be stepping forward with her right foot (in between your feet).
 - If she is stepping backward, you are too late (put fingers in between shoulder blades as she passes).
@@ -14,3 +16,4 @@ tags: West Coast Swing
 [open]: ../position/open.md
 [closed]: ../position/closed.md
 [Whips]: _index.md
+[West Coast Swing Notes]: ../_index.md

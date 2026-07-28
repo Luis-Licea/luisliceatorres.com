@@ -6,6 +6,9 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Sugar pushes]
+
 Same as a tuck turn, but on step 4 the left hand applies more force so the follower can do a double spin. Make sure to draw a halo around the follower's head twice.
 
 [Sugar pushes]: _index.md
+[West Coast Swing Notes]: ../_index.md

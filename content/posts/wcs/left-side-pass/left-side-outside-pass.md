@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Left-side passes]
+
 Also known as passing tuck.
 
 - For the handwork, start in [open] position. Raise your left hand above her head by step 2 such that her right hand is in front and above her face with about 1 feet of distance.
@@ -14,3 +16,4 @@ Also known as passing tuck.
 
 [open]: ../position/open.md
 [Left-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

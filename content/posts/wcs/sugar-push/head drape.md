@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Sugar pushes]
+
 Same as a [hairbrush], but the hand goes over the follower's head. Also known as a head-wrap.
 
 - Start in a [righty] position; a [lefty] hold also works.
@@ -28,3 +30,4 @@ Next pattern suggestion:
 [open]: ../position/open.md
 [head drape into starter]: head%20drape%20into%20starter.md
 [Sugar pushes]: _index.md
+[West Coast Swing Notes]: ../_index.md

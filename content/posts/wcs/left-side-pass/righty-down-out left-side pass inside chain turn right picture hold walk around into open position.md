@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Left-side passes]
+
 - Start form a [righty] or a [righty-down-out]. Lead an inside chain turn and then go into a [right picture] position and then do a two-step walk-around before anchoring back.
 - On steps 1 and 2, lead two steps back and [left prep] a [left-side pass inside chain turn].
 - On steps 3&4, lead the inside chain turn such that instead of drawing a halo over the follower, your right hand draws a partial halo do you can bring your right hand behind her head, then behind your left shoulder, head, and finally to your right shoulder. For the turn to work such that you are able to bring your right hand behind your neck, the follower's right hand must be prepped at neck level before the turn begins.
@@ -21,3 +23,4 @@ tags: West Coast Swing
 [left prep]: ../preps/left%20prep.md
 [open]: ../position/open.md
 [Left-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

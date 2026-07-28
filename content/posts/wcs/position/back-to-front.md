@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Positions]
+
 The follower and the leader face in the same direction while the follower stands in front of the leader while holding the leader's hand in a regular handhold at waist-level.
 
 Reached via:
@@ -14,3 +16,4 @@ Reached via:
 
 [single-arm turn-in]: ../sugar-push/single-arm-turn-in.md
 [Positions]: _index.md
+[West Coast Swing Notes]: ../_index.md

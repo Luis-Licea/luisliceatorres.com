@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Right-side passes]
+
 - Start in an [open] position.
 - Steps 1 through 3& are the same as in a [right-side inside turn].
 - Make sure step 3 is a back step, not a step in place.
@@ -18,3 +20,4 @@ On steps 3& you should be in a shadow position, meaning the follower's back shou
 [right-side inside turn]: right-side-inside-turn.md
 [starter]: ../position/starter.md
 [Right-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

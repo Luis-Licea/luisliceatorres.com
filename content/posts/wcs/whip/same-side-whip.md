@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Whips]
+
 - Start in an [open] position.
 - On 1, step back.
 - On 2, lead a [j-hook] prep while facing 12:00.
@@ -19,3 +21,4 @@ tags: West Coast Swing
 [open]: ../position/open.md
 [j-hook]: ../preps/j-hook.md
 [Whips]: _index.md
+[West Coast Swing Notes]: ../_index.md

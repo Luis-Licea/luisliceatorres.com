@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [General]
+
 ## General West Coast Swing knowledge
 
 - There are 6 pattern types:
@@ -39,3 +41,4 @@ There are many elements in West Coast Swing dancing:
 - Replacing your foot means taking it off the ground and placing it back on the same spot.
 
 [West Coast Swing Notes]: ../_index.md
+[General]: _index.md

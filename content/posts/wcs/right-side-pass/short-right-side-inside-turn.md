@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Right-side passes]
+
 Also known as a short right-side pass.
 
 A variation of the [right-side inside turn].
@@ -23,3 +25,4 @@ It is like an L in Tetris, whereas a regular right-side pass is the straight pie
 [front-check]: ../two-beat-step/front-check.md
 [back-check]: ../two-beat-step/back-check.md
 [Right-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

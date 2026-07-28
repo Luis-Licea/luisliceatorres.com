@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Dips]
+
 - On 1 and 2 do a [piston prep] like in a [single-arm turn-in].
 - The step 2 is backwards with the right leg and the right leg should be ready to support your full weight and her weight, so position it in a stable position.
 - On 3 and 4 put your arms under her arms such that your forearms (palmaris longi) are placed flat under and across the middle of her triceps long heads. Always keep your arms parallel to each other and perpendicular to your body, and do not put your forearms under her armpits as not to invade her personal space.
@@ -17,3 +19,4 @@ tags: West Coast Swing
 [piston prep]: ../preps/piston.md
 [single-arm turn-in]: ../sugar-push/single-arm-turn-in.md
 [Dips]: _index.md
+[West Coast Swing Notes]: ../_index.md

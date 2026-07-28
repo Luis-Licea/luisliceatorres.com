@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Whips]
+
 - Start from an [open] or [parallel] position.
 - Everything is the same as a [basket whip] up to 4.
 - Don't let your right hand go of the follower's left hand for the entire pattern.
@@ -18,3 +20,4 @@ tags: West Coast Swing
 [basket whip]: basket-whip.md
 [righty]: ../handhold/righty.md
 [Whips]: _index.md
+[West Coast Swing Notes]: ../_index.md

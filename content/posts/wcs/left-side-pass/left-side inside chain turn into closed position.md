@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Left-side passes]
+
 - Start from an [open] position. The footwork and most of the handwork is the same as a [left-side inside chain turn].
 
 For the handwork,
@@ -16,3 +18,4 @@ For the handwork,
 [left-side inside chain turn]: left-side%20inside%20chain%20turn.md
 [closed]: ../position/closed.md
 [Left-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Whips]
+
 - Start in an [open] position.
 - Then go into a [continuous whip] after 3& or the first 5.
 - Then settle on 6 to go into a [starter] position.
@@ -30,3 +32,4 @@ Next pattern suggestion:
 [left-side starter outside turn into a righty-down-out position]: ../left-side-pass/left-side%20starter%20outside%20turn%20into%20a%20righty-down-out%20position.md
 [righty reverse whip]: handshake-reverse-whip.md
 [Whips]: _index.md
+[West Coast Swing Notes]: ../_index.md

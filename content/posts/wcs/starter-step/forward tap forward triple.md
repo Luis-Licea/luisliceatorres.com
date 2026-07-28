@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Starter steps]
+
 - Start in [closed] position.
 - On 1 do a tap with your left foot.
 - On 2 step forward with your left foot such that it points at 10 o'clock.
@@ -24,3 +26,4 @@ Next patter suggestions:
 [starter]: ../position/starter.md
 [closed fold]: ../left-side-pass/closed%20fold.md
 [Starter steps]: _index.md
+[West Coast Swing Notes]: ../_index.md

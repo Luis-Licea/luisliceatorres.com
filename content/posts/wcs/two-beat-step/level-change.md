@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Two beat step]
+
 A level change, like a level up or a level down, means standing on your tippy toes or bending your knees to increase or decrease your height by a couple of inches.
 
 According to Rachel, you can improve sugar pushes by rising on the 2, 4, and 6.
@@ -35,3 +37,4 @@ On a left-side pass or a right-side pass, do the 5&6 such that you bend your kne
 On a whip it would be 7&.
 
 [Two beat step]: _index.md
+[West Coast Swing Notes]: ../_index.md

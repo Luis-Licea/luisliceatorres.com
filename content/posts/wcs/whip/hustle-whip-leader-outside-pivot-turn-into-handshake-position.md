@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Whips]
+
 A pattern that Howard Rodriguez taught me.
 
 - The footwork and handwork are the same as a regular [hustle whip] up to step 4.
@@ -21,3 +23,4 @@ A good pattern to do after this one is a [trusty left-side pass].
 [righty]: ../handhold/righty.md
 [trusty left-side pass]: ../left-side-pass/trusty%20left-side%20pass.md
 [Whips]: _index.md
+[West Coast Swing Notes]: ../_index.md

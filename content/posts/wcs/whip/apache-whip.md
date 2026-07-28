@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Whips]
+
 Not to be confused with the [behind-the-back whip].
 
 - Start in an [open] position.
@@ -30,3 +32,4 @@ When performing an Apache whip, in addition to
 [open]: ../position/open.md
 [righty-down-out]: ../position/righty-down-out.md
 [Whips]: _index.md
+[West Coast Swing Notes]: ../_index.md

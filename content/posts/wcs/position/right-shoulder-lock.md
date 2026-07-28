@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Positions]
+
 - A leader [right hammerlock]
 - A [closed] position variation.
 - The leader stands face to face with the follower, but the leader is offset about one foot to the right of the follower because the leader holds the follower's left hand with the right hand from a shoulder lock position.
@@ -16,3 +18,4 @@ tags: West Coast Swing
 [right hammerlock]: right-hammerlock.md
 [closed]: closed.md
 [Positions]: _index.md
+[West Coast Swing Notes]: ../_index.md

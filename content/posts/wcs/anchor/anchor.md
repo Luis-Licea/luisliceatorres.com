@@ -8,6 +8,8 @@ params:
   rhythm: qqs
 ---
 
+→ [West Coast Swing Notes] → [Anchors]
+
 - On 1, bend the left knee.
 - On &, unbend left knee.
 - On 2, bend right knee.
@@ -15,3 +17,4 @@ params:
 - On & of next pattern, begin shifting weight with your core, not your upper body. If you begin
 
 [Anchors]: _index.md
+[West Coast Swing Notes]: ../_index.md

@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Left-side passes]
+
 - Start from a [right] position. This pattern is identical to the [free spin] up to step 3&.
 - On 3& the follower faces 9 o'clock.
 - On 4 the leader steps across while rotating 0.5 turns clockwise to face 3 o'clock.
@@ -15,3 +17,4 @@ tags: West Coast Swing
 [free spin]: free-spin.md
 [open]: ../position/open.md
 [Left-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Left-side passes]
+
 - Start in a [lefty] position.
 - The footwork is the same as in a [fold] up to but not including 4.
 - On 3& you should be standing on the left side of the slot facing 9 o'clock.
@@ -33,3 +35,4 @@ As for the handwork:
 [left prep]: ../preps/left%20prep.md
 [free spin]: free-spin.md
 [Left-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

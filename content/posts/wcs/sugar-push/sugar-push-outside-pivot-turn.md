@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Sugar pushes]
+
 Also known as a Sugar Tuck.
 
 - On 1 step back, on 2 raise your left hand to the follower's ear level such that the hands are palm-to-palm.
@@ -16,3 +18,4 @@ Also known as a Sugar Tuck.
 - The turn should be completed in one beat so there is time for the follower to anchor on the 5&6.
 
 [Sugar pushes]: _index.md
+[West Coast Swing Notes]: ../_index.md

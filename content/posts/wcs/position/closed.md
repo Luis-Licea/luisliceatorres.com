@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Positions]
+
 The leader's right hand palm is on the follower's back, on the follower's left shoulder blade, and the follower's left arm rests on the leader's right arm. The leader stands face-to-face to the follower, sort of like the characters ||.
 
 Paraphrased advice from Damon D'Amico:
@@ -30,3 +32,4 @@ Leads to:
 [closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md
 [right left-side pass inside chain turn]: ../right-side-pass/right%20left-side%20inside%20chain%20turn.md
 [Positions]: _index.md
+[West Coast Swing Notes]: ../_index.md

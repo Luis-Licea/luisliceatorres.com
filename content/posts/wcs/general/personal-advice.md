@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [General]
+
 This advice is not verbatim. It is paraphrased in the manner I understood it.
 
 From Chuck Anders:
@@ -72,3 +74,4 @@ From Luke:
 [sugar tuck pirouette]: ../sugar-push/sugar-tuck-pirouette.md
 [open]: ../position/open.md
 [West Coast Swing Notes]: ../_index.md
+[General]: _index.md

@@ -8,6 +8,8 @@ tags:
   - Anchor Wheel
 ---
 
+→ [West Coast Swing Notes] → [Anchors]
+
 Also known as a hook-step.
 
 Instead of stepping in place for the & step, step behind your left foot with with your right foot.
@@ -15,3 +17,4 @@ Instead of stepping in place for the & step, step behind your left foot with wit
 - Step towards 6:00.
 
 [Anchors]: _index.md
+[West Coast Swing Notes]: ../_index.md

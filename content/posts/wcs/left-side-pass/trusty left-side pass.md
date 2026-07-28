@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Left-side passes]
+
 A pattern that Ray _Trusty_ taught me.
 
 - Start in a [righty] position.
@@ -16,3 +18,4 @@ A pattern that Ray _Trusty_ taught me.
 [righty]: ../handhold/righty.md
 [open]: ../position/open.md
 [Left-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

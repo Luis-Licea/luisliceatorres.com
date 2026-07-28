@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Right-side passes]
+
 A variation of the [right-side inside turn].
 
 - Starting in an [open] position
@@ -41,3 +43,4 @@ Handwork:
 [open]: ../position/open.md
 [righty]: ../handhold/righty.md
 [Right-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

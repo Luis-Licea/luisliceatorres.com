@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Whips]
+
 - Do a regular whip, then on 3& you should be in a [starter] position with your left foot free to step across on 4.
 - On 4 step across with your foot pointing at 9 o'clock, not 12 o'clock,
 - so on 5 you can use your right foot to propel yourself on a 0.5 clockwise turn so your body, face, and feet face 3 o'clock.
@@ -27,3 +29,4 @@ One of the main uses of the [continuous whip] is to add 2-beat increments so tha
 [open]: ../position/open.md
 [continuous whip]: continuous%20whip.md
 [Whips]: _index.md
+[West Coast Swing Notes]: ../_index.md

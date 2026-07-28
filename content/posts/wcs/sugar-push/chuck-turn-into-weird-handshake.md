@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Sugar pushes]
+
 A pattern that _Chuck_ Anders taught me.
 
 - Start in an [open] position. The footwork is the same as a {{% a" sugar push outside pivot turn" %}} up but not including step 4.
@@ -17,3 +19,4 @@ A pattern that _Chuck_ Anders taught me.
 [open]: ../position/open.md
 [righty-down-out]: ../position/righty-down-out.md
 [Sugar pushes]: _index.md
+[West Coast Swing Notes]: ../_index.md

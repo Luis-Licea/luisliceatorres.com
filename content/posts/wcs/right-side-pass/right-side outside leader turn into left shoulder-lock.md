@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Right-side passes]
+
 - Start in an [open] hold. Same as a right-side pass up to step 4.
 - On the 5&6, the leader turns clockwise 1 time to the left of the slot into a [left shoulder-lock]. The back part of the hand should be firmly placed on the follower's right shoulder for leading the following step.
 
@@ -18,3 +20,4 @@ This pattern can be followed by a [left shoulder-lock reverse whip].
 [cross-legged outside turn]: ../two-beat-step/cross-legged%20outside%20turn.md
 [left shoulder-lock reverse whip]: ../whip/left%20shoulder-lock%20reverse%20whip.md
 [Right-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

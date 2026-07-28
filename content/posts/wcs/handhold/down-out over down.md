@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Handhold configurations]
+
 This is a two-handed cross-handhold. The left hand is in a {{% a "palm-left"
 %}} [lefty] handshake over the right hand in a [palm-down] [righty].
 
@@ -18,3 +20,4 @@ Patterns:
 [righty]: righty.md
 [righty whip neck wrap outside wrist clip down-out over down]: ../whip/handshake%20whip%20neck-wrap%20outside%20wrist%20clip%20weird%20over%20down.md
 [Handhold configurations]: _index.md
+[West Coast Swing Notes]: ../_index.md

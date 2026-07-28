@@ -7,6 +7,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Style]
+
 Contemporary music has legato (smooth, ooey-gooey, connected) beats.
 
 Examples:
@@ -20,3 +22,4 @@ Examples:
 - Replace triple steps with rondes.
 
 [Style]: _index.md
+[West Coast Swing Notes]: ../_index.md

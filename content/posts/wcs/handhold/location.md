@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Handhold configurations]
+
 An arm location can be described using the following directions:
 
 - elbow: x-clock, y-clock
@@ -61,3 +63,4 @@ An arm location can be described using the following directions:
 Fo example, the arm location for open position is: e5,5 w3,11, m5,11 f1-5 9,2
 
 [Handhold configurations]: _index.md
+[West Coast Swing Notes]: ../_index.md

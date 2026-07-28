@@ -6,9 +6,12 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Positions]
+
 The leader’s right-hand ring and middle fingers point to the right at 3:00 while the leader faces 12:00.
 
 This is a mirror image of the [left-down-out] position.
 
 [left-down-out]: left-down-out.md
 [Positions]: _index.md
+[West Coast Swing Notes]: ../_index.md

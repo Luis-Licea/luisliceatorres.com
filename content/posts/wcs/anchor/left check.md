@@ -8,6 +8,8 @@ tags:
   - Anchor Wheel
 ---
 
+→ [West Coast Swing Notes] → [Anchors]
+
 In the context of an anchor:
 
 - On 5, step to the left, outside the slot, with your right foot flat and left knee bent.
@@ -20,3 +22,4 @@ In any other context:
 - Step towards 9:00 with the left foo.
 
 [Anchors]: _index.md
+[West Coast Swing Notes]: ../_index.md

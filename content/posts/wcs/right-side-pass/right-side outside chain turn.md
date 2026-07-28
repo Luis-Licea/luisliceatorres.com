@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Right-side passes]
+
 - Start from an [open] position.
 - The footwork is the same as a [right-side inside turn].
 - The handwork is different.
@@ -16,3 +18,4 @@ tags: West Coast Swing
 [right prep]: ../preps/right%20prep.md
 [j-hook]: ../preps/j-hook.md
 [Right-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

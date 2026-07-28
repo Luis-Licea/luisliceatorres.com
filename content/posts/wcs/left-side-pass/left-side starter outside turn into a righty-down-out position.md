@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Left-side passes]
+
 This is a pattern that Ray Trusty taught me.
 
 - Start in a [starter] position.
@@ -32,3 +34,4 @@ Next pattern suggestion:
 [right-side check]: ../two-beat-step/right-side%20check.md
 [righty reverse whip]: ../whip/handshake-reverse-whip.md
 [Left-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

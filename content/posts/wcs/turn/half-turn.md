@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Turn]
+
 A 180 degree traveling turn that happens in 2 beats.
 
 - Begin facing 6:00 while anchoring on the left foot.
@@ -16,3 +18,4 @@ A 180 degree traveling turn that happens in 2 beats.
 This is the footwork that the follower should do a the beginning of a whip.
 
 [Turn]: _index.md
+[West Coast Swing Notes]: ../_index.md

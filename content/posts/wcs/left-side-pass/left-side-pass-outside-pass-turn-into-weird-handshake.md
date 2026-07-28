@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Left-side passes]
+
 Also known as a tuck turn.
 
 Once you are in [starter] or a [closed] position, let go of your left hand. Put your left hand in your pocket if you want to look cool. This pattern must be lead entirely with the right hand.
@@ -27,3 +29,4 @@ Next pattern suggestions:
 [hairbrush]: ../sugar-push/hairbrush.md
 [righty reverse whip]: ../whip/handshake-reverse-whip.md
 [Left-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

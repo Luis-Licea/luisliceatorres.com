@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Handhold configurations]
+
 Leader left to follower left handhold.
 
 This is a mirror image of the [righty] position because it requires a left-to-left hand connection instead of a right-to-right hand connection, sort of like the characters |\\|.
@@ -28,3 +30,4 @@ Examples:
 [behind-the-back whip]: ../whip/behind-the-back-whip.md
 [right]: right.md
 [Handhold configurations]: _index.md
+[West Coast Swing Notes]: ../_index.md

@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Positions]
+
 The handwork is identical to the [closed] position, but the leader stands perpendicularly to the follower's left side, sort of like the characters \_|.
 
 Reached via:
@@ -34,3 +36,4 @@ Leads to:
 [fold]: ../left-side-pass/fold.md
 [closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md
 [Positions]: _index.md
+[West Coast Swing Notes]: ../_index.md

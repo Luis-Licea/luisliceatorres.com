@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Sugar pushes]
+
 - Same as a [head drape], but the hand goes over the leader's head. Also known as a head-wrap.
 
 - Start in a [righty] position; a [lefty] hold also works. The footwork is the same as in a sugar push; only the handwork changes. For the head-wrap, bring your right and her right hand to your nose level on 1 while stepping back.
@@ -22,3 +24,4 @@ If you start in a [lefty] position, the [head drape] would end in an [open] posi
 [right]: ../handhold/right.md
 [open]: ../position/open.md
 [Sugar pushes]: _index.md
+[West Coast Swing Notes]: ../_index.md

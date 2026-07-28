@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Right-side passes]
+
 - Also known as a right-side underarm pass or a right-side pass.
 
 - It starts from a [right] position.
@@ -16,3 +18,4 @@ tags: West Coast Swing
 [right]: ../handhold/right.md
 [left-side outside pass]: ../left-side-pass/left-side-outside-pass.md
 [Right-side passes]: _index.md
+[West Coast Swing Notes]: ../_index.md

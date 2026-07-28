@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Sugar pushes]
+
 Connection:
 
 - Begin in an [open] position.
@@ -42,3 +44,4 @@ Footwork:
 
 [open]: ../position/open.md
 [Sugar pushes]: _index.md
+[West Coast Swing Notes]: ../_index.md

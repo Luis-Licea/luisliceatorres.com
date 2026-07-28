@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing Notes] → [Redirects]
+
 Fix footwork.
 
 - Start in a [starter] position.
@@ -16,3 +18,4 @@ Fix footwork.
 
 [starter]: ../position/starter.md
 [Redirects]: _index.md
+[West Coast Swing Notes]: ../_index.md
