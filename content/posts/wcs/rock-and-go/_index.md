@@ -1,5 +1,5 @@
 ---
-title: "Rock and Go (RAG)"
+title: "Rock-and-go"
 date: 2026-06-10T01:04:49-05:00
 description: ""
 categories: Dance
