@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Positions]
+
 The leader and the follower are away from each other.
 
 - Opposite of [closed].

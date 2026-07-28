@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Right-side passes]
+
 A variation of the [right-side inside turn].
 
 - Starting in an [open] position

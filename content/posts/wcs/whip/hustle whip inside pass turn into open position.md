@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Whips]
+
 - The footwork is the same as a [hustle whip], and the handwork is the same up to step 4.
 - On step 4, apply tension to lead the follower forwards while raising your left hand.
 - On 5, raise your left hand as though you were looking at your clock. Your left hand should be aligned to her nose.

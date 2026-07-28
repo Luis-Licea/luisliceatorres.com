@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Sugar pushes]
+
 This pattern is based on the [sugar push outside pivot turn]. These are the main differences:
 
 - Begin in a [righty] position.

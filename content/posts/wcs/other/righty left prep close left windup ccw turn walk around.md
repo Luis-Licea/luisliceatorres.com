@@ -4,6 +4,8 @@ date: 2026-07-24T00:36:12-05:00
 description: ""
 ---
 
+← [Other]
+
 - Start in an [open] [righty] position.
 - Start facing 9:00 while the follower faces 6:00.
 - On 1, step towards 6:00 with the left foot.

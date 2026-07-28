@@ -9,6 +9,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Other]
+
 - Start in an [open] position.
 - On 1, step back with the left foot.
 - On 2, step back, left, and outside of the slot while giving a [j-hook] prep.

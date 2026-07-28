@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Handhold configurations]
+
 An arm location can be described using the following directions:
 
 - elbow: x-clock, y-clock

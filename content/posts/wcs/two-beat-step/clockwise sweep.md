@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Two beat step]
+
 A rond de jambe.
 
 Instead of doing the anchor step for a duration of 2 beats, slide your right foot from 12, to 3, to 6 o'clock in a round motion.

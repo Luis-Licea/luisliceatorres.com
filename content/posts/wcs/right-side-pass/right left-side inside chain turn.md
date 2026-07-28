@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Right-side passes]
+
 - It starts from a [right] position.
 - The footwork for the leader is the same as in a [right-side inside turn].
 - The handwork is the mirrored equivalent from a [left-side outside pass].

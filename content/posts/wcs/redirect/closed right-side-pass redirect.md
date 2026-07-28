@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Redirects]
+
 Fix footwork.
 
 - Start in a [closed] position.

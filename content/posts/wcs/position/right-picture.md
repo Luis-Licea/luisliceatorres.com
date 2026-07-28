@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Positions]
+
 In this position, you stand next-to-and-to-the right of the follower, with your hips only a couple of inches apart. Both of you face in the same direction with your faces, bodies, and feet. The follower's right arm extends from your left shoulder, behind your neck, and the right hand rests on your right shoulder. Meanwhile, your left hand rests on the follower's upper back or on the follower's left shoulder.
 
 Reached via:

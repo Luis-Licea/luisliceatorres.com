@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Left-side passes]
+
 - A pattern that [Bob Bowlby] and Joan Peeples taught me.
 
 - On 1, prep on line with the follower's shoulder.

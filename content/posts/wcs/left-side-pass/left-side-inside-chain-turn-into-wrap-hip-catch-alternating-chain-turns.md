@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Left-side passes]
+
 - Start in a [parallel] position.
 - Step 1 is back and to the right.
 - On 2 step back and face 9 o'clock.

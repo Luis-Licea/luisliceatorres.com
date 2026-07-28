@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Handhold configurations]
+
 This is a two-handed cross-handhold. The left hand is in a {{% a "lefty"
 %}} handshake under the right hand in a [righty] handshake.
 

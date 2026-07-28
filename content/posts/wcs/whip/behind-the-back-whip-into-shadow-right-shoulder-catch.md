@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Whips]
+
 Damon calls it a pikaboo whip.
 
 This pattern is the same as a [behind-the-back whip] up to but not including 4.

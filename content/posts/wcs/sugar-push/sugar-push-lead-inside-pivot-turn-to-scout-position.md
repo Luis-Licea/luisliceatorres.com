@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Sugar pushes]
+
 - Start from an [open] or [right] position.
 - The footwork and handwork are the same as in a [sugar push] up to 4.
 - The footwork on 5&6 is the same as in a salsa left turn.

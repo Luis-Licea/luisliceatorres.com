@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Positions]
+
 The handwork is identical to the [closed] position, but the leader stands perpendicularly to the follower's left side, sort of like the characters \_|.
 
 Reached via:

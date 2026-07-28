@@ -6,4 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Two beat step]
+
 Instead of stepping in place for the & step, step to the right, outside the slot, with your right foot.

@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [West Coast Swing Notes]
+
 ## General West Coast Swing knowledge
 
 - There are 6 pattern types:

@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Left-side passes]
+
 A regular [left-side pass] has a slot that looks like a line. This pattern has a slot that looks like an _X_.
 
 - Start in an [open] position.

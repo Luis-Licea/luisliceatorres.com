@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [West Coast Swing Notes]
+
 This advice is not verbatim. It is paraphrased in the manner I understood it.
 
 From Chuck Anders:

@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Handhold configurations]
+
 Leader right to follower left handhold.
 
 This is mirror image of the [open] position. The leader's right-hand ring finger and middle fingers (pointing to the left) are held by the follower's left hand (pointing down) at xiphoid level, sort of like the characters |\_|.

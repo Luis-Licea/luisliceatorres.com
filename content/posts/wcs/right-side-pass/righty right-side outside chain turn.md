@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Right-side passes]
+
 I think Damon calls it a Dallas turn.
 
 - Start in a [righty] position.

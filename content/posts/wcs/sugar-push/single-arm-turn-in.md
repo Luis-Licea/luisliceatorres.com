@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Sugar pushes]
+
 - The footwork is the same as in a sugar push for the leader.
 - Start in an [open] hold.
 - Steps 1 and 2 are for executing a [piston prep] so the follower will turn 180 degrees into [back-to-front] position by the end of step 2.

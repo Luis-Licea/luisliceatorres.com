@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Positions]
+
 The leader stands slightly to the left of the follower, maintaining a double handhold where the leader's hands point down and the follower's left hand is behind the back pointing outside while the right hand is pointing down.
 
 Reached via:

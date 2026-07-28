@@ -7,6 +7,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Style]
+
 Contemporary music has legato (smooth, ooey-gooey, connected) beats.
 
 Examples:

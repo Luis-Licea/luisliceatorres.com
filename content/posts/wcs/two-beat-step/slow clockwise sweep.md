@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Two beat step]
+
 Mechanically the same as a [clockwise sweep], but with a duration of 4 beats instead of 2.
 
 [clockwise sweep]: clockwise%20sweep.md

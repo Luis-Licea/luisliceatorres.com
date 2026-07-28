@@ -8,6 +8,8 @@ params:
   rhythm: qqs
 ---
 
+← [Anchors]
+
 - On 1, bend the left knee.
 - On &, unbend left knee.
 - On 2, bend right knee.

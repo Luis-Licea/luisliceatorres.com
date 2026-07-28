@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Left-side passes]
+
 Whenever you are in a [closed] or [starter] position, your first two steps are half the length, so the [left prep] for the inside chain turn will happen on 2 rather than between 1 and 2. [^2]
 
 - Start in a [starter] position.

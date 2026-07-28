@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Left-side passes]
+
 A pattern that Ray _Trusty_ taught me.
 
 - Start in a [righty] position.

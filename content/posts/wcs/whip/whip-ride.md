@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Whips]
+
 A leader cannot lead a ride, but he can strongly coax the follower onto a ride. In a ride, the follower stands on one leg as the lead walks around her while maintaining a closed position, causing her to rotate in place. Maintaining balance is very difficult for the follower. Both the lead and the follower must know what they are doing.
 
 By not being able to lead a ride, I mean to say that there is nothing that the lead can do to prevent the follower from simply opting to walk in a rotating fashion as opposed to standing on one leg.

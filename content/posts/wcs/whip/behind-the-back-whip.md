@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Whips]
+
 - Use it from an [open] position.
 - On step 1 step back and to the left such that left foot points at 9:00 counter-clockwise.
 - On step 2, close your feet so your whole body points at 9:00. When doing the hand switch on 2, rotate your right hand into a [left-down-out] position and place her right palm on your left wrist, which will facilitate her hand to slide down into a behind-the-back [righty] position.

@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Right-side passes]
+
 Technically speaking this is a right side inside turn.
 
 - Start in [open] or [palm-down] position.

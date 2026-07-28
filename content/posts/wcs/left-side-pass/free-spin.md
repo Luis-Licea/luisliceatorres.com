@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Left-side passes]
+
 A [right] unconnected [right-side inside chain turn].
 
 - Start from a [right] position. The footwork is the same as in a [left-side pass].

@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Sugar pushes]
+
 - Start in an [open] position.
 - The footwork is the same as in a sugar push.
 - The only difference is the handwork and the middle-body work.

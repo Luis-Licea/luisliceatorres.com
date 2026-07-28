@@ -6,4 +6,6 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Handhold configurations]
+
 The left and right hand can be oriented so the palm points up and the elbow points down.

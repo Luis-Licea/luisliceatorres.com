@@ -6,6 +6,8 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+← [Left-side passes]
+
 It is similar to a [free spin].
 
 - Start in a [right] handhold.
