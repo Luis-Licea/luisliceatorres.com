@@ -18,10 +18,6 @@ def checkMatter [file: string] {
     }
 }
 
-# Place posts, like positions and handholds, in the correct places.
-# Use spaces in filenames
-# Can sequences be auto-generated?
-# Replace all [] matches with titles!
 def findDeadLinks [content: any] {
     mut strings = []
     for entry in $content {
