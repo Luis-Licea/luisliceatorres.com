@@ -24,8 +24,8 @@ Next pattern suggestions:
 
 [starter]: ../position/starter.md
 [closed]: ../position/closed.md
-[left-down-out]: ../position/left-down-out.md
-[righty-down-out]: ../position/righty-down-out.md
+[left-down-out]: ../handhold/left-down-out.md
+[righty-down-out]: ../handhold/righty-down-out.md
 [hairbrush]: ../sugar-push/hairbrush.md
 [righty reverse whip]: ../whip/handshake-reverse-whip.md
 [Left-side passes]: _index.md

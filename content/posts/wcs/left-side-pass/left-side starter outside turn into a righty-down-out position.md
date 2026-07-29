@@ -30,7 +30,7 @@ Next pattern suggestion:
 - [righty reverse whip]
 
 [starter]: ../position/starter.md
-[righty-down-out]: ../position/righty-down-out.md
+[righty-down-out]: ../handhold/righty-down-out.md
 [right-side check]: ../two-beat-step/right-side%20check.md
 [righty reverse whip]: ../whip/handshake-reverse-whip.md
 [Left-side passes]: _index.md

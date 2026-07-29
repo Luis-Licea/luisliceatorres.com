@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Positions]
+→ [West Coast Swing] → [Handhold configurations]
 
 This is the same as the [righty] position with the [palm-up].
 
@@ -14,8 +14,8 @@ Reached via:
 
 - [sugar push right shoulder slide]
 
-[righty]: ../handhold/righty.md
-[palm-up]: ../handhold/palm-up.md
+[righty]: righty.md
+[palm-up]: palm-up.md
 [sugar push right shoulder slide]: ../sugar-push/sugar-push-right-shoulder-slide.md
-[Positions]: _index.md
 [West Coast Swing]: ../_index.md
+[Handhold configurations]: _index.md

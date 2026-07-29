@@ -18,7 +18,7 @@ A pattern that Howard Rodriguez taught me.
 
 A good pattern to do after this one is a [trusty left-side pass].
 
-[right shoulder]: ../position/right-shoulder.md
+[right shoulder]: ../handhold/right-shoulder.md
 [hustle whip]: hustle%20whip.md
 [righty]: ../handhold/righty.md
 [trusty left-side pass]: ../left-side-pass/trusty%20left-side%20pass.md

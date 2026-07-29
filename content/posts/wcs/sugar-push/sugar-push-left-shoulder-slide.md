@@ -18,6 +18,6 @@ tags: West Coast Swing
 [right]: ../handhold/right.md
 [parallel]: ../position/parallel.md
 [lefty]: ../handhold/lefty.md
-[lefty-up]: ../position/lefty-up.md
+[lefty-up]: ../handhold/lefty-up.md
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md

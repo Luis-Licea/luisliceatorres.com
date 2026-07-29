@@ -18,7 +18,7 @@ tags: West Coast Swing
 - [Watch video](https://m.youtube.com/watch?v=ZpEKKNSNg50&pp=ygUVd2VpcmQgd2hpcCB3ZXN0IGNvYXN0)
 
 [open]: ../position/open.md
-[left-down-out]: ../position/left-down-out.md
+[left-down-out]: ../handhold/left-down-out.md
 [righty]: ../handhold/righty.md
 [lefty]: ../handhold/lefty.md
 [Whips]: _index.md

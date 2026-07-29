@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Positions]
+→ [West Coast Swing] → [Handhold configurations]
 
 The leader's ring and middle fingers point down. The hand looks like the sign of horns.
 
@@ -14,6 +14,6 @@ Reached via:
 
 - Sugar tuck from [open] position
 
-[open]: open.md
-[Positions]: _index.md
+[open]: ../position/open.md
 [West Coast Swing]: ../_index.md
+[Handhold configurations]: _index.md

@@ -6,11 +6,11 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Positions]
+→ [West Coast Swing] → [Handhold configurations]
 
 This is the same as the [righty] position with the [palm-down] handhold.
 
-[righty]: ../handhold/righty.md
-[palm-down]: ../handhold/palm-down.md
-[Positions]: _index.md
+[righty]: righty.md
+[palm-down]: palm-down.md
 [West Coast Swing]: ../_index.md
+[Handhold configurations]: _index.md

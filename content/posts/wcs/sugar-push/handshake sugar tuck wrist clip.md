@@ -21,7 +21,7 @@ This pattern is based on the [sugar push outside pivot turn]. These are the main
 [sugar push outside pivot turn]: sugar-push-outside-pivot-turn.md
 [righty]: ../handhold/righty.md
 [lower]: ../handhold/lower.md
-[lefty-down-out]: ../position/lefty-down-out.md
+[lefty-down-out]: ../handhold/lefty-down-out.md
 [half turn]: ../turn/half-turn.md
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md

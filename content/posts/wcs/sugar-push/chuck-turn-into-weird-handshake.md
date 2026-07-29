@@ -17,6 +17,6 @@ A pattern that _Chuck_ Anders taught me.
 - End in a [righty-down-out].
 
 [open]: ../position/open.md
-[righty-down-out]: ../position/righty-down-out.md
+[righty-down-out]: ../handhold/righty-down-out.md
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md

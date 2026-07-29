@@ -6,11 +6,11 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Positions]
+→ [West Coast Swing] → [Handhold configurations]
 
 This is a mirror image of the [left] [palm-up] position.
 
-[left]: ../handhold/left.md
-[palm-up]: ../handhold/palm-up.md
-[Positions]: _index.md
+[left]: left.md
+[palm-up]: palm-up.md
 [West Coast Swing]: ../_index.md
+[Handhold configurations]: _index.md

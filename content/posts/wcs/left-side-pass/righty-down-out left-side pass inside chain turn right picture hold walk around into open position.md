@@ -18,7 +18,7 @@ tags: West Coast Swing
 - On 7&8, you will move away from each other while her arm slides down your left hand so you will end up in [open] position.
 
 [righty]: ../handhold/righty.md
-[righty-down-out]: ../position/righty-down-out.md
+[righty-down-out]: ../handhold/righty-down-out.md
 [right picture]: ../position/right-picture.md
 [left prep]: ../preps/left%20prep.md
 [open]: ../position/open.md
