@@ -23,19 +23,20 @@ This means that you can write scripts that call external commands in your prefer
 
 Execution times for calling an external command one hundred times:
 
-| Command       | Interpreter   |        Mean s | Min s | Max s |    Relative |
-| :------------ | :------------ | ------------: | ----: | ----: | ----------: |
-| `./test.bash` | bash 5.2.26   | 3.230 ± 0.285 | 2.712 | 3.670 |        1.00 |
-| `./test.pl`   | perl 5.38.2   | 4.079 ± 0.265 | 3.652 | 4.529 | 1.26 ± 0.14 |
-| `./test.mjs`  | node 22.2.0   | 4.252 ± 0.106 | 4.109 | 4.427 | 1.32 ± 0.12 |
-| `./test.py`   | python 3.11.9 | 4.341 ± 0.190 | 4.058 | 4.630 | 1.34 ± 0.13 |
+| Command       | Interpreter |        Mean s | Min s | Max s |    Relative |
+| :------------ | :---------- | ------------: | ----: | ----: | ----------: |
+| `./test.nu`   | nu 0.112.2  | 3.310 ± 0.046 | 3.231 | 3.380 |        1.00 |
+| `./test.pl`   | perl 5.42.0 | 3.429 ± 0.057 | 3.341 | 3.515 | 1.04 ± 0.02 |
+| `./test.bash` | bash 5.3.9  | 3.436 ± 0.081 | 3.281 | 3.564 | 1.04 ± 0.03 |
+| `./test.py`   | 3.13.14     | 3.497 ± 0.064 | 3.413 | 3.616 | 1.06 ± 0.02 |
+| `./test.mjs`  | node 26.5.0 | 3.924 ± 0.071 | 3.831 | 4.022 | 1.19 ± 0.03 |
 
 ## Implementations
 
 <details>
-<summary>Bash</summary>
+<summary>Nushell</summary>
 
-```bash {{% include "assets/test.bash" %}}
+```nu {{% include "assets/test.nu" %}}
 
 ```
 
@@ -51,9 +52,9 @@ Execution times for calling an external command one hundred times:
 </details>
 
 <details>
-<summary>JavaScript</summary>
+<summary>Bash</summary>
 
-```js {{% include "assets/test.mjs" %}}
+```bash {{% include "assets/test.bash" %}}
 
 ```
 
@@ -63,6 +64,15 @@ Execution times for calling an external command one hundred times:
 <summary>Python</summary>
 
 ```py {{% include "assets/test.py" %}}
+
+```
+
+</details>
+
+<details>
+<summary>JavaScript</summary>
+
+```js {{% include "assets/test.mjs" %}}
 
 ```
 
