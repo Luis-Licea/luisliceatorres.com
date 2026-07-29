@@ -1,8 +1,9 @@
 #!/usr/bin/env nu
 
+use util mdFiles
 cd (git rev-parse --show-toplevel)
 
-let files = git ls-files -z 'content/posts/wcs/*.md' | split row (char nul) | drop
+let files = mdFiles
 
 def checkMatter [file: string] {
     let matter = open $file | get 0.attrs.value | from yaml
@@ -45,12 +46,6 @@ def findDeadLinks [content: any] {
     return ($strings | parse --regex '(\[\w.+?\])' | get capture0);
 }
 
-
-# def checkRawLinks [file: any] {
-#     open --raw $file | lines | parse --regex '(\[\w.+?\])' | get capture0
-# }
-
-# $files | each {|item| checkRawLinks $item } | flatten | sort | uniq --count
 
 $files | each {|file|
     try {

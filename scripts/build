@@ -1,3 +1,4 @@
-#!/usr/bin/env bash
-cd "$(git rev-parse --show-toplevel)" || exit
+#!/usr/bin/env nu
+
+cd (git rev-parse --show-toplevel)
 hugo --gc --minify

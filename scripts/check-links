@@ -1,9 +1,10 @@
 #!/usr/bin/env nu
 
+use util mdFiles
 
 cd (git rev-parse --show-toplevel)
 
-let files = git ls-files 'content/posts/wcs/*.md' | lines;
+let files = mdFiles
 
 def readTitle [text: string] {
     let matter = $text | lines | skip 1 | take until {|line| $line == "---"} | to text | from yaml

@@ -1,19 +1,21 @@
-#!/usr/bin/env bash
+#!/usr/bin/env nu
 
 # Usage:
 # $ post hello world
 # $ Content "hello-world.md" created
 
-post_name=$*
-# post_name=$(echo "$post_name" | tr ' ' '-') # Replace spaces
-post_name=$(echo "$post_name" | tr '[:upper:]' '[:lower:]') # Make lowercase
-# Add a single md ending.
-post_name=${post_name%%.*}.md
-root_path=$(git rev-parse --show-toplevel)
-if [[ $PWD == "$root_path" ]]; then
-    hugo new "content/posts/$(date -u +%Y-%m-%d)-$post_name"
-else
-    post_path=$(realpath "$PWD/$post_name" --relative-to="$root_path")
-    cd "$root_path" || exit
-    hugo new "$post_path"
-fi
+def main --wrapped [ ...args ] {
+    mut postName = ($args | str join ' ')
+    # Make lowercase
+    $postName = ($postName | str downcase)
+    # Add a single md ending.
+    $postName = if ($postName | str ends-with .md) { $postName } else { $"($postName).md" }
+    let root_path = git rev-parse --show-toplevel
+    if $env.PWD == $root_path {
+        hugo new $"content/posts/(^date -u +%Y-%m-%d)-($postName)"
+    } else {
+        let post_path = (realpath $"($env.PWD)/($postName)" --relative-to $root_path)
+        cd $root_path
+        hugo new $post_path
+    }
+}

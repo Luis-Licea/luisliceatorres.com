@@ -1,6 +1,8 @@
-#!/usr/bin/env bash
+#!/usr/bin/env nu
 
 # Serve the website.
-root_path=$(git rev-parse --show-toplevel)
-cd "$root_path" || exit
-hugo serve --buildDrafts "$@"
+def main --wrapped  [ ...args ] {
+    let rootPath = git rev-parse --show-toplevel
+    cd $rootPath
+    hugo serve --buildDrafts ...$args
+}

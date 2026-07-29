@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/usr/bin/env nu
 
-# Lint markdown files
-git ls-files -z '*.md' | xargs -0 markdown-link-check
+use util mdFiles
+markdown-link-check ...(mdFiles)

@@ -1,8 +1,10 @@
 #!/usr/bin/env nu
 
+use util mdFiles
+
 cd (git rev-parse --show-toplevel)
 
-let files = git ls-files -z 'content/posts/wcs/*.md' | split row (char nul) | drop
+let files = mdFiles
 
 
 # let files = $rawFiles | each {|file| open $file}

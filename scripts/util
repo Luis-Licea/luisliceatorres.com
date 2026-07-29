@@ -1,0 +1,5 @@
+#!/usr/bin/env nu
+
+export def mdFiles [] {
+    git ls-files 'content/posts/wcs/*.md' | lines
+}

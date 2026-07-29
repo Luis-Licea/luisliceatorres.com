@@ -1,8 +1,10 @@
 #!/usr/bin/env nu
 
+use util mdFiles
+
 cd (git rev-parse --show-toplevel)
 
-let files = git ls-files -z 'content/posts/wcs/*.md' | split row (char nul) | drop
+let files = mdFiles
 
 let indexes = $files | where (basename $it) == _index.md | each {|file|
     let content = open $file
@@ -44,4 +46,4 @@ for file in $files {
 # Can sequences be auto-generated?
 
 
-nu ($env.FILE_PWD)/links.nu
+nu ($env.FILE_PWD)/fix-dead-links
