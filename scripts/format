@@ -1,4 +1,7 @@
 #!/usr/bin/env nu
 
 use util mdFiles
+use util cd-top-level
+
+cd-top-level
 prettier --write ...(mdFiles )

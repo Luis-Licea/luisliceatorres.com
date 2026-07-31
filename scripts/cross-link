@@ -1,9 +1,9 @@
 #!/usr/bin/env nu
 
 use util mdFiles
+use util cd-top-level
 
-cd (git rev-parse --show-toplevel)
-
+cd-top-level
 let files = mdFiles
 
 let indexes = $files | where (basename $it) == _index.md | each {|file|

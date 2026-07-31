@@ -3,3 +3,7 @@
 export def mdFiles [] {
     git ls-files 'content/posts/wcs/*.md' | lines
 }
+
+export def --env cd-top-level [] {
+    cd (git rev-parse --show-toplevel)
+}
