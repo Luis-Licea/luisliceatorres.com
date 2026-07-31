@@ -2,6 +2,7 @@
 
 use util mdFiles
 use util cd-top-level
+use util getRelativePath
 
 export def main [] {
     cd-top-level
@@ -58,7 +59,7 @@ export def main [] {
             }
             let file = $title2file | get $title
             # print $deadLinkFile
-            let path = getRelativePath $file $deadLinkFile
+            let path = getRelativePath  $deadLinkFile $file
             # print $path
             if $addNewLine {
                 "\n" | save --append $deadLinkFile
@@ -80,7 +81,7 @@ export def main [] {
             if $definition.attrs.label in $title2file {
                 let file2 = ($title2file | get $definition.attrs.label)
                 # print 'files: ' $file $file2
-                let path = getRelativePath $file2 $file
+                let path = getRelativePath $file $file2
                 # print $path
                 if $path != $definition.attrs.url {
                     let currentDef = $"[($definition.attrs.label)]: ($definition.attrs.url)"
@@ -126,10 +127,4 @@ def findDeadLinks [content: any] {
         }
     }
     return ($strings | parse --regex '(\[\w.+?\])' | get capture0);
-}
-
-def getRelativePath [fromFile: string, toFile: string] {
-    mut path = realpath $fromFile --relative-to (dirname $toFile)
-    $path = $path | str replace --all ' ' '%20'
-    return $path
 }

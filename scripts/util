@@ -7,3 +7,13 @@ export def mdFiles [] {
 export def --env cd-top-level [] {
     cd (git rev-parse --show-toplevel)
 }
+
+export const arrow = '→'
+export const yamlRegex = '(?s)(-{3})(.*?)?(-{3})'
+export const definitionRegex = '^(\[\w.+?\]: .*)$'
+
+export def getRelativePath [fromFile: string, toFile: string] {
+    mut path = realpath --relative-to (dirname $fromFile) $toFile
+    $path = $path | str replace --all ' ' '%20'
+    return $path
+}

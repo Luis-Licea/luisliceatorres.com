@@ -3,6 +3,8 @@
 use util mdFiles
 use util cd-top-level
 use fix-dead-links
+use util arrow
+use util yamlRegex
 
 # Can sequences be auto-generated?
 
@@ -19,7 +21,6 @@ export def main [] {
     # print $indexes
     # print $file2title
 
-    let arrow = '→'
     let rootFile = 'content/posts/wcs/_index.md'
     let rootTitle = $file2title | get $rootFile
     for file in $files {
@@ -38,7 +39,7 @@ export def main [] {
         let contents = open --raw $file
         if not ($contents | str contains $arrow) {
             # Look for YAML matter: --- .* ---
-            let fixedContent = $contents | str replace --regex '(?s)(-{3})(.*?)?(-{3})' $"$0\n\n($goBack)"
+            let fixedContent = $contents | str replace --regex $yamlRegex $"$0\n\n($goBack)"
             $fixedContent | save $file --force
         } else {
             let fixedContent = $contents | str replace --multiline --regex $"^($arrow).*$" $"($goBack)"

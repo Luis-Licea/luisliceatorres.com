@@ -1,0 +1,63 @@
+#!/usr/bin/env nu
+
+use util mdFiles
+use util cd-top-level
+use fix-dead-links
+use util getRelativePath
+use util arrow
+use util definitionRegex
+
+# Can sequences be auto-generated?
+
+def getFileTitle [file: string] {
+        open $file | where type == yaml | first | get attrs.value | from yaml | get title
+}
+
+def getFileMdLinks [file: string] {
+        open $file | where type == definition | get attrs.url | where ($it | str ends-with .md)
+}
+
+def addLink [file: string, linkLabel: string, linkUrl: string] {
+    # let definition = '^(\[\^?\w.+?\]: .*)$'
+    let definition = '(\[(\^\d|\w.+?)\]: .*)'
+    let relatedPatterns = "💃🏻🕺🏽 Related patterns:\n\n"
+    # let link = $"[($linkLabel)]: ($linkUrl)"
+    let label = $"- [($linkLabel)]"
+    mut content = open --raw $file
+    if ($relatedPatterns not-in $content) {
+        $content = $content | str replace --regex --multiline $definition $"($relatedPatterns)\n$0"
+    } else {
+        let relatedPatternLinks = $content | parse -r $"\(?s\)($relatedPatterns)\(.*?\)\(\\s\\s)" | get capture0.0
+        # print $relatedPatternLinks
+        if ($label in $relatedPatternLinks) {
+            return
+        }
+    }
+
+    $content = $content | str replace --multiline $relatedPatterns $"($relatedPatterns)($label)\n"
+    $content | save --force  $file
+}
+
+
+export def main [] {
+    cd-top-level
+
+    let handholdFiles = git ls-files 'content/posts/wcs/handhold/*.md' | lines
+    # let handholdTitles = getFileTitles $handholdFiles
+    let files = mdFiles | where $it not-in $handholdFiles
+
+    for file in $files {
+        let fileLinkUrls = getFileMdLinks $file
+        let fileTitle = getFileTitle $file
+
+        for handholdFile in $handholdFiles {
+            let file2HandholdLink = getRelativePath  $file $handholdFile
+            if $file2HandholdLink in $fileLinkUrls {
+                let handhold2FileLink = getRelativePath  $handholdFile $file
+                addLink $handholdFile $fileTitle $handhold2FileLink
+            }
+        }
+    }
+
+   fix-dead-links
+}
