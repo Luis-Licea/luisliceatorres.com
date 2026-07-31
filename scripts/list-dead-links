@@ -2,10 +2,21 @@
 
 use util mdFiles
 use util cd-top-level
-cd-top-level
-cd (git rev-parse --show-toplevel)
 
-let files = mdFiles
+export def main [] {
+    cd-top-level
+    let files = mdFiles
+
+    $files | each {|file|
+        try {
+            findDeadLinks (open $file)
+        } catch {|error|
+            print $file
+            print (open --raw $file)
+            exit 1
+        }
+    } | flatten | sort | uniq --count
+}
 
 def checkMatter [file: string] {
     let matter = open $file | get 0.attrs.value | from yaml
@@ -47,15 +58,3 @@ def findDeadLinks [content: any] {
     }
     return ($strings | parse --regex '(\[\w.+?\])' | get capture0);
 }
-
-
-$files | each {|file|
-    try {
-        findDeadLinks (open $file)
-    } catch {|error|
-        print $file
-        print (open --raw $file)
-        exit 1
-    }
-} | flatten | sort | uniq --count
-
