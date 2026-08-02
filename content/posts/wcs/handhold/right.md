@@ -18,6 +18,7 @@ Reached via:
 
 💃🏻🕺🏽 Related patterns:
 
+- [hustle whip]
 - [pass-through whip]
 - [hustle whip outside turn]
 - [car-wash whip]
@@ -52,3 +53,4 @@ Reached via:
 [roll in roll out]: ../left-side-pass/roll-in-roll-out.md
 [free spin]: ../left-side-pass/free-spin.md
 [free spin pivot leader turn]: ../left-side-pass/free-spin-pivot-leader-turn.md
+[hustle whip]: ../whip/hustle%20whip.md
