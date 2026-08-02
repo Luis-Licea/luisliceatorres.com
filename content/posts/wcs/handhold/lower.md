@@ -17,6 +17,12 @@ Suggested patterns:
 - [righty whip neck wrap outside wrist clip down-out over down]
 - [lower right-side pass rainbow]
 
+💃🏻🕺🏽 Related patterns:
+
+- [righty whip neck wrap outside wrist clip down-out over down]
+- [righty sugar tuck wrist clip]
+- [lower right-side pass rainbow]
+
 [righty]: righty.md
 [righty sugar tuck wrist clip]: ../sugar-push/handshake%20sugar%20tuck%20wrist%20clip.md
 [righty whip neck wrap outside wrist clip down-out over down]: ../whip/handshake%20whip%20neck-wrap%20outside%20wrist%20clip%20weird%20over%20down.md
