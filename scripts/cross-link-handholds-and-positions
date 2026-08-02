@@ -21,10 +21,10 @@ def getFileMdLinks [file: string] {
 }
 
 
+const relatedPatterns = "💃🏻🕺🏽 Related patterns:\n\n"
 def addLink [file: string, linkLabel: string, linkUrl: string] {
     # let definition = '^(\[\^?\w.+?\]: .*)$'
     let definition = '(\[(\^\d|\w.+?)\]: .*)'
-    let relatedPatterns = "💃🏻🕺🏽 Related patterns:\n\n"
     # let link = $"[($linkLabel)]: ($linkUrl)"
     let label = $"- [($linkLabel)]"
     mut content = open --raw $file
@@ -43,10 +43,23 @@ def addLink [file: string, linkLabel: string, linkUrl: string] {
 }
 
 
-export def main [] {
+def removeRelatedPatterns [file: string] {
+    open --raw $file | str replace -r -m $"\(?s\)($relatedPatterns)\(.*?\)\(\\s\\s\)" "" | save $file --force
+}
+
+export def main [
+    --remove (-r) # Remove related patterns
+    ] {
     cd-top-level
 
+
     let handholdFiles = git ls-files 'content/posts/wcs/handhold/*.md' | lines
+
+    if ($remove) {
+        $handholdFiles | each {|file| removeRelatedPatterns $file }
+        return
+    }
+
     # let handholdTitles = getFileTitles $handholdFiles
     let files = mdFiles
         | where ($it not-in $handholdFiles) and ((basename (dirname $it)) not-in $skip)
