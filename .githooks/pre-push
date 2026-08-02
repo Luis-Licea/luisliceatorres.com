@@ -1,4 +1,4 @@
 #!/usr/bin/env nu
 
-cd $env.FILE_PWD
-../scripts/links.nu
+use ../scripts/fix-bread-crumbs
+fix-bread-crumbs
