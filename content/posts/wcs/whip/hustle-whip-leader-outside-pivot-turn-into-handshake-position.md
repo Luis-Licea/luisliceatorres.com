@@ -10,6 +10,7 @@ tags: West Coast Swing
 
 A pattern that Howard Rodriguez taught me.
 
+- Start in a [parallel] position.
 - The footwork and handwork are the same as a regular [hustle whip] up to step 4.
 - On 5 and 6 go into a [right shoulder] position by brining your left hand to your right shoulder while still holding onto her right hand and while doing 0.5 turns clockwise (steps 2 and 3 in a salsa right turn).
 - On 5 you should face 9 o'clock.

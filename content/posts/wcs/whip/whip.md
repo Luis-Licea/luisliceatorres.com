@@ -8,8 +8,8 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Whips]
 
-Start in an [open] position. On 1 you step back while performing a small [j-hook] prep with the left arm. A common mistake is not to step back at 6 o'clock or to forget the prep.
-
+- Start in an [open] [left] position.
+- On 1 you step back while performing a small [j-hook] prep with the left arm such that your belly button goes from 12:00 to 2:00. A common mistake is not to step back at 6 o'clock or to forget the prep.
 - On 2 you face 3 o'clock and catch the follower by the armpit. To be exact, your right hand should be under the follower's right armpit such that there is no gap between the armpit and your hand. In other word, your right hand palm should be pressed against the teres major, while your fingers wrap around the lattisimus dorsi, and your thumb is pressed against the top of the axilla, meaning the intersection between the teres major and the triceps brachii long head.
 - On 3& the right arm extends to where it is almost straight, which allows the follower to step forward fully. If your right elbow is flexed on the 3&, then it is as if you were telling the follower to move forward even the she should be moving backwards!
 - On 4 you step into the slot such that you face 6 o'clock and the follower's right foot is positioned directly between your feet.

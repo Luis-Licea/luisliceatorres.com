@@ -30,7 +30,7 @@ This pattern has three exits:
 - on 11&12 pull on the left hip with your right hand.
 - As the follower turns, keep your hand connected to the hip.
 - As she turns and her back becomes visible, slide your hand from the right hip to the right armpit and catch the latissiums dorsi, absorbing the angular momentum.
-- You should end in an [open] position.
+- End in an [open] position.
 - Perform a triple step on 13&14 to get on the right foot.
 
 - hip-lead inside chain turn into a left-side dip into [closed] position:

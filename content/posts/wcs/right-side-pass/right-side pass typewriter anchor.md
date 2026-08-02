@@ -9,8 +9,9 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Right-side passes]
 
-The footwork is the same as a right side pass up to but not including four.
+The footwork is the same as a [right-side pass] up to but not including 4.
 
+- Start in an [open] [left] position.
 - On 4, step on left foot so weight is directly under left foot.
 - On &, collect right foot.
 - On 5, point to the left with left foot.

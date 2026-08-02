@@ -10,6 +10,7 @@ tags: West Coast Swing
 
 A pattern that Zach taught me.
 
+- Start in an [open] [righty] position, which you can reach by switching hands from an [open] [left] handhold on 2.
 - Same as a sugar tuck up to 3.
 - On & and 4 step forward while turning 0.5 clockwise at the same time that the follower turns 0.5 turns clockwise.
 - On 4 you should be behind and to the right of the follower while both of you face 6 o'clock. Immediately when the follower begins turning on &4 and you see the back, while your right hand draws a halo over the follower, grab the follower's left shoulder with your left hand like a hook so that you can pull back on the shoulder on 5 and 6.

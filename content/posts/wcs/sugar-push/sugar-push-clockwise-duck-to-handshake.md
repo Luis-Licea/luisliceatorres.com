@@ -10,7 +10,7 @@ tags: West Coast Swing
 
 Alternative name: Back-to-neck hand-slide
 
-- Start in [open position].
+- Start in [open] position.
 - Do a sugar push, but on 3&4 begin lowering your body and pointing your body at 3 o'clock.
 - Duck and slide under the right arm from a hammerlock position.
 - On 5&6 you may skip the triple.

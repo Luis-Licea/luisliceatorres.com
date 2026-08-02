@@ -10,7 +10,7 @@ tags: West Coast Swing
 
 - Also known as a right-side underarm pass or a right-side pass.
 
-- It starts from a [right] position.
+- Start in a [right] position.
 - The footwork for the leader is the same as in a right-side pass.
 - The handwork is the mirrored equivalent from a [left-side outside pass].
 - You end in a [right] position.

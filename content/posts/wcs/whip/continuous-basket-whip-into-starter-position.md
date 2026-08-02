@@ -8,7 +8,8 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Whips]
 
-Do a [basket whip], then on 4 and 5 lead a [continuous whip], an settle in a [starter] position on 6.
+- Start in an [open] [left] position.
+- Do a [basket whip], then on 4 and 5 lead a [continuous whip], an settle in a [starter] position on 6.
 
 [basket whip]: basket-whip.md
 [continuous whip]: continuous%20whip.md

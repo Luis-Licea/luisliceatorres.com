@@ -8,7 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Whips]
 
-- Start in an [open] position.
+- Start in an [open] [left] position.
 - On 1, step back.
 - On 2, lead a [j-hook] prep while facing 12:00.
 - On 3&4, build tension as you get into a stretched open position.

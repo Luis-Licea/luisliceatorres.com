@@ -12,6 +12,7 @@ A leader cannot lead a ride, but he can strongly coax the follower onto a ride. 
 
 By not being able to lead a ride, I mean to say that there is nothing that the lead can do to prevent the follower from simply opting to walk in a rotating fashion as opposed to standing on one leg.
 
+- Start in an [open] [left] position.
 - The handwork and footwork is the same as in a regular whip up to but not including 3&.
 - In a regular whip, 3& are done in place on the left side of the slot while facing 3 o'clock.
 - When doing a ride, the & step in the 3& is progressive toward 3 o'clock because step 4 must be on the right side of the slot, with your body pointing somewhere between 3:00 and 4:30 o'clock, signaling the follower that we are about to go into a ride. Note that the leader must grab the right hand with this left hand for improved balance, and the right hand must be placed on the follower's teres major, at the top of the armpit, and on the shoulder blade. The right-hand elbow should be locked straight.

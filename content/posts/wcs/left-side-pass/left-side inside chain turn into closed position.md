@@ -8,7 +8,8 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Left-side passes]
 
-- Start from an [open] position. The footwork and most of the handwork is the same as a [left-side inside chain turn].
+- Start in an [open] [left] position.
+- The footwork and most of the handwork is the same as a [left-side inside chain turn].
 
 For the handwork,
 

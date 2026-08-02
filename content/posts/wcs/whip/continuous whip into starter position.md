@@ -8,7 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Whips]
 
-- Start in an [open] position.
+- Start in an [open] [left] position.
 - Then go into a [continuous whip] after 3& or the first 5.
 - Then settle on 6 to go into a [starter] position.
 

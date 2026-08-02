@@ -21,7 +21,7 @@ Right triplet:
 
 Around the world:
 
-1. [[hustle whip outside pivot turn]] into [righty]
+1. [hustle whip outside pivot turn] into [righty]
 2. [trusty left-side pass]
 
 [sugar push left shoulder slide]: ../sugar-push/sugar-push-left-shoulder-slide.md

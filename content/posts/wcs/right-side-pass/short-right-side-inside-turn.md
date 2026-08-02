@@ -14,6 +14,7 @@ A variation of the [right-side inside turn].
 
 It is like an L in Tetris, whereas a regular right-side pass is the straight piece in Tetris.
 
+- Start in an [open] [left] (preferably [down]) position.
 - Step 1 is back-leftwards
 - Step 2 is a cross step.
 - On 3 step towards 12:00.

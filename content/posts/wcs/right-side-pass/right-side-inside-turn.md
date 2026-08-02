@@ -8,9 +8,9 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Right-side passes]
 
-Technically speaking this is a right side inside turn.
+Also known as a right-side pass.
 
-- Start in [open] or [palm-down] position.
+- Start in an [open] [left] [palm-down] position.
 - step 1 is back and to the left,
 - step 2 is back and to the left to face 3 o'clock.
 - Do 3& traveling, not in place, towards 12:00 and 3:00.

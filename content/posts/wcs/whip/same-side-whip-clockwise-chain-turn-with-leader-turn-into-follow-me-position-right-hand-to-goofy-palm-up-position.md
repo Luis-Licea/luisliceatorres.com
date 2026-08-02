@@ -8,8 +8,8 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Whips]
 
-- Start in an [open] position.
-- On 1-4, do a {{%a "same-side whip" %}}.
+- Start in an [open] [left] position.
+- On 1-4, do a [same-side whip].
 - On 4, raise your left hand to as you move down the slot to inform the follower there will be a turn.
 - On 5, collect your right foot next to your left foot?
 - On 6, do a [left prep]?

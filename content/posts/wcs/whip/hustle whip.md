@@ -8,11 +8,12 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Whips]
 
+- Start in a [parallel] position.
 - The footwork is the same as in a whip.
-- For the handwork, a [parallel] handhold is necessary.
-- Open the arms on 1,2 and close them by 3&.
-- Open the hands on 4,5, and close them by 6.
+- On 1 and 2, open the arms and close them by 3&.
+- On 4 and 5, open the hands and close them by 6.
 - Post on 6 for the anchor step.
+- End in an [open] [left], [right], or [parallel] position.
 
 You may do a [car-wash whip] exit.
 

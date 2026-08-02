@@ -10,6 +10,7 @@ tags: West Coast Swing
 
 Also known as a Sugar Tuck.
 
+- Start in an [open] [left] position.
 - On 1 step back, on 2 raise your left hand to the follower's ear level such that the hands are palm-to-palm.
 - The leader's hand can be pointing straight up at 12 o'clock or angled, pointing at 10 o'clock.
 - The left arm should be kept close to the body before and after the turn, as if holding a piece of paper under the armpit, even during the turn.

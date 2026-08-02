@@ -10,7 +10,7 @@ tags: West Coast Swing
 
 The footwork and most of the handwork is the same as in a [right-side inside turn].
 
-- Use it from an [open] hold.
+- Start in an [open] [left] position.
 - On 2, the follower will turn and her back should be visible by the end of step 2.
   - Immediately when the follower's back is visible, place your right-hand fingers in between her shoulder blades.
   - As the follower rotates, the right hand will be flat against the shoulder blade, achieving a [closed] position.

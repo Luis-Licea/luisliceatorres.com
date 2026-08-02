@@ -8,8 +8,8 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Whips]
 
+- Start in an [open] [righty] position.
 - A variation of a [righty reverse whip].
-- It requires a [righty] hold.
 - Do a [j-hook], but on step 3 don't release her right hand, go over her head.
 - On step 4, hold or "cup" her left triceps with your left hand. Use your right hand to turn her back into the right position.
 

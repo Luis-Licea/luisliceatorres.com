@@ -8,7 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Right-side passes]
 
-- Start from an [open] position.
+- Start in an [open] [left] position.
 - The footwork is the same as a [right-side inside turn].
 - The handwork is different.
 - On step 1, [right prep]. Do not do a prep for step 2, instead, go directly into a [j-hook] (rotating clockwise) over her head. You have to be fast. It takes 2.5 chain turns.
