@@ -21,3 +21,5 @@ tags: West Coast Swing
 [single-arm turn-in]: ../sugar-push/single-arm-turn-in.md
 [Dips]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md
+[left]: ../handhold/left.md

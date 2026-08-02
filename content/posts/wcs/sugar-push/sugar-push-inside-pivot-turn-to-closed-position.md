@@ -19,3 +19,5 @@ Specifically, during the turn, place your right-hand fingers in between the foll
 [closed]: ../position/closed.md
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md
+[left]: ../handhold/left.md

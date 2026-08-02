@@ -29,3 +29,4 @@ From here you can step across as if doing a [continuous whip] and repeating step
 [continuous whip]: ../whip/continuous%20whip.md
 [Dips]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

@@ -21,3 +21,6 @@ A pattern that Zach taught me.
 [lefty]: ../handhold/lefty.md
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md
+[righty]: ../handhold/righty.md
+[left]: ../handhold/left.md

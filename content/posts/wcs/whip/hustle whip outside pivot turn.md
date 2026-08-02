@@ -21,3 +21,4 @@ tags: West Coast Swing
 [left-down-out]: ../handhold/left-down-out.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[parallel]: ../position/parallel.md

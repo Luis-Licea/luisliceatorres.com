@@ -33,3 +33,4 @@ Next pattern suggestion:
 [righty reverse whip]: handshake-reverse-whip.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

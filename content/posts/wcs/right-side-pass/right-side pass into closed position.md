@@ -22,3 +22,4 @@ The footwork and most of the handwork is the same as in a [right-side inside tur
 [closed]: ../position/closed.md
 [Right-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

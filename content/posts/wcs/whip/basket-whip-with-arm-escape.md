@@ -21,3 +21,4 @@ tags: West Coast Swing
 [righty]: ../handhold/righty.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

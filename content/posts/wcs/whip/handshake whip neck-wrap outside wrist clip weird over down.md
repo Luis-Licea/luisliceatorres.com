@@ -24,3 +24,4 @@ tags: West Coast Swing
 [down-out over down]: ../handhold/down-out%20over%20down.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md

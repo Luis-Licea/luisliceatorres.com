@@ -22,3 +22,4 @@ tags: West Coast Swing
 [righty-up]: ../handhold/righty-up.md
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

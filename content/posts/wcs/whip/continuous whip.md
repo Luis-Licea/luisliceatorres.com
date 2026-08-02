@@ -31,3 +31,4 @@ One of the main uses of the [continuous whip] is to add 2-beat increments so tha
 [continuous whip]: continuous%20whip.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

@@ -19,3 +19,4 @@ tags: West Coast Swing
 [j-hook]: ../preps/j-hook.md
 [Right-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

@@ -19,3 +19,5 @@ Quickly going from facing 3:00 to 9:00 makes this pattern look dynamic.
 [starter]: ../position/starter.md
 [Redirects]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md
+[left]: ../handhold/left.md

@@ -18,7 +18,7 @@ tags: West Coast Swing
 - End in a [open] position.
 
 [righty]: ../handhold/righty.md
-[L-hook]: ../preps/l-hook.md
+[L-hook]: ../preps/L-hook.md
 [starter]: ../position/starter.md
 [open]: ../position/open.md
 [Whips]: _index.md

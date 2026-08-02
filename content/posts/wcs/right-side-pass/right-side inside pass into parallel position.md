@@ -20,3 +20,4 @@ tags: West Coast Swing
 [parallel]: ../position/parallel.md
 [Right-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

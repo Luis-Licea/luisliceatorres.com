@@ -21,3 +21,4 @@ Note, if you do a 3&4 as the lead, there will be barely any weight on the & step
 [open]: ../position/open.md
 [Redirects]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

@@ -21,3 +21,5 @@ A pattern that _Chuck_ Anders taught me.
 [righty-down-out]: ../handhold/righty-down-out.md
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md
+[sugar push outside pivot turn]: sugar-push-outside-pivot-turn.md

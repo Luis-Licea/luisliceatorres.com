@@ -20,3 +20,4 @@ Followers also have the advanced option to perform no-triple sugar tucks by kick
 
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md

@@ -18,3 +18,4 @@ tags: West Coast Swing
 [j-hook]: ../preps/j-hook.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md

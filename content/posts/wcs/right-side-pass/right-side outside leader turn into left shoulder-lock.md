@@ -22,3 +22,4 @@ This pattern can be followed by a [left shoulder-lock reverse whip].
 [left shoulder-lock reverse whip]: ../whip/left%20shoulder-lock%20reverse%20whip.md
 [Right-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

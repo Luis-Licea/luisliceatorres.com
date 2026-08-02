@@ -19,3 +19,4 @@ Next pattern suggestions:
 [open]: ../position/open.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

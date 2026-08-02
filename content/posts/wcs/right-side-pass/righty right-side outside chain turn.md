@@ -26,3 +26,4 @@ Next pattern suggestion:
 [head drape into starter]: ../sugar-push/head%20drape%20into%20starter.md
 [Right-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md

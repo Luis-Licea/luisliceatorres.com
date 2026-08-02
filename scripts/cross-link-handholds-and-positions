@@ -7,6 +7,9 @@ use util getRelativePath
 use util arrow
 use util definitionRegex
 
+# handhols good, now work on positions
+# ignore general and preps, style, positions, turn two-beat-step
+
 # Can sequences be auto-generated?
 
 def getFileTitle [file: string] {

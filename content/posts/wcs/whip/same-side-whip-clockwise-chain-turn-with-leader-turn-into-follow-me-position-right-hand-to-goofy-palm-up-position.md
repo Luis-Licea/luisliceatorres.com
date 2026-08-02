@@ -23,3 +23,5 @@ tags: West Coast Swing
 [palm-up-elbow-up]: ../handhold/palm-up-elbow-up.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md
+[same-side whip]: same-side-whip.md

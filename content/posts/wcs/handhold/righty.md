@@ -65,7 +65,7 @@ Reached via:
 [hairbrush]: ../sugar-push/hairbrush.md
 [Sequences]: ../sequences/_index.md
 [righty right-side outside chain turn]: ../right-side-pass/righty%20right-side%20outside%20chain%20turn.md
-[L-hook]: ../preps/l-hook.md
+[L-hook]: ../preps/L-hook.md
 [righty left prep close left windup ccw turn walk around]: ../other/righty%20left%20prep%20close%20left%20windup%20ccw%20turn%20walk%20around.md
 [j-hook close half whip right windup free spin]: ../other/j-hook%20close%20half%20whip%20free%20spin.md
 [trusty left-side pass]: ../left-side-pass/trusty%20left-side%20pass.md

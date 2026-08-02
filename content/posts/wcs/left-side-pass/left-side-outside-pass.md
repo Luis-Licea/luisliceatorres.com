@@ -18,3 +18,4 @@ Also known as passing tuck.
 [open]: ../position/open.md
 [Left-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

@@ -19,3 +19,4 @@ tags: West Coast Swing
 [open]: ../position/open.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[parallel]: ../position/parallel.md

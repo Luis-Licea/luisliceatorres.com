@@ -18,3 +18,4 @@ This is a variation of the [right-side inside turn lead inside turn into righty 
 [open]: ../position/open.md
 [Right-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

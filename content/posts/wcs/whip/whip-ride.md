@@ -20,3 +20,5 @@ By not being able to lead a ride, I mean to say that there is nothing that the l
 
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md
+[left]: ../handhold/left.md

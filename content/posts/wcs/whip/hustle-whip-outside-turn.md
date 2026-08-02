@@ -20,3 +20,4 @@ Next pattern suggestion:
 [free spin]: ../left-side-pass/free-spin.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[parallel]: ../position/parallel.md

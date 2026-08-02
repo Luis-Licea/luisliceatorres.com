@@ -16,3 +16,4 @@ tags: West Coast Swing
 [left hammerlock]: ../position/left%20hammerlock.md
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md
+[parallel]: ../position/parallel.md

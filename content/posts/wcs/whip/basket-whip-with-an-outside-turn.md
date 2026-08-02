@@ -17,3 +17,6 @@ It looks like a [basket whip] with a tuck turn exit.
 [basket whip]: basket-whip.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md
+[left]: ../handhold/left.md
+[parallel]: ../position/parallel.md

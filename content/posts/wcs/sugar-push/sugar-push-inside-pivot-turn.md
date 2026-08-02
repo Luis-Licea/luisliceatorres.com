@@ -16,3 +16,4 @@ tags: West Coast Swing
 [open]: ../position/open.md
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

@@ -21,3 +21,4 @@ On steps 3& you should be in a shadow position, meaning the follower's back shou
 [starter]: ../position/starter.md
 [Right-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

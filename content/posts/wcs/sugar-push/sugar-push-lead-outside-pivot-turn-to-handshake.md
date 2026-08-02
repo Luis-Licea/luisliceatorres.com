@@ -13,7 +13,8 @@ Alternate names:
 - Sugar push clockwise hand change
 - Sugar push leader clockwise turn
 
-- Start from an [open] position. This step is the same as a sugar push up to step 4.
+- Start from an [open] position.
+- This step is the same as a sugar push up to step 4.
 - On steps 5&6, do the footwork of a salsa right turn (for steps 2, 3, and 5). In other words, the right foot steps at 5 o'clock moving backwards, then the left foot at 7 o'clock doing a 180 degree clockwise turn and stepping in front of the right foot, and then the right foot at 12 o'clock moving forward.
 - On step 5 bring your right hand to your lower back with the palm of your hand open and pointing away, ready to grab the incoming hand.
 - On step 5, as the outside pivot turn finished, bring your left hand to your lower back while holding the followers hand, and then swap the follower's hand to your right hand.

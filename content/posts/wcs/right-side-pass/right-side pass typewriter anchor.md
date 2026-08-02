@@ -20,3 +20,5 @@ The footwork is the same as a [right-side pass] up to but not including 4.
 
 [Right-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md
+[left]: ../handhold/left.md

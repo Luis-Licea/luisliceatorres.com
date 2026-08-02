@@ -18,3 +18,4 @@ tags: West Coast Swing
 [closed]: ../position/closed.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

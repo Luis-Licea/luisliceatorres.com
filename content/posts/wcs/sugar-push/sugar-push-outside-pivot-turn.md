@@ -20,3 +20,5 @@ Also known as a Sugar Tuck.
 
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md
+[left]: ../handhold/left.md

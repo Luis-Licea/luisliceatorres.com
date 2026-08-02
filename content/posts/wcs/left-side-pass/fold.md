@@ -23,3 +23,4 @@ As for the handwork:
 [left prep]: ../preps/left%20prep.md
 [Left-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

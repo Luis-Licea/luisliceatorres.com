@@ -27,3 +27,5 @@ It is like an L in Tetris, whereas a regular right-side pass is the straight pie
 [back-check]: ../two-beat-step/back-check.md
 [Right-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md
+[left]: ../handhold/left.md

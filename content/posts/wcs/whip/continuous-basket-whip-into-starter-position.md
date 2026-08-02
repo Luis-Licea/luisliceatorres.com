@@ -16,3 +16,5 @@ tags: West Coast Swing
 [starter]: ../position/starter.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md
+[left]: ../handhold/left.md
