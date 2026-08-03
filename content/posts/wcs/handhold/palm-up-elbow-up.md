@@ -10,10 +10,6 @@ tags: West Coast Swing
 
 When in [palm-up] position, the left and right hand can be rotated 360 degrees so the palm and elbow point up.
 
-💃🏻🕺🏽 Related patterns:
-
-- [same-side whip clockwise chain turn with leader turn into follow-me position righty palm-up position]
-
 [palm-up]: palm-up.md
 [Handhold configurations]: _index.md
 [West Coast Swing]: ../_index.md

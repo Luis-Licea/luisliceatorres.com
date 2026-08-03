@@ -16,12 +16,34 @@ def getFileTitle [file: string] {
         open $file | where type == yaml | first | get attrs.value | from yaml | get title
 }
 
-def getFileMdLinks [file: string] {
-        open $file | where type == definition | get attrs.url | where ($it | str ends-with .md)
+
+def getFileMdLinks [file: string, filter: string] {
+        if ($filter | is-not-empty) {
+            # print $file
+            let starts = open --raw $file | parse -r $"\(?s\)($filter)\(.*\)$"
+            if ($starts | is-empty) {
+                error make {
+                    msg: $"No starting position: ($file)"
+                }
+            }
+            # print $starts
+            # Non-greedy match between square brackets
+            let mdLink = '(\[([^\]]*)\])'
+            # capture0 -> [title]
+            # capture1 -> title
+            let labels = $starts.capture0.0 | parse -r $"($mdLink)" | get capture1
+            # print $labels
+            open $file | where type == definition
+                | where ($it.attrs.url | str ends-with .md)
+                | where $it.attrs.label in $labels
+                | get attrs.url
+        } else {
+            open $file | where type == definition | get attrs.url | where ($it | str ends-with .md)
+        }
 }
 
 
-const relatedPatterns = "💃🏻🕺🏽 Related patterns:\n\n"
+const relatedPatterns = "💃🏻🕺🏽 Next pattern:\n\n"
 def addLink [file: string, linkLabel: string, linkUrl: string] {
     # let definition = '^(\[\^?\w.+?\]: .*)$'
     let definition = '(\[(\^\d|\w.+?)\]: .*)'
@@ -62,10 +84,13 @@ export def main [
 
     # let handholdTitles = getFileTitles $handholdFiles
     let files = mdFiles
-        | where ($it not-in $handholdFiles) and ((basename (dirname $it)) not-in $skip)
+        | where ($it not-in $handholdFiles)
+        | where ((basename (dirname $it)) not-in $skip)
+        | where (basename $it) != _index.md
 
     for file in $files {
-        let fileLinkUrls = getFileMdLinks $file
+        let fileLinkUrls = getFileMdLinks $file "- Start"
+        print $fileLinkUrls
         let fileTitle = getFileTitle $file
 
         for handholdFile in $handholdFiles {

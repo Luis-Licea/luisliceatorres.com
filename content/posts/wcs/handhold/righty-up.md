@@ -14,14 +14,13 @@ Reached via:
 
 - [sugar push right shoulder slide]
 
-💃🏻🕺🏽 Related patterns:
+💃🏻🕺🏽 Next pattern:
 
-- [sugar push right shoulder slide]
 - [righty sugar push outside pivot turn]
 
+[West Coast Swing]: ../_index.md
+[Handhold configurations]: _index.md
 [righty]: righty.md
 [palm-up]: palm-up.md
 [sugar push right shoulder slide]: ../sugar-push/sugar-push-right-shoulder-slide.md
-[West Coast Swing]: ../_index.md
-[Handhold configurations]: _index.md
 [righty sugar push outside pivot turn]: ../sugar-push/handshake-sugar-push-outside-pivot-turn.md

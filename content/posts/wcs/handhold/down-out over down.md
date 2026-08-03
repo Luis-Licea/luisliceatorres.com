@@ -14,10 +14,6 @@ Patterns:
 
 - [righty whip neck wrap outside wrist clip down-out over down]
 
-💃🏻🕺🏽 Related patterns:
-
-- [righty whip neck wrap outside wrist clip down-out over down]
-
 [lefty]: lefty.md
 [palm-down]: palm-down.md
 [righty]: righty.md

@@ -10,10 +10,6 @@ tags: West Coast Swing
 
 This is the same as the [righty] position with the [left-down-out] handhold.
 
-💃🏻🕺🏽 Related patterns:
-
-- [righty sugar tuck wrist clip]
-
 [righty]: righty.md
 [left-down-out]: left-down-out.md
 [West Coast Swing]: ../_index.md

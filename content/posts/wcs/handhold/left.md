@@ -17,7 +17,7 @@ Reached via:
 - [left-side inside chain turn]
 - [righty-down-out left-side pass inside chain turn right picture hold walk around into open position]
 
-💃🏻🕺🏽 Related patterns:
+💃🏻🕺🏽 Next pattern:
 
 - [whip]
 - [whip ride]
@@ -25,7 +25,6 @@ Reached via:
 - [same-side whip]
 - [same-side whip clockwise chain turn with leader turn into follow-me position righty palm-up position]
 - [right-side pass reverse whip]
-- [hustle whip]
 - [continuous basket whip into starter position]
 - [continuous whip]
 - [continuous whip into starter position]
@@ -63,20 +62,17 @@ Reached via:
 - [fold]
 - [piston-prepped dip]
 - [left-side inside chain turn to dip into starter position]
-- [righty left prep close left windup ccw turn walk around]
 
+[West Coast Swing]: ../_index.md
+[Handhold configurations]: _index.md
 [left-side inside chain turn]: ../left-side-pass/left-side%20inside%20chain%20turn.md
 [righty-down-out left-side pass inside chain turn right picture hold walk around into open position]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open%20position.md
-[Handhold configurations]: _index.md
-[West Coast Swing]: ../_index.md
-[righty left prep close left windup ccw turn walk around]: ../other/righty%20left%20prep%20close%20left%20windup%20ccw%20turn%20walk%20around.md
 [whip]: ../whip/whip.md
 [whip ride]: ../whip/whip-ride.md
 [whip with two outside turns into over-rotated open position]: ../whip/whip%20with%20two%20outside%20turns%20into%20over-rotated%20open%20position.md
 [same-side whip]: ../whip/same-side-whip.md
 [same-side whip clockwise chain turn with leader turn into follow-me position righty palm-up position]: ../whip/same-side-whip-clockwise-chain-turn-with-leader-turn-into-follow-me-position-right-hand-to-goofy-palm-up-position.md
 [right-side pass reverse whip]: ../whip/right-side-pass-reverse-whip.md
-[hustle whip]: ../whip/hustle%20whip.md
 [continuous basket whip into starter position]: ../whip/continuous-basket-whip-into-starter-position.md
 [continuous whip]: ../whip/continuous%20whip.md
 [continuous whip into starter position]: ../whip/continuous%20whip%20into%20starter%20position.md

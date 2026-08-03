@@ -24,28 +24,19 @@ Examples:
 - A crossed-down sugar push outside turn (sugar tuck) into a cross-up handhold.[^1]
 - A double handed sugar tuck with a left hand release into a [right] handhold.[^1]
 
-💃🏻🕺🏽 Related patterns:
+💃🏻🕺🏽 Next pattern:
 
-- [behind-the-back whip]
-- [sugar push left shoulder slide]
-- [sugar push lead inside pivot turn to righty position]
 - [head drape]
-- [righty sugar push shoulder catch into lefty]
 - [hairbrush]
-- [shadow position into sweetheart into lefty handhold]
 - [lefty fold RAG free spin]
 
 [^1]: This is a hypothetical move. I have not actually tried it. :smile_cat:
 
+[West Coast Swing]: ../_index.md
+[Handhold configurations]: _index.md
 [righty]: righty.md
 [behind-the-back whip]: ../whip/behind-the-back-whip.md
 [right]: right.md
-[Handhold configurations]: _index.md
-[West Coast Swing]: ../_index.md
-[sugar push left shoulder slide]: ../sugar-push/sugar-push-left-shoulder-slide.md
-[sugar push lead inside pivot turn to righty position]: ../sugar-push/sugar-push-lead-inside-pivot-turn-to-scout-position.md
 [head drape]: ../sugar-push/head%20drape.md
-[righty sugar push shoulder catch into lefty]: ../sugar-push/handshake-sugar-push-shoulder-catch-into-scout.md
 [hairbrush]: ../sugar-push/hairbrush.md
-[shadow position into sweetheart into lefty handhold]: ../left-side-pass/shadow-position-into-sweetheart-into-scout-handhold.md
 [lefty fold RAG free spin]: ../left-side-pass/lefty%20fold%20RAG%20free%20spin.md

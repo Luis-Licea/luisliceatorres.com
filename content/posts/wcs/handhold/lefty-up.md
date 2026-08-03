@@ -10,10 +10,6 @@ tags: West Coast Swing
 
 This is the same as the [righty] position with the [palm-up].
 
-💃🏻🕺🏽 Related patterns:
-
-- [sugar push left shoulder slide]
-
 [righty]: righty.md
 [palm-up]: palm-up.md
 [West Coast Swing]: ../_index.md
