@@ -21,9 +21,16 @@ Reached via:
 - [right-side pass into closed position]
 - [left-side inside chain turn into closed position]
 
-Leads to:
+💃🏻🕺🏽 Next pattern:
 
+- [left triple forward triple into starter position]
+- [forward tap forward triple]
 - [closed right-side pass redirect]
+- [lock the knee]
+- [left diagonal tap right diagonal tap]
+- [left collect-tap-return right collect-tap-return]
+- [left side pass outside pass turn into righty-down-out]
+- [closed fold]
 
 [closed]: closed.md
 [sugar push inside pivot turn into closed position]: ../sugar-push/sugar-push-inside-pivot-turn-to-closed-position.md
@@ -33,3 +40,10 @@ Leads to:
 [right left-side pass inside chain turn]: ../right-side-pass/right%20left-side%20inside%20chain%20turn.md
 [Positions]: _index.md
 [West Coast Swing]: ../_index.md
+[left triple forward triple into starter position]: ../starter-step/left-triple-forward-triple-into-starter-position.md
+[forward tap forward triple]: ../starter-step/forward%20tap%20forward%20triple.md
+[lock the knee]: ../pre-starter-step/lock-the-knee.md
+[left diagonal tap right diagonal tap]: ../pre-starter-step/left-diagonal-tap-right-diagonal-tap.md
+[left collect-tap-return right collect-tap-return]: ../pre-starter-step/left%20collect-tap-return%20right%20collect-tap-return.md
+[left side pass outside pass turn into righty-down-out]: ../left-side-pass/left-side-pass-outside-pass-turn-into-weird-handshake.md
+[closed fold]: ../left-side-pass/closed%20fold.md

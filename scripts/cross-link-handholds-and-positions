@@ -7,7 +7,8 @@ use util getRelativePath
 use util arrow
 use util definitionRegex
 
-# Handholds good, now work on positions
+# Also, remove unnecessary markdown links
+# Add `Reached via` section
 const skip = [ anchor general position preps sequences style turn two-beat-step ]
 
 # Can sequences be auto-generated?
@@ -75,7 +76,7 @@ export def main [
     cd-top-level
 
 
-    let handholdFiles = git ls-files 'content/posts/wcs/handhold/*.md' | lines
+    let handholdFiles = git ls-files 'content/posts/wcs/handhold/*.md' 'content/posts/wcs/position/*.md' | lines
 
     if ($remove) {
         $handholdFiles | each {|file| removeRelatedPatterns $file }
@@ -90,7 +91,7 @@ export def main [
 
     for file in $files {
         let fileLinkUrls = getFileMdLinks $file "- Start"
-        print $fileLinkUrls
+        # print $fileLinkUrls
         let fileTitle = getFileTitle $file
 
         for handholdFile in $handholdFiles {

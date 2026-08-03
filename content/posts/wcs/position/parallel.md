@@ -17,7 +17,40 @@ Reached via:
 - [contemporary hustle whip]
 - [right-side inside pass into parallel position]
 
+💃🏻🕺🏽 Next pattern:
+
+- [hustle whip outside turn]
+- [hustle whip leader outside pivot turn into righty position]
+- [hustle whip into left hammerlock walk-around]
+- [hustle whip]
+- [hustle whip outside pivot turn]
+- [hustle whip inside pass turn into parallel position]
+- [hustle whip inside pass turn into open position]
+- [car-wash whip]
+- [basket whip]
+- [basket whip with arm escape]
+- [basket whip with an spinning anchor]
+- [basket whip with an outside turn]
+- [two-arm turn-in]
+- [sugar push left shoulder slide]
+- [left side inside chain turn into wrap hip catch alternating chain turns]
+
 [contemporary hustle whip]: ../whip/contemporary%20hustle%20whip.md
 [right-side inside pass into parallel position]: ../right-side-pass/right-side%20inside%20pass%20into%20parallel%20position.md
 [Positions]: _index.md
 [West Coast Swing]: ../_index.md
+[hustle whip outside turn]: ../whip/hustle-whip-outside-turn.md
+[hustle whip leader outside pivot turn into righty position]: ../whip/hustle-whip-leader-outside-pivot-turn-into-handshake-position.md
+[hustle whip into left hammerlock walk-around]: ../whip/hustle-whip-into-left-hammerlock-walk-around.md
+[hustle whip]: ../whip/hustle%20whip.md
+[hustle whip outside pivot turn]: ../whip/hustle%20whip%20outside%20pivot%20turn.md
+[hustle whip inside pass turn into parallel position]: ../whip/hustle%20whip%20inside%20pass%20turn%20into%20parallel%20position.md
+[hustle whip inside pass turn into open position]: ../whip/hustle%20whip%20inside%20pass%20turn%20into%20open%20position.md
+[car-wash whip]: ../whip/car-wash-whip.md
+[basket whip]: ../whip/basket-whip.md
+[basket whip with arm escape]: ../whip/basket-whip-with-arm-escape.md
+[basket whip with an spinning anchor]: ../whip/basket-whip-with-an-spinning-anchor.md
+[basket whip with an outside turn]: ../whip/basket-whip-with-an-outside-turn.md
+[two-arm turn-in]: ../sugar-push/two-arm%20turn-in.md
+[sugar push left shoulder slide]: ../sugar-push/sugar-push-left-shoulder-slide.md
+[left side inside chain turn into wrap hip catch alternating chain turns]: ../left-side-pass/left-side-inside-chain-turn-into-wrap-hip-catch-alternating-chain-turns.md

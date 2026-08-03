@@ -17,13 +17,17 @@ Reached via:
 - [head drape into starter]
 - whip with an inside turn into starter position
 
-Leads to:
+💃🏻🕺🏽 Next pattern:
 
-- [left-side outside pass]
-- [left-side starter outside turn into a righty-down-out position] and [righty reverse whip]
-- [left-side starter inside chain turn into open position]
-- [fold]
 - [closed right-side pass redirect]
+- [left-side outside pass]
+- [fold]
+- [righty reverse whip]
+- [starter left-side pass redirect]
+- [left side pass outside pass turn into righty-down-out]
+- [left-side starter outside turn into a righty-down-out position]
+- [left-side starter inside chain turn into open position]
+- [left-side starter back-lead free spin]
 
 [closed]: closed.md
 [continuous whip into starter position]: ../whip/continuous%20whip%20into%20starter%20position.md
@@ -37,3 +41,6 @@ Leads to:
 [closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md
 [Positions]: _index.md
 [West Coast Swing]: ../_index.md
+[starter left-side pass redirect]: ../redirect/starter-left-side-pass-redirect.md
+[left side pass outside pass turn into righty-down-out]: ../left-side-pass/left-side-pass-outside-pass-turn-into-weird-handshake.md
+[left-side starter back-lead free spin]: ../left-side-pass/left-side%20starter%20back-lead%20free%20spin.md
