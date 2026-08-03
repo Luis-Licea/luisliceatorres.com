@@ -8,7 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Whips]
 
-- Start in a [open] [righty] hold.
+- Start in a [open] [righty] or [righty-down-out] hold.
 - Lead an [L-hook] between the 1 and 2. The follower should be facing 12 o'clock by the end of 2.
 - On 3& take your sweet time making sure you get into a proper [starter] position and placing your right wrist under the follower's armpit such that there is no gap.
 - On 4 step across the slot and propel the follower forward across the slot, not in an orbiting motion.
@@ -23,3 +23,4 @@ tags: West Coast Swing
 [open]: ../position/open.md
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
+[righty-down-out]: ../handhold/righty-down-out.md

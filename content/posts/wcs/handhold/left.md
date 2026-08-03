@@ -19,6 +19,7 @@ Reached via:
 
 💃🏻🕺🏽 Next pattern:
 
+- [x-shaped left-side pass]
 - [whip]
 - [whip ride]
 - [whip with two outside turns into over-rotated open position]
@@ -67,6 +68,7 @@ Reached via:
 [Handhold configurations]: _index.md
 [left-side inside chain turn]: ../left-side-pass/left-side%20inside%20chain%20turn.md
 [righty-down-out left-side pass inside chain turn right picture hold walk around into open position]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open%20position.md
+[x-shaped left-side pass]: ../left-side-pass/x-shaped-left-side-pass.md
 [whip]: ../whip/whip.md
 [whip ride]: ../whip/whip-ride.md
 [whip with two outside turns into over-rotated open position]: ../whip/whip%20with%20two%20outside%20turns%20into%20over-rotated%20open%20position.md

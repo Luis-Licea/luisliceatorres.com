@@ -15,13 +15,10 @@ Reached via:
 - [chuck turn into righty-down-out]
 - [apache whip]
 
-Leads to:
-
-- [hairbrush]
-- [righty reverse whip]
-
 💃🏻🕺🏽 Next pattern:
 
+- [righty reverse whip]
+- [hairbrush]
 - [righty-down-out left-side pass inside chain turn right picture hold walk around into open position]
 
 [West Coast Swing]: ../_index.md

@@ -14,6 +14,11 @@ Reached via:
 
 - Sugar tuck from [open] position
 
+💃🏻🕺🏽 Next pattern:
+
+- [right-side inside turn]
+
 [open]: ../position/open.md
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
+[right-side inside turn]: ../right-side-pass/right-side-inside-turn.md
