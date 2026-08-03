@@ -12,7 +12,7 @@ The leader and the follower are away from each other.
 
 - Opposite of [closed].
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
 - [whip]
 - [whip ride]

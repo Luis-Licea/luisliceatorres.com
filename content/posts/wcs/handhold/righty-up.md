@@ -14,7 +14,7 @@ Reached via:
 
 - [sugar push right shoulder slide]
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
 - [righty sugar push outside pivot turn]
 

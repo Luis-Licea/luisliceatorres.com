@@ -14,7 +14,7 @@ Reached via:
 
 - Sugar tuck from [open] position
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
 - [right-side inside turn]
 

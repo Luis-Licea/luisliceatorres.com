@@ -17,9 +17,8 @@ Reached via:
 - [left-side inside chain turn]
 - [righty-down-out left-side pass inside chain turn right picture hold walk around into open position]
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
-- [x-shaped left-side pass]
 - [whip]
 - [whip ride]
 - [whip with two outside turns into over-rotated open position]
@@ -57,6 +56,7 @@ Reached via:
 - [right-side pass redirect]
 - [right-side pass redirect to starter position]
 - [half whip]
+- [x-shaped left-side pass]
 - [right left-side inside chain turn into closed]
 - [left-side outside pass]
 - [left-side inside chain turn into closed position]

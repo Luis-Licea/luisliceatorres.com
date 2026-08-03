@@ -16,7 +16,7 @@ Reached via:
 
 - [right right-side inside turn]
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
 - [pass-through whip]
 - [car-wash whip]

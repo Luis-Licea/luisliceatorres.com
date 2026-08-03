@@ -21,7 +21,7 @@ Reached via:
 - [right-side pass into closed position]
 - [left-side inside chain turn into closed position]
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
 - [left triple forward triple into starter position]
 - [forward tap forward triple]

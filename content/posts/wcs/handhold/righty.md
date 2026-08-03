@@ -17,7 +17,7 @@ Reached via:
 - [right-side inside turn lead inside turn into righty position]
 - [sugar push right shoulder slide]
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
 - [righty reverse whip]
 - [righty whip neck wrap outside wrist clip down-out over down]

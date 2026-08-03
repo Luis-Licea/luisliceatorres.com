@@ -44,7 +44,7 @@ def getFileMdLinks [file: string, filter: string] {
 }
 
 
-const relatedPatterns = "💃🏻🕺🏽 Next pattern:\n\n"
+const relatedPatterns = "💃🏻🕺🏽 Leads to:\n\n"
 def addLink [file: string, linkLabel: string, linkUrl: string] {
     # let definition = '^(\[\^?\w.+?\]: .*)$'
     let definition = '(\[(\^\d|\w.+?)\]: .*)'

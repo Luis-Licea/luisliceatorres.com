@@ -24,7 +24,7 @@ Examples:
 - A crossed-down sugar push outside turn (sugar tuck) into a cross-up handhold.[^1]
 - A double handed sugar tuck with a left hand release into a [right] handhold.[^1]
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
 - [head drape]
 - [hairbrush]

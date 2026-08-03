@@ -17,17 +17,17 @@ Reached via:
 - [head drape into starter]
 - whip with an inside turn into starter position
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
-- [closed right-side pass redirect]
-- [left-side outside pass]
-- [fold]
 - [righty reverse whip]
 - [starter left-side pass redirect]
+- [closed right-side pass redirect]
 - [left side pass outside pass turn into righty-down-out]
+- [left-side outside pass]
 - [left-side starter outside turn into a righty-down-out position]
 - [left-side starter inside chain turn into open position]
 - [left-side starter back-lead free spin]
+- [fold]
 
 [closed]: closed.md
 [continuous whip into starter position]: ../whip/continuous%20whip%20into%20starter%20position.md

@@ -10,7 +10,7 @@ tags: West Coast Swing
 
 This is the same as the [righty] position with the [left-down-out] handhold.
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
 - [hairbrush]
 

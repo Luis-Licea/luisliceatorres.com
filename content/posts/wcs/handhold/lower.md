@@ -16,7 +16,7 @@ Suggested patterns:
 - [righty whip neck wrap outside wrist clip down-out over down]
 - [lower right-side pass rainbow]
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
 - [lower right-side pass rainbow]
 

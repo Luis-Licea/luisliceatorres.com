@@ -17,7 +17,7 @@ Reached via:
 - [contemporary hustle whip]
 - [right-side inside pass into parallel position]
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
 - [hustle whip outside turn]
 - [hustle whip leader outside pivot turn into righty position]

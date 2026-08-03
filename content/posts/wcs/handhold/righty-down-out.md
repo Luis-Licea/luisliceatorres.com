@@ -15,7 +15,7 @@ Reached via:
 - [chuck turn into righty-down-out]
 - [apache whip]
 
-💃🏻🕺🏽 Next pattern:
+💃🏻🕺🏽 Leads to:
 
 - [righty reverse whip]
 - [hairbrush]
