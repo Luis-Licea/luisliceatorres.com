@@ -23,7 +23,7 @@ Reached via:
 - [whip ride]
 - [whip with two outside turns into over-rotated open position]
 - [same-side whip]
-- [same-side whip clockwise chain turn with leader turn into follow-me position righty palm-up position]
+- [same-side whip clockwise chain turn with leader turn into follow-me position righty right-up position]
 - [right-side pass reverse whip]
 - [continuous basket whip into starter position]
 - [continuous whip]
@@ -71,7 +71,7 @@ Reached via:
 [whip ride]: ../whip/whip-ride.md
 [whip with two outside turns into over-rotated open position]: ../whip/whip%20with%20two%20outside%20turns%20into%20over-rotated%20open%20position.md
 [same-side whip]: ../whip/same-side-whip.md
-[same-side whip clockwise chain turn with leader turn into follow-me position righty palm-up position]: ../whip/same-side-whip-clockwise-chain-turn-with-leader-turn-into-follow-me-position-right-hand-to-goofy-palm-up-position.md
+[same-side whip clockwise chain turn with leader turn into follow-me position righty right-up position]: ../whip/same-side%20whip%20clockwise%20chain%20turn%20with%20leader%20turn%20into%20follow-me%20position%20righty%20right-up%20position.md
 [right-side pass reverse whip]: ../whip/right-side-pass-reverse-whip.md
 [continuous basket whip into starter position]: ../whip/continuous-basket-whip-into-starter-position.md
 [continuous whip]: ../whip/continuous%20whip.md

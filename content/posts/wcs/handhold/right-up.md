@@ -8,9 +8,11 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Handhold configurations]
 
-This is a mirror image of the [left] [palm-up] position.
+This is a mirror image of the [left] [left-up] position.
+
+- When the right hand points backwards, this means the elbow points up, as if saying follow me.
 
 [left]: left.md
-[palm-up]: palm-up.md
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
+[left-up]: left-up.md

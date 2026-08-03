@@ -8,9 +8,9 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Handhold configurations]
 
-This is the same as the [righty] position with the [palm-down].
+This is the same as the [righty] [right-down] position with the palm pointing down.
 
 [righty]: righty.md
-[palm-down]: palm-down.md
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
+[right-down]: right-down.md

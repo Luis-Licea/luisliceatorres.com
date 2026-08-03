@@ -10,7 +10,7 @@ tags: West Coast Swing
 
 Also known as a right-side pass.
 
-- Start in an [open] [left] [palm-down] position.
+- Start in an [open] [left] or [left-down] position.
 - step 1 is back and to the left,
 - step 2 is back and to the left to face 3 o'clock.
 - Do 3& traveling, not in place, towards 12:00 and 3:00.
@@ -24,7 +24,7 @@ Handwork
 - 5&6 lower your left hand to xiphoid-level so you will end up in an [open] position.
 
 [open]: ../position/open.md
-[palm-down]: ../handhold/palm-down.md
 [Right-side passes]: _index.md
 [West Coast Swing]: ../_index.md
 [left]: ../handhold/left.md
+[left-down]: ../handhold/left-down.md
