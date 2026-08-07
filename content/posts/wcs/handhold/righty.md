@@ -32,6 +32,7 @@ Reached via:
 - [righty left prep close left windup ccw turn walk around]
 - [trusty left-side pass]
 - [righty-down-out left-side pass inside chain turn right picture hold walk around into open]
+- [left-side inside chain turn]
 
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
@@ -51,3 +52,4 @@ Reached via:
 [righty left prep close left windup ccw turn walk around]: ../other/righty%20left%20prep%20close%20left%20windup%20ccw%20turn%20walk%20around.md
 [trusty left-side pass]: ../left-side-pass/trusty%20left-side%20pass.md
 [righty-down-out left-side pass inside chain turn right picture hold walk around into open]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open.md
+[left-side inside chain turn]: ../left-side-pass/left-side%20inside%20chain%20turn.md

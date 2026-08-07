@@ -21,6 +21,6 @@ Reached via:
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
 [righty]: righty.md
+[right-up]: right-up.md
 [sugar push right shoulder slide]: ../sugar-push/sugar-push-right-shoulder-slide.md
 [righty sugar push outside pivot turn]: ../sugar-push/handshake-sugar-push-outside-pivot-turn.md
-[right-up]: right-up.md

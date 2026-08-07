@@ -14,8 +14,8 @@ A leader [left hammerlock]. A [closed] position variation. The leader stands fac
 
 - [left shoulder-lock reverse whip]
 
+[West Coast Swing]: ../_index.md
+[Positions]: _index.md
 [left hammerlock]: left%20hammerlock.md
 [closed]: closed.md
-[Positions]: _index.md
-[West Coast Swing]: ../_index.md
 [left shoulder-lock reverse whip]: ../whip/left%20shoulder-lock%20reverse%20whip.md

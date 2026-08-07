@@ -63,6 +63,7 @@ The leader and the follower are away from each other.
 - [right-side inside turn into starter]
 - [right-side inside pass into parallel]
 - [right-side inside chain turn]
+- [right right-side inside turn]
 - [right left-side pass inside chain turn]
 - [right-side pass redirect]
 - [right-side pass redirect to starter]
@@ -86,9 +87,9 @@ The leader and the follower are away from each other.
 - [piston-prepped dip]
 - [left-side inside chain turn to dip into starter]
 
-[closed]: closed.md
-[Positions]: _index.md
 [West Coast Swing]: ../_index.md
+[Positions]: _index.md
+[closed]: closed.md
 [whip]: ../whip/whip.md
 [whip ride]: ../whip/whip-ride.md
 [whip with two outside turns into over-rotated open]: ../whip/whip%20with%20two%20outside%20turns%20into%20over-rotated%20open.md
@@ -138,6 +139,7 @@ The leader and the follower are away from each other.
 [right-side inside turn into starter]: ../right-side-pass/right-side%20inside%20turn%20into%20starter.md
 [right-side inside pass into parallel]: ../right-side-pass/right-side%20inside%20pass%20into%20parallel.md
 [right-side inside chain turn]: ../right-side-pass/right-side%20inside%20chain%20turn.md
+[right right-side inside turn]: ../right-side-pass/right%20right-side%20inside%20turn.md
 [right left-side pass inside chain turn]: ../right-side-pass/right%20left-side%20inside%20chain%20turn.md
 [right-side pass redirect]: ../redirect/right-side-pass-redirect.md
 [right-side pass redirect to starter]: ../redirect/right-side-pass-redirect-to-starter.md

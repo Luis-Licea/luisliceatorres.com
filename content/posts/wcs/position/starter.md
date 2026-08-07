@@ -29,18 +29,18 @@ Reached via:
 - [left-side starter back-lead free spin]
 - [fold]
 
+[West Coast Swing]: ../_index.md
+[Positions]: _index.md
 [closed]: closed.md
 [continuous whip into starter]: ../whip/continuous%20whip%20into%20starter.md
 [right-side inside turn into starter]: ../right-side-pass/right-side%20inside%20turn%20into%20starter.md
 [head drape into starter]: ../sugar-push/head%20drape%20into%20starter.md
+[righty reverse whip]: ../whip/handshake-reverse-whip.md
+[starter left-side pass redirect]: ../redirect/starter-left-side-pass-redirect.md
+[closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md
+[left side pass outside pass turn into righty-down-out]: ../left-side-pass/left-side-pass-outside-pass-turn-into-weird-handshake.md
 [left-side outside pass]: ../left-side-pass/left-side-outside-pass.md
 [left-side starter outside turn into a righty-down-out]: ../left-side-pass/left-side%20starter%20outside%20turn%20into%20a%20righty-down-out.md
-[righty reverse whip]: ../whip/handshake-reverse-whip.md
 [left-side starter inside chain turn into open]: ../left-side-pass/left-side%20starter%20inside%20chain%20turn%20into%20open.md
-[fold]: ../left-side-pass/fold.md
-[closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md
-[Positions]: _index.md
-[West Coast Swing]: ../_index.md
-[starter left-side pass redirect]: ../redirect/starter-left-side-pass-redirect.md
-[left side pass outside pass turn into righty-down-out]: ../left-side-pass/left-side-pass-outside-pass-turn-into-weird-handshake.md
 [left-side starter back-lead free spin]: ../left-side-pass/left-side%20starter%20back-lead%20free%20spin.md
+[fold]: ../left-side-pass/fold.md

@@ -18,7 +18,7 @@ Reached via:
 
 - [right-side inside turn]
 
-[open]: ../position/open.md
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
+[open]: ../position/open.md
 [right-side inside turn]: ../right-side-pass/right-side-inside-turn.md

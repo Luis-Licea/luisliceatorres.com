@@ -41,6 +41,7 @@ Reached via:
 - [sugar push lead inside pivot turn to righty]
 - [sugar push inside pivot turn]
 - [sugar push inside pivot turn into closed]
+- [no-triple sugar tuck]
 - [righty sugar push shoulder catch into lefty]
 - [chuck turn into righty-down-out]
 - [short right-side inside turn]
@@ -53,12 +54,15 @@ Reached via:
 - [right-side inside turn lead inside turn into righty]
 - [right-side inside turn into starter]
 - [right-side inside pass into parallel]
+- [right-side inside chain turn]
 - [right-side pass redirect]
 - [right-side pass redirect to starter]
 - [half whip]
 - [x-shaped left-side pass]
 - [right left-side inside chain turn into closed]
+- [left-side pass]
 - [left-side outside pass]
+- [left-side inside chain turn]
 - [left-side inside chain turn into closed]
 - [fold]
 - [piston-prepped dip]
@@ -68,7 +72,6 @@ Reached via:
 [Handhold configurations]: _index.md
 [left-side inside chain turn]: ../left-side-pass/left-side%20inside%20chain%20turn.md
 [righty-down-out left-side pass inside chain turn right picture hold walk around into open]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open.md
-[x-shaped left-side pass]: ../left-side-pass/x-shaped-left-side-pass.md
 [whip]: ../whip/whip.md
 [whip ride]: ../whip/whip-ride.md
 [whip with two outside turns into over-rotated open]: ../whip/whip%20with%20two%20outside%20turns%20into%20over-rotated%20open.md
@@ -91,6 +94,7 @@ Reached via:
 [sugar push lead inside pivot turn to righty]: ../sugar-push/sugar-push-lead-inside-pivot-turn-to-righty.md
 [sugar push inside pivot turn]: ../sugar-push/sugar-push-inside-pivot-turn.md
 [sugar push inside pivot turn into closed]: ../sugar-push/sugar-push-inside-pivot-turn-to-closed.md
+[no-triple sugar tuck]: ../sugar-push/no-triple-sugar-push.md
 [righty sugar push shoulder catch into lefty]: ../sugar-push/handshake-sugar-push-shoulder-catch-into-scout.md
 [chuck turn into righty-down-out]: ../sugar-push/chuck-turn-into-weird-handshake.md
 [short right-side inside turn]: ../right-side-pass/short-right-side-inside-turn.md
@@ -103,10 +107,13 @@ Reached via:
 [right-side inside turn lead inside turn into righty]: ../right-side-pass/right-side%20inside%20turn%20lead%20inside%20turn%20into%20righty.md
 [right-side inside turn into starter]: ../right-side-pass/right-side%20inside%20turn%20into%20starter.md
 [right-side inside pass into parallel]: ../right-side-pass/right-side%20inside%20pass%20into%20parallel.md
+[right-side inside chain turn]: ../right-side-pass/right-side%20inside%20chain%20turn.md
 [right-side pass redirect]: ../redirect/right-side-pass-redirect.md
 [right-side pass redirect to starter]: ../redirect/right-side-pass-redirect-to-starter.md
 [half whip]: ../other/half%20wip.md
+[x-shaped left-side pass]: ../left-side-pass/x-shaped-left-side-pass.md
 [right left-side inside chain turn into closed]: ../left-side-pass/right%20left-side%20inside%20chain%20turn%20into%20closed.md
+[left-side pass]: ../left-side-pass/left-side-pass.md
 [left-side outside pass]: ../left-side-pass/left-side-outside-pass.md
 [left-side inside chain turn into closed]: ../left-side-pass/left-side%20inside%20chain%20turn%20into%20closed.md
 [fold]: ../left-side-pass/fold.md
