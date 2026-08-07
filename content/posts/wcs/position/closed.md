@@ -17,13 +17,13 @@ In general, in a [closed] position, the leader's wrist should rest against the c
 Reached via:
 
 - [right left-side pass inside chain turn]
-- [sugar push inside pivot turn into closed position]
-- [right-side pass into closed position]
-- [left-side inside chain turn into closed position]
+- [sugar push inside pivot turn into closed]
+- [right-side pass into closed]
+- [left-side inside chain turn into closed]
 
 💃🏻🕺🏽 Leads to:
 
-- [left triple forward triple into starter position]
+- [left triple forward triple into starter]
 - [forward tap forward triple]
 - [closed right-side pass redirect]
 - [lock the knee]
@@ -33,14 +33,14 @@ Reached via:
 - [closed fold]
 
 [closed]: closed.md
-[sugar push inside pivot turn into closed position]: ../sugar-push/sugar-push-inside-pivot-turn-to-closed-position.md
-[right-side pass into closed position]: ../right-side-pass/right-side%20pass%20into%20closed%20position.md
-[left-side inside chain turn into closed position]: ../left-side-pass/left-side%20inside%20chain%20turn%20into%20closed%20position.md
+[sugar push inside pivot turn into closed]: ../sugar-push/sugar-push-inside-pivot-turn-to-closed-position.md
+[right-side pass into closed]: ../right-side-pass/right-side%20pass%20into%20closed%20position.md
+[left-side inside chain turn into closed]: ../left-side-pass/left-side%20inside%20chain%20turn%20into%20closed.md
 [closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md
 [right left-side pass inside chain turn]: ../right-side-pass/right%20left-side%20inside%20chain%20turn.md
 [Positions]: _index.md
 [West Coast Swing]: ../_index.md
-[left triple forward triple into starter position]: ../starter-step/left-triple-forward-triple-into-starter-position.md
+[left triple forward triple into starter]: ../starter-step/left-triple-forward-triple-into-starter-position.md
 [forward tap forward triple]: ../starter-step/forward%20tap%20forward%20triple.md
 [lock the knee]: ../pre-starter-step/lock-the-knee.md
 [left diagonal tap right diagonal tap]: ../pre-starter-step/left-diagonal-tap-right-diagonal-tap.md

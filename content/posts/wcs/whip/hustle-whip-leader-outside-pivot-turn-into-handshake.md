@@ -1,5 +1,5 @@
 ---
-title: "hustle whip leader outside pivot turn into righty position"
+title: "hustle whip leader outside pivot turn into righty"
 date: 2026-06-17T00:09:06-05:00
 description: ""
 categories: Dance

@@ -16,12 +16,12 @@ tags: West Coast Swing
 
 Next pattern suggestion:
 
-- [righty-down-out left-side pass inside chain turn right picture hold walk around into open position]
-- [sugar push inside pivot turn into closed position]
+- [righty-down-out left-side pass inside chain turn right picture hold walk around into open]
+- [sugar push inside pivot turn into closed]
 
 [righty]: ../handhold/righty.md
 [righty-up]: ../handhold/righty-up.md
-[righty-down-out left-side pass inside chain turn right picture hold walk around into open position]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open%20position.md
-[sugar push inside pivot turn into closed position]: sugar-push-inside-pivot-turn-to-closed-position.md
+[righty-down-out left-side pass inside chain turn right picture hold walk around into open]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open%20position.md
+[sugar push inside pivot turn into closed]: sugar-push-inside-pivot-turn-to-closed-position.md
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md
