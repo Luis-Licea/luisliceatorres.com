@@ -67,17 +67,17 @@ Reached via:
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
 [left-side inside chain turn]: ../left-side-pass/left-side%20inside%20chain%20turn.md
-[righty-down-out left-side pass inside chain turn right picture hold walk around into open]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open%20position.md
+[righty-down-out left-side pass inside chain turn right picture hold walk around into open]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open.md
 [x-shaped left-side pass]: ../left-side-pass/x-shaped-left-side-pass.md
 [whip]: ../whip/whip.md
 [whip ride]: ../whip/whip-ride.md
-[whip with two outside turns into over-rotated open]: ../whip/whip%20with%20two%20outside%20turns%20into%20over-rotated%20open%20position.md
+[whip with two outside turns into over-rotated open]: ../whip/whip%20with%20two%20outside%20turns%20into%20over-rotated%20open.md
 [same-side whip]: ../whip/same-side-whip.md
-[same-side whip clockwise chain turn with leader turn into follow-me position righty right-up]: ../whip/same-side%20whip%20clockwise%20chain%20turn%20with%20leader%20turn%20into%20follow-me%20position%20righty%20right-up%20position.md
+[same-side whip clockwise chain turn with leader turn into follow-me position righty right-up]: ../whip/same-side%20whip%20clockwise%20chain%20turn%20with%20leader%20turn%20into%20follow-me%20position%20righty%20right-up.md
 [right-side pass reverse whip]: ../whip/right-side-pass-reverse-whip.md
-[continuous basket whip into starter]: ../whip/continuous-basket-whip-into-starter-position.md
+[continuous basket whip into starter]: ../whip/continuous-basket-whip-into-starter.md
 [continuous whip]: ../whip/continuous%20whip.md
-[continuous whip into starter]: ../whip/continuous%20whip%20into%20starter%20position.md
+[continuous whip into starter]: ../whip/continuous%20whip%20into%20starter.md
 [behind-the-back whip]: ../whip/behind-the-back-whip.md
 [behind the back whip into shadow right shoulder catch]: ../whip/behind-the-back-whip-into-shadow-right-shoulder-catch.md
 [basket whip]: ../whip/basket-whip.md
@@ -88,23 +88,23 @@ Reached via:
 [sugar tuck chase]: ../sugar-push/sugar-tuck-chase.md
 [sugar push right shoulder slide]: ../sugar-push/sugar-push-right-shoulder-slide.md
 [sugar push outside pivot turn]: ../sugar-push/sugar-push-outside-pivot-turn.md
-[sugar push lead inside pivot turn to righty]: ../sugar-push/sugar-push-lead-inside-pivot-turn-to-scout-position.md
+[sugar push lead inside pivot turn to righty]: ../sugar-push/sugar-push-lead-inside-pivot-turn-to-righty.md
 [sugar push inside pivot turn]: ../sugar-push/sugar-push-inside-pivot-turn.md
-[sugar push inside pivot turn into closed]: ../sugar-push/sugar-push-inside-pivot-turn-to-closed-position.md
+[sugar push inside pivot turn into closed]: ../sugar-push/sugar-push-inside-pivot-turn-to-closed.md
 [righty sugar push shoulder catch into lefty]: ../sugar-push/handshake-sugar-push-shoulder-catch-into-scout.md
 [chuck turn into righty-down-out]: ../sugar-push/chuck-turn-into-weird-handshake.md
 [short right-side inside turn]: ../right-side-pass/short-right-side-inside-turn.md
 [right-side inside turn]: ../right-side-pass/right-side-inside-turn.md
-[right-side inside turn lead inside turn into open]: ../right-side-pass/right-side-inside-turn-lead-inside-turn-into-open-position.md
+[right-side inside turn lead inside turn into open]: ../right-side-pass/right-side-inside-turn-lead-inside-turn-into-open.md
 [right-side pass typewriter anchor]: ../right-side-pass/right-side%20pass%20typewriter%20anchor.md
-[right-side pass into closed]: ../right-side-pass/right-side%20pass%20into%20closed%20position.md
+[right-side pass into closed]: ../right-side-pass/right-side%20pass%20into%20closed.md
 [right-side outside leader turn into left shoulder-lock]: ../right-side-pass/right-side%20outside%20leader%20turn%20into%20left%20shoulder-lock.md
 [right-side outside chain turn]: ../right-side-pass/right-side%20outside%20chain%20turn.md
-[right-side inside turn lead inside turn into righty]: ../right-side-pass/right-side%20inside%20turn%20lead%20inside%20turn%20into%20righty%20position.md
-[right-side inside turn into starter]: ../right-side-pass/right-side%20inside%20turn%20into%20starter%20position.md
-[right-side inside pass into parallel]: ../right-side-pass/right-side%20inside%20pass%20into%20parallel%20position.md
+[right-side inside turn lead inside turn into righty]: ../right-side-pass/right-side%20inside%20turn%20lead%20inside%20turn%20into%20righty.md
+[right-side inside turn into starter]: ../right-side-pass/right-side%20inside%20turn%20into%20starter.md
+[right-side inside pass into parallel]: ../right-side-pass/right-side%20inside%20pass%20into%20parallel.md
 [right-side pass redirect]: ../redirect/right-side-pass-redirect.md
-[right-side pass redirect to starter]: ../redirect/right-side-pass-redirect-to-starter-position.md
+[right-side pass redirect to starter]: ../redirect/right-side-pass-redirect-to-starter.md
 [half whip]: ../other/half%20wip.md
 [right left-side inside chain turn into closed]: ../left-side-pass/right%20left-side%20inside%20chain%20turn%20into%20closed.md
 [left-side outside pass]: ../left-side-pass/left-side-outside-pass.md

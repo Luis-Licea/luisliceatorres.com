@@ -31,3 +31,4 @@ Around the world:
 [hustle whip outside pivot turn]: ../whip/hustle%20whip%20outside%20pivot%20turn.md
 [righty]: ../handhold/righty.md
 [trusty left-side pass]: ../left-side-pass/trusty%20left-side%20pass.md
+[roll in roll out]: ../left-side-pass/roll-in-roll-out.md

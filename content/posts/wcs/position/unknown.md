@@ -5,4 +5,9 @@ draft: true
 description: ""
 ---
 
+→ [West Coast Swing] → [Positions]
+
 Missing information.
+
+[West Coast Swing]: ../_index.md
+[Positions]: _index.md

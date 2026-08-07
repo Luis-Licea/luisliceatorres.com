@@ -19,3 +19,4 @@ tags: West Coast Swing
 [left-side outside pass]: ../left-side-pass/left-side-outside-pass.md
 [Right-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md

@@ -17,3 +17,5 @@ tags: West Coast Swing
 [closed]: ../position/closed.md
 [Left-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md
+[left]: ../handhold/left.md

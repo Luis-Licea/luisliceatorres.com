@@ -37,3 +37,5 @@ As for the handwork:
 [free spin]: free-spin.md
 [Left-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md
+[righty]: ../handhold/righty.md

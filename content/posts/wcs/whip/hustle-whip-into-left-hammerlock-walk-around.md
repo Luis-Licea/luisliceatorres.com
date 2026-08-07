@@ -17,3 +17,4 @@ tags: West Coast Swing
 [Whips]: _index.md
 [West Coast Swing]: ../_index.md
 [parallel]: ../position/parallel.md
+[left hammerlock]: ../position/left%20hammerlock.md

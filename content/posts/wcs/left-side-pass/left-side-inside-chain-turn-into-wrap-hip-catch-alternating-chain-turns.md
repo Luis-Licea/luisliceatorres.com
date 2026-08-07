@@ -54,3 +54,4 @@ The initial 7&8 inside chain turn is done with the left hand, but you must switc
 [starter]: ../position/starter.md
 [Left-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

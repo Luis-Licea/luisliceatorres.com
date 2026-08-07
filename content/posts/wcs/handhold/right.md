@@ -38,7 +38,7 @@ Reached via:
 [pass-through whip]: ../whip/pass-through%20whip.md
 [car-wash whip]: ../whip/car-wash-whip.md
 [sugar push left shoulder slide]: ../sugar-push/sugar-push-left-shoulder-slide.md
-[sugar push lead inside pivot turn to righty]: ../sugar-push/sugar-push-lead-inside-pivot-turn-to-scout-position.md
+[sugar push lead inside pivot turn to righty]: ../sugar-push/sugar-push-lead-inside-pivot-turn-to-righty.md
 [right sugar push outside pivot turn]: ../sugar-push/right%20sugar%20push%20outside%20pivot%20turn.md
 [right sugar push inside pivot turn]: ../sugar-push/right%20sugar%20push%20inside%20pivot%20turn.md
 [right right-side counterclockwise face-level whip]: ../right-side-pass/right%20right-side%20counterclockwise%20face-level%20whip.md

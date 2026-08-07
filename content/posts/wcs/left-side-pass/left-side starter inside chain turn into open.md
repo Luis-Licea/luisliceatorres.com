@@ -28,3 +28,4 @@ Whenever you are in a [closed] or [starter] position, your first two steps are h
 [open]: ../position/open.md
 [Left-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

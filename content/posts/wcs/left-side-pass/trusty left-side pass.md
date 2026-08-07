@@ -20,3 +20,4 @@ A pattern that Ray _Trusty_ taught me.
 [open]: ../position/open.md
 [Left-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[left]: ../handhold/left.md

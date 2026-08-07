@@ -36,7 +36,7 @@ Reached via:
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
 [open]: ../position/open.md
-[right-side inside turn lead inside turn into righty]: ../right-side-pass/right-side%20inside%20turn%20lead%20inside%20turn%20into%20righty%20position.md
+[right-side inside turn lead inside turn into righty]: ../right-side-pass/right-side%20inside%20turn%20lead%20inside%20turn%20into%20righty.md
 [sugar push right shoulder slide]: ../sugar-push/sugar-push-right-shoulder-slide.md
 [righty reverse whip]: ../whip/handshake-reverse-whip.md
 [righty whip neck wrap outside wrist clip down-out over down]: ../whip/handshake%20whip%20neck-wrap%20outside%20wrist%20clip%20weird%20over%20down.md
@@ -50,4 +50,4 @@ Reached via:
 [righty right-side outside chain turn]: ../right-side-pass/righty%20right-side%20outside%20chain%20turn.md
 [righty left prep close left windup ccw turn walk around]: ../other/righty%20left%20prep%20close%20left%20windup%20ccw%20turn%20walk%20around.md
 [trusty left-side pass]: ../left-side-pass/trusty%20left-side%20pass.md
-[righty-down-out left-side pass inside chain turn right picture hold walk around into open]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open%20position.md
+[righty-down-out left-side pass inside chain turn right picture hold walk around into open]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open.md

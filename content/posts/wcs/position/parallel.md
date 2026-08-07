@@ -36,15 +36,15 @@ Reached via:
 - [left side inside chain turn into wrap hip catch alternating chain turns]
 
 [contemporary hustle whip]: ../whip/contemporary%20hustle%20whip.md
-[right-side inside pass into parallel]: ../right-side-pass/right-side%20inside%20pass%20into%20parallel%20position.md
+[right-side inside pass into parallel]: ../right-side-pass/right-side%20inside%20pass%20into%20parallel.md
 [Positions]: _index.md
 [West Coast Swing]: ../_index.md
 [hustle whip outside turn]: ../whip/hustle-whip-outside-turn.md
-[hustle whip leader outside pivot turn into righty]: ../whip/hustle-whip-leader-outside-pivot-turn-into-handshake-position.md
+[hustle whip leader outside pivot turn into righty]: ../whip/hustle-whip-leader-outside-pivot-turn-into-handshake.md
 [hustle whip into left hammerlock walk-around]: ../whip/hustle-whip-into-left-hammerlock-walk-around.md
 [hustle whip]: ../whip/hustle%20whip.md
 [hustle whip outside pivot turn]: ../whip/hustle%20whip%20outside%20pivot%20turn.md
-[hustle whip inside pass turn into parallel]: ../whip/hustle%20whip%20inside%20pass%20turn%20into%20parallel%20position.md
+[hustle whip inside pass turn into parallel]: ../whip/hustle%20whip%20inside%20pass%20turn%20into%20parallel.md
 [hustle whip inside pass turn into open]: ../whip/hustle%20whip%20inside%20pass%20turn%20into%20open%20position.md
 [car-wash whip]: ../whip/car-wash-whip.md
 [basket whip]: ../whip/basket-whip.md

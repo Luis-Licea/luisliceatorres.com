@@ -21,3 +21,6 @@ Typically for an [free spin], you would use your right hand to lead a [left prep
 [free spin]: free-spin.md
 [Left-side passes]: _index.md
 [West Coast Swing]: ../_index.md
+[open]: ../position/open.md
+[left]: ../handhold/left.md
+[righty]: ../handhold/righty.md

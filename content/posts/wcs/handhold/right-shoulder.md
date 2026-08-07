@@ -13,4 +13,4 @@ An [open] position in which the leader has the back of his left hand touching hi
 [open]: ../position/open.md
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
-[hustle whip leader outside pivot turn into righty]: ../whip/hustle-whip-leader-outside-pivot-turn-into-handshake-position.md
+[hustle whip leader outside pivot turn into righty]: ../whip/hustle-whip-leader-outside-pivot-turn-into-handshake.md
