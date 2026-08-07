@@ -16,7 +16,7 @@ Hairbrush switcheroo:
 Right triplet:
 
 1. [right left-side pass inside chain turn]
-2. [roll-in-roll-out]
+2. [roll in roll out]
 3. [free spin]
 
 Around the world:

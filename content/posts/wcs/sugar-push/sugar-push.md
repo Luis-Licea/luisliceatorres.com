@@ -22,6 +22,7 @@ Connection:
 - On 4 push on left foot to ground core. [^2]
 - On 5&6 do an K-anchor step.
 - On 5&6 loosen your left arm post. [^4]
+- End in an [open] position.
 
 Elaboration:
 

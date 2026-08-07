@@ -14,7 +14,8 @@ tags: West Coast Swing
 - On 3 and 4, create compression with your left hand while leading the follower through an inside rotation. Also put your right forearm on the follower's right-side ribs and slightly push her towards 12:00 to redirect her.
 - On 3, collect-tap with your left foot while your weight is on your right foot.
 - On 4 move your left foot towards 12:00 so you return the left foot where to you left it on step 1, and put your weight on it and face 1:30; on 3 and 4, collect-tap-return.
-- On 5&6, anchor step. End in an [open] position.
+- On 5&6, anchor step.
+- End in an [open] [left] position.
 
 Note, if you do a 3&4 as the lead, there will be barely any weight on the & step when you stand on your left foot, so it is better to do a 3 and 4 with a collect-tap-return step.
 

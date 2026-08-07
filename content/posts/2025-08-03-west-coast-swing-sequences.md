@@ -62,7 +62,7 @@ This is a basic sequence, or choreography, designed to be danced to songs with 3
 
 16. passing tuck
 17. sugar push to right right-to-left handhold
-18. roll-in-roll-out
+18. roll in roll-out
 19. free spin to regular handhold
 20. basket whip
 

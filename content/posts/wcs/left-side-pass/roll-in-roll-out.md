@@ -11,6 +11,7 @@ tags: West Coast Swing
 It is similar to a [free spin].
 
 - Start in an [open] [right] handhold.
+- End in an [open] [right] position.
 
 [free spin]: free-spin.md
 [right]: ../handhold/right.md

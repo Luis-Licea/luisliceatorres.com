@@ -17,6 +17,7 @@ Not to be confused with the [behind-the-back whip].
   - put the follower's right hand behind her lower back
   - grab her right hand with your right hand into a [righty-down-out].
   - [Watch video](https://m.youtube.com/watch?v=fVUUG6ny4vI&pp=ygUbd2VzdCBjb2FzdCBzd2luZyB3ZWlyZCB3aGlw)
+- End in a [righty-down-out].
 
 Paraphrased advice from Damon D'Amico:
 

@@ -14,6 +14,7 @@ Also known as passing tuck.
 - Raise your left hand above her head by step 2 such that her right hand is in front and above her face with about 1 feet of distance.
 - On the 3&4 there should be some compression buildup so the highest compression happens on step 4 whenever you step into the slot and the follower begins the turn.
 - By step 6 the hands should go back down to about xiphoid-level.
+- End in an [open] [left].
 
 [open]: ../position/open.md
 [Left-side passes]: _index.md

@@ -18,7 +18,8 @@ A [right] unconnected [right-side inside chain turn].
 - On 3, back drop so that your backwards body movement causes the follower to rotate counter-clockwise.
 - On 4 don't walk into the slot if possible; step in place.
 - On 5, catch the follower's hand.
-- On 5&6 do an anchor step. You should end in a [open] position.
+- On 5&6 do an anchor step.
+- End in a [open] [left] or [open] [righty] position.
 
 [right]: ../handhold/right.md
 [right-side inside chain turn]: ../right-side-pass/right-side%20inside%20chain%20turn.md

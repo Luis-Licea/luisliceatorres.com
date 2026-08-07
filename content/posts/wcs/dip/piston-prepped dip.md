@@ -16,6 +16,7 @@ tags: West Coast Swing
 - On 4 hold the dip.
 - On 5 and 6 stand back up and lead the follower on a 180 deg clockwise turn into open position.
 - On 7&8 do an anchor step.
+- End in an [open] [left] position.
 
 [piston prep]: ../preps/piston.md
 [single-arm turn-in]: ../sugar-push/single-arm-turn-in.md

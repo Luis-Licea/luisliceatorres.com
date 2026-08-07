@@ -13,7 +13,9 @@ tags: West Coast Swing
 
 For the handwork,
 
-- on 3& you should see the follower's back, so place your right hand onto the followers left shoulder blade to achieve a [closed] position as the turn finishes and you step forward on 4.
+- On 3& you should see the follower's back, so place your right hand onto the followers left shoulder blade.
+- On 4 step forward as the turn finishes.
+- End in a [closed] position.
 
 [open]: ../position/open.md
 [left-side inside chain turn]: left-side%20inside%20chain%20turn.md

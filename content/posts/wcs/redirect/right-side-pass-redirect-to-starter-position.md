@@ -11,7 +11,7 @@ tags: West Coast Swing
 - Start in an [open] [left] handhold.
 - The same as a [right-side pass redirect] up to 5&6.
 - On 5&6 you step forward progressively to close the distance with the follower.
-- end in a [starter] position.
+- End in a [starter] position.
 
 Quickly going from facing 3:00 to 9:00 makes this pattern look dynamic.
 

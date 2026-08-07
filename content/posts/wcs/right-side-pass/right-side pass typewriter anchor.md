@@ -17,6 +17,7 @@ The footwork is the same as a [right-side pass] up to but not including 4.
 - On 5, point to the left with left foot.
 - On &, collect right foot.
 - On 6, point with right foot to the right and place foot down and move center of mass over right foot to create a body lead.
+- End in [unknown] position.
 
 [Right-side passes]: _index.md
 [West Coast Swing]: ../_index.md

@@ -17,7 +17,7 @@ tags: West Coast Swing
 - Step 5 does not have any rotation. Simply place your right foot next to your left foot.
 - Step 6 requires your left foot to step back so you go into the slot.
 - In steps 7&8 you are also stepping backward into the slot and offering your hand.
-- End in an [open] position.
+- End in an [open] [left] or [open] [righty].
 
 [car-wash whip]: car-wash-whip.md
 [right]: ../handhold/right.md

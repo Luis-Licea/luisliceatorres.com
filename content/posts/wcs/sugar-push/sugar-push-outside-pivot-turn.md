@@ -17,6 +17,7 @@ Also known as a Sugar Tuck.
 - On 3&4 do the rock step while slightly pressing into the followers raised hand. The follower should press your hand back with the same amount of force to achieve compression.
 - The turn should begin immediately on 4 after the compression was created on 3& and movement forwards has begun.
 - The turn should be completed in one beat so there is time for the follower to anchor on the 5&6.
+- End in an [unknown] position.
 
 [Sugar pushes]: _index.md
 [West Coast Swing]: ../_index.md

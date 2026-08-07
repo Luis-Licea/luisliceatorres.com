@@ -16,6 +16,7 @@ A regular [left-side pass] has a slot that looks like a line. This pattern has a
 - On 3&4, do a do back triple with your frame moving along the 2:00 -- 8:00 slot.
 - On 4 your left foot and frame should be pointing at 8:00.
 - On 5&6 do a dramatic side check. Step toward 9:00 while angling your frame to point to 4:00. This will require you to move your right shoulder inwards towards 4:00 for dramatic effect. Straighten your left leg on the 5 while bending your right leg and twisting. As a rule of thumb, only one knee should be bent at a time.
+- End in an [open] [left] position.
 
 [left-side pass]: left-side-pass.md
 [open]: ../position/open.md

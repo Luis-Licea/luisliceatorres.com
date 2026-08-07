@@ -23,7 +23,8 @@ Handwork:
 - 2 is looking at the watch
 - 3&4 is going over the follower's head with the left hand, as if drawing an upside-down U over the follower. The left-hand should finish at the follower right-shoulder level.
 - On 4 open your left hand to release the follower's hand and raise your right arm straight up as you walk into the slot. The follower's arm should be pressed against your right rib by 5, right under the lifted right arm.
-- On 5&6 lower your right arm smoothly as if surfing on a wave so you will end in a [righty] position.
+- On 5&6 lower your right arm smoothly as if surfing on a wave.
+- End in a [righty] position.
 
 - You may opt to do feminine handwork on the 4 5&6.
 - The handwork does

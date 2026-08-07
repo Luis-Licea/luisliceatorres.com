@@ -19,21 +19,21 @@ tags: West Coast Swing
 
 This pattern has three exits:
 
-- hip-lead inside chain turn into [closed] position:
+- hip-lead inside chain turn to [closed]:
 - on 11&12 pull on the left hip with your right hand while you turn counter-clockwise from 6 to 3 o'clock and step to the left of the slot.
 - As the follower turns, keep your hand connected to the hip while maintaining force in the 12 o'clock direction, causing her to walk past you.
 - Then use your left hand to grab her right hand.
 - On 13&14 do an anchor step.
-- End in an [open] position.
+- End in an [closed] position.
 
-- hip-lead inside chain turn into left side redirect into open position:
+- hip-lead inside chain turn into left side redirect to open left:
 - on 11&12 pull on the left hip with your right hand.
 - As the follower turns, keep your hand connected to the hip.
 - As she turns and her back becomes visible, slide your hand from the right hip to the right armpit and catch the latissiums dorsi, absorbing the angular momentum.
-- End in an [open] position.
+- End in an [open] [left] position.
 - Perform a triple step on 13&14 to get on the right foot.
 
-- hip-lead inside chain turn into a left-side dip into [closed] position:
+- hip-lead inside chain turn into a left-side dip to [starter]:
 - on 11&12 pull on the left hip with your right hand while you turn counter-clockwise from 6 to 3 o'clock and step to the left of the slot.
 - As she turns and her back becomes visible, slide your hand from the right hip to the right armpit and catch the latissiums dorsi, but to not absorb the angular momentum so she gets wrapped into your right arm as you lean to the right, causing a dip on 13.
 - On 14 unwrap the hand while standing up, causing the follower to face 12 o'clock.

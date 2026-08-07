@@ -15,7 +15,7 @@ Alternative name: Back-to-neck hand-slide
 - Duck and slide under the right arm from a hammerlock position.
 - On 5&6 you may skip the triple.
 - By 6 you should be perpendicular to the follower, looking at 9 o'clock.
-- You should end in [righty] position.
+- End in [righty] position.
 
 [righty]: ../handhold/righty.md
 [Sugar pushes]: _index.md
