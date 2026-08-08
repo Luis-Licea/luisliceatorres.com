@@ -75,7 +75,7 @@ export def main [] {
         if ($definitions | is-empty) {
             continue
         }
-        print $file
+        # print $file
         for definition in $definitions {
             # print $definition.attrs
             if $definition.attrs.label in $title2file {
