@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Handhold configurations]
+→ [West Coast Swing] → [Handholds]
 
 This is the same as the [righty] position with the [left-down-out] handhold.
 
@@ -19,7 +19,7 @@ This is the same as the [righty] position with the [left-down-out] handhold.
 - [righty sugar tuck wrist clip]
 
 [West Coast Swing]: ../_index.md
-[Handhold configurations]: _index.md
+[Handholds]: _index.md
 [righty]: righty.md
 [left-down-out]: left-down-out.md
 [hairbrush]: ../sugar-push/hairbrush.md

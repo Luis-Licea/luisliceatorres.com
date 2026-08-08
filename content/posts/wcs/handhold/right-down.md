@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Handhold configurations]
+→ [West Coast Swing] → [Handholds]
 
 Leader right to follower left handhold.
 
@@ -14,5 +14,5 @@ A [right] handhold where the leader's right-hand ring and middle fingers (pointi
 
 [left]: left.md
 [West Coast Swing]: ../_index.md
-[Handhold configurations]: _index.md
+[Handholds]: _index.md
 [right]: right.md

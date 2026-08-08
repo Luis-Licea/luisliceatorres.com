@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Handhold configurations]
+→ [West Coast Swing] → [Handholds]
 
 Leader left to follower left handhold.
 
@@ -41,7 +41,7 @@ Examples:
 [^1]: This is a hypothetical move. I have not actually tried it. :smile_cat:
 
 [West Coast Swing]: ../_index.md
-[Handhold configurations]: _index.md
+[Handholds]: _index.md
 [righty]: righty.md
 [behind-the-back whip]: ../whip/behind-the-back-whip.md
 [right]: right.md

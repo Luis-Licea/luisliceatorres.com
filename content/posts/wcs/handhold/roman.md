@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Handhold configurations]
+→ [West Coast Swing] → [Handholds]
 
 Similar to a [righty], but rather than grasping the palm, you grasp the wrist.
 
@@ -15,6 +15,6 @@ Similar to a [righty], but rather than grasping the palm, you grasp the wrist.
 - [half whip]
 
 [righty]: righty.md
-[Handhold configurations]: _index.md
+[Handholds]: _index.md
 [West Coast Swing]: ../_index.md
 [half whip]: ../other/half%20wip.md

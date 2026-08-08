@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Handhold configurations]
+→ [West Coast Swing] → [Handholds]
 
 This is a two-handed cross-handhold. The left hand is in a [lefty] handshake under the right hand in a [righty] handshake.
 
@@ -21,7 +21,7 @@ Suggested patterns:
 - [lower right-side pass rainbow]
 
 [West Coast Swing]: ../_index.md
-[Handhold configurations]: _index.md
+[Handholds]: _index.md
 [lefty]: lefty.md
 [righty]: righty.md
 [righty sugar tuck wrist clip]: ../sugar-push/handshake%20sugar%20tuck%20wrist%20clip.md

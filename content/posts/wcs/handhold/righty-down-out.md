@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Handhold configurations]
+→ [West Coast Swing] → [Handholds]
 
 This is the same as the [righty] position with the [left-down-out] handhold.
 
@@ -30,7 +30,7 @@ Reached via:
 - [left-side inside chain turn]
 
 [West Coast Swing]: ../_index.md
-[Handhold configurations]: _index.md
+[Handholds]: _index.md
 [righty]: righty.md
 [left-down-out]: left-down-out.md
 [chuck turn into righty-down-out]: ../sugar-push/chuck-turn-into-weird-handshake.md

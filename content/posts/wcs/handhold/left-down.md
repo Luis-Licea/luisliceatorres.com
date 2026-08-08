@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Handhold configurations]
+→ [West Coast Swing] → [Handholds]
 
 The leader's ring and middle fingers point down. The hand looks like the sign of horns.
 
@@ -19,6 +19,6 @@ Reached via:
 - [right-side inside turn]
 
 [West Coast Swing]: ../_index.md
-[Handhold configurations]: _index.md
+[Handholds]: _index.md
 [open]: ../position/open.md
 [right-side inside turn]: ../right-side-pass/right-side-inside-turn.md

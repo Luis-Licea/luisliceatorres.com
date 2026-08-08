@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Handhold configurations]
+→ [West Coast Swing] → [Handholds]
 
 Leader left to follower right handhold.
 
@@ -101,7 +101,7 @@ Reached via:
 - [piston-prepped dip]
 
 [West Coast Swing]: ../_index.md
-[Handhold configurations]: _index.md
+[Handholds]: _index.md
 [left-side inside chain turn]: ../left-side-pass/left-side%20inside%20chain%20turn.md
 [righty-down-out left-side pass inside chain turn right picture hold walk around into open]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open.md
 [whip]: ../whip/whip.md

@@ -6,7 +6,7 @@ categories: Dance
 tags: West Coast Swing
 ---
 
-→ [West Coast Swing] → [Handhold configurations]
+→ [West Coast Swing] → [Handholds]
 
 Leader right to follower left handhold.
 
@@ -44,7 +44,7 @@ Reached via:
 - [roll in roll out]
 
 [West Coast Swing]: ../_index.md
-[Handhold configurations]: _index.md
+[Handholds]: _index.md
 [open]: ../position/open.md
 [right right-side inside turn]: ../right-side-pass/right%20right-side%20inside%20turn.md
 [pass-through whip]: ../whip/pass-through%20whip.md
