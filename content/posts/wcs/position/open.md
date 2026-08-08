@@ -87,6 +87,58 @@ The leader and the follower are away from each other.
 - [piston-prepped dip]
 - [left-side inside chain turn to dip into starter]
 
+💃🏻🕺🏽 Reached via:
+
+- [whip]
+- [whip ride]
+- [whip with two outside turns into over-rotated open]
+- [same-side whip]
+- [right-side pass reverse whip]
+- [pass-through whip]
+- [left shoulder-lock reverse whip]
+- [hustle whip]
+- [hustle whip inside pass turn into open left]
+- [righty reverse whip]
+- [decapitation whip]
+- [continuous whip]
+- [car-wash whip]
+- [basket whip]
+- [basket whip with an spinning anchor]
+- [basket whip with an outside turn]
+- [sugar tuck pirouette]
+- [sugar push]
+- [sugar push inside pivot turn]
+- [no-triple sugar tuck]
+- [mirrored inside pivot turn]
+- [right-side inside turn]
+- [right-side inside turn lead inside turn into open]
+- [right-side outside chain turn]
+- [right-side inside chain turn]
+- [right right-side inside turn]
+- [right left-side pass inside chain turn]
+- [right-side pass redirect]
+- [closed right-side pass redirect]
+- [lock the knee]
+- [left diagonal tap right diagonal tap]
+- [righty left prep close left windup ccw turn walk around]
+- [j-hook close half whip right windup free spin]
+- [x-shaped left-side pass]
+- [trusty left-side pass]
+- [shadow position into sweetheart into lefty handhold]
+- [roll in roll out]
+- [righty-down-out left-side pass inside chain turn right picture hold walk around into open]
+- [lefty fold RAG free spin]
+- [left-side pass]
+- [left-side outside pass]
+- [left-side starter inside chain turn into open]
+- [left-side starter back-lead free spin]
+- [left-side inside chain turn]
+- [free spin]
+- [free spin pivot leader turn]
+- [fold]
+- [closed fold]
+- [piston-prepped dip]
+
 [West Coast Swing]: ../_index.md
 [Positions]: _index.md
 [closed]: closed.md
@@ -162,3 +214,13 @@ The leader and the follower are away from each other.
 [fold]: ../left-side-pass/fold.md
 [piston-prepped dip]: ../dip/piston-prepped%20dip.md
 [left-side inside chain turn to dip into starter]: ../dip/left-side-inside-chain-turn-to-dip-into-starter.md
+[left shoulder-lock reverse whip]: ../whip/left%20shoulder-lock%20reverse%20whip.md
+[hustle whip]: ../whip/hustle%20whip.md
+[hustle whip inside pass turn into open left]: ../whip/hustle%20whip%20inside%20pass%20turn%20into%20open%20left.md
+[closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md
+[trusty left-side pass]: ../left-side-pass/trusty%20left-side%20pass.md
+[righty-down-out left-side pass inside chain turn right picture hold walk around into open]: ../left-side-pass/righty-down-out%20left-side%20pass%20inside%20chain%20turn%20right%20picture%20hold%20walk%20around%20into%20open.md
+[lefty fold RAG free spin]: ../left-side-pass/lefty%20fold%20RAG%20free%20spin.md
+[left-side starter inside chain turn into open]: ../left-side-pass/left-side%20starter%20inside%20chain%20turn%20into%20open.md
+[left-side starter back-lead free spin]: ../left-side-pass/left-side%20starter%20back-lead%20free%20spin.md
+[closed fold]: ../left-side-pass/closed%20fold.md

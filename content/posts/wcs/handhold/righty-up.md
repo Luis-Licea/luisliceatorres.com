@@ -18,6 +18,10 @@ Reached via:
 
 - [righty sugar push outside pivot turn]
 
+💃🏻🕺🏽 Reached via:
+
+- [sugar push right shoulder slide]
+
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
 [righty]: righty.md

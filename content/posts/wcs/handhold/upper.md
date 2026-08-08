@@ -10,6 +10,10 @@ tags: West Coast Swing
 
 This is a two-handed cross-handhold. The left hand is in a [lefty] handshake over the right hand in a [righty] handshake.
 
+💃🏻🕺🏽 Reached via:
+
+- [lower right-side pass rainbow]
+
 [righty]: righty.md
 [Handhold configurations]: _index.md
 [West Coast Swing]: ../_index.md

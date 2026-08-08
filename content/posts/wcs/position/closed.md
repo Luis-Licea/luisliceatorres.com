@@ -32,6 +32,15 @@ Reached via:
 - [left side pass outside pass turn into righty-down-out]
 - [closed fold]
 
+💃🏻🕺🏽 Reached via:
+
+- [sugar push inside pivot turn into closed]
+- [lock the knee]
+- [left diagonal tap right diagonal tap]
+- [right left-side inside chain turn into closed]
+- [left side inside chain turn into wrap hip catch alternating chain turns]
+- [left-side inside chain turn into closed]
+
 [West Coast Swing]: ../_index.md
 [Positions]: _index.md
 [closed]: closed.md
@@ -47,3 +56,5 @@ Reached via:
 [left collect-tap-return right collect-tap-return]: ../pre-starter-step/left%20collect-tap-return%20right%20collect-tap-return.md
 [left side pass outside pass turn into righty-down-out]: ../left-side-pass/left-side-pass-outside-pass-turn-into-weird-handshake.md
 [closed fold]: ../left-side-pass/closed%20fold.md
+[right left-side inside chain turn into closed]: ../left-side-pass/right%20left-side%20inside%20chain%20turn%20into%20closed.md
+[left side inside chain turn into wrap hip catch alternating chain turns]: ../left-side-pass/left-side-inside-chain-turn-into-wrap-hip-catch-alternating-chain-turns.md

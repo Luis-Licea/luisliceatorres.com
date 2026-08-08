@@ -31,6 +31,18 @@ Reached via:
 - [free spin]
 - [free spin pivot leader turn]
 
+💃🏻🕺🏽 Reached via:
+
+- [hustle whip outside turn]
+- [hustle whip]
+- [right sugar push outside pivot turn]
+- [right sugar push inside pivot turn]
+- [head drape]
+- [hairbrush]
+- [right right-side inside turn]
+- [right left-side pass inside chain turn]
+- [roll in roll out]
+
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
 [open]: ../position/open.md
@@ -46,3 +58,7 @@ Reached via:
 [roll in roll out]: ../left-side-pass/roll-in-roll-out.md
 [free spin]: ../left-side-pass/free-spin.md
 [free spin pivot leader turn]: ../left-side-pass/free-spin-pivot-leader-turn.md
+[hustle whip outside turn]: ../whip/hustle-whip-outside-turn.md
+[hustle whip]: ../whip/hustle%20whip.md
+[head drape]: ../sugar-push/head%20drape.md
+[hairbrush]: ../sugar-push/hairbrush.md

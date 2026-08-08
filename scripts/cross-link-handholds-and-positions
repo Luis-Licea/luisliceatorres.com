@@ -30,7 +30,7 @@ def getFileMdLinks [file: string, filter: string] {
             let starts = open --raw $file | parse -r $"\(?s\)($filter)\(.*\)$"
             if ($starts | is-empty) {
                 error make {
-                    msg: $"No starting position: ($file)"
+                    msg: $"No starting/ending position: ($file)"
                 }
             }
             # print $starts

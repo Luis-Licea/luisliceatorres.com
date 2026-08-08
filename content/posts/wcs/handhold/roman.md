@@ -10,6 +10,10 @@ tags: West Coast Swing
 
 Similar to a [righty], but rather than grasping the palm, you grasp the wrist.
 
+💃🏻🕺🏽 Reached via:
+
+- [half whip]
+
 [righty]: righty.md
 [Handhold configurations]: _index.md
 [West Coast Swing]: ../_index.md

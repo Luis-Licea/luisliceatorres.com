@@ -68,6 +68,38 @@ Reached via:
 - [piston-prepped dip]
 - [left-side inside chain turn to dip into starter]
 
+💃🏻🕺🏽 Reached via:
+
+- [whip]
+- [whip ride]
+- [same-side whip]
+- [right-side pass reverse whip]
+- [pass-through whip]
+- [left shoulder-lock reverse whip]
+- [hustle whip]
+- [hustle whip inside pass turn into open left]
+- [car-wash whip]
+- [basket whip]
+- [basket whip with an spinning anchor]
+- [basket whip with an outside turn]
+- [sugar tuck pirouette]
+- [no-triple sugar tuck]
+- [right-side outside chain turn]
+- [right-side inside chain turn]
+- [right-side pass redirect]
+- [righty left prep close left windup ccw turn walk around]
+- [x-shaped left-side pass]
+- [trusty left-side pass]
+- [lefty fold RAG free spin]
+- [left-side pass]
+- [left-side outside pass]
+- [left-side starter inside chain turn into open]
+- [left-side starter back-lead free spin]
+- [left-side inside chain turn]
+- [free spin]
+- [closed fold]
+- [piston-prepped dip]
+
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
 [left-side inside chain turn]: ../left-side-pass/left-side%20inside%20chain%20turn.md
@@ -119,3 +151,15 @@ Reached via:
 [fold]: ../left-side-pass/fold.md
 [piston-prepped dip]: ../dip/piston-prepped%20dip.md
 [left-side inside chain turn to dip into starter]: ../dip/left-side-inside-chain-turn-to-dip-into-starter.md
+[pass-through whip]: ../whip/pass-through%20whip.md
+[left shoulder-lock reverse whip]: ../whip/left%20shoulder-lock%20reverse%20whip.md
+[hustle whip]: ../whip/hustle%20whip.md
+[hustle whip inside pass turn into open left]: ../whip/hustle%20whip%20inside%20pass%20turn%20into%20open%20left.md
+[car-wash whip]: ../whip/car-wash-whip.md
+[righty left prep close left windup ccw turn walk around]: ../other/righty%20left%20prep%20close%20left%20windup%20ccw%20turn%20walk%20around.md
+[trusty left-side pass]: ../left-side-pass/trusty%20left-side%20pass.md
+[lefty fold RAG free spin]: ../left-side-pass/lefty%20fold%20RAG%20free%20spin.md
+[left-side starter inside chain turn into open]: ../left-side-pass/left-side%20starter%20inside%20chain%20turn%20into%20open.md
+[left-side starter back-lead free spin]: ../left-side-pass/left-side%20starter%20back-lead%20free%20spin.md
+[free spin]: ../left-side-pass/free-spin.md
+[closed fold]: ../left-side-pass/closed%20fold.md

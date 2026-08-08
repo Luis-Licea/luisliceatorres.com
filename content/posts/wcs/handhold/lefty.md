@@ -30,6 +30,14 @@ Examples:
 - [hairbrush]
 - [lefty fold RAG free spin]
 
+💃🏻🕺🏽 Reached via:
+
+- [behind-the-back whip]
+- [sugar push left shoulder slide]
+- [sugar push lead inside pivot turn to righty]
+- [righty sugar push shoulder catch into lefty]
+- [shadow position into sweetheart into lefty handhold]
+
 [^1]: This is a hypothetical move. I have not actually tried it. :smile_cat:
 
 [West Coast Swing]: ../_index.md
@@ -40,3 +48,7 @@ Examples:
 [head drape]: ../sugar-push/head%20drape.md
 [hairbrush]: ../sugar-push/hairbrush.md
 [lefty fold RAG free spin]: ../left-side-pass/lefty%20fold%20RAG%20free%20spin.md
+[sugar push left shoulder slide]: ../sugar-push/sugar-push-left-shoulder-slide.md
+[sugar push lead inside pivot turn to righty]: ../sugar-push/sugar-push-lead-inside-pivot-turn-to-righty.md
+[righty sugar push shoulder catch into lefty]: ../sugar-push/handshake-sugar-push-shoulder-catch-into-scout.md
+[shadow position into sweetheart into lefty handhold]: ../left-side-pass/shadow-position-into-sweetheart-into-scout-handhold.md

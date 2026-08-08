@@ -35,6 +35,13 @@ Reached via:
 - [sugar push left shoulder slide]
 - [left side inside chain turn into wrap hip catch alternating chain turns]
 
+💃🏻🕺🏽 Reached via:
+
+- [hustle whip]
+- [hustle whip inside pass turn into parallel]
+- [contemporary hustle whip]
+- [right-side inside pass into parallel]
+
 [West Coast Swing]: ../_index.md
 [Positions]: _index.md
 [contemporary hustle whip]: ../whip/contemporary%20hustle%20whip.md

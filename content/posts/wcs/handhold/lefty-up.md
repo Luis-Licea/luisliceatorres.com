@@ -10,6 +10,10 @@ tags: West Coast Swing
 
 This is the same as the [righty] position with the [right-up].
 
+💃🏻🕺🏽 Reached via:
+
+- [sugar push left shoulder slide]
+
 [righty]: righty.md
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md

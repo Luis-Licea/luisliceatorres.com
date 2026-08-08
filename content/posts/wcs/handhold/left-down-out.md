@@ -10,6 +10,10 @@ tags: West Coast Swing
 
 The leader’s left-hand ring and middle fingers point to the left at 9:00 while the leader faces 12:00.
 
+💃🏻🕺🏽 Reached via:
+
+- [hustle whip outside pivot turn]
+
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
 [hustle whip outside pivot turn]: ../whip/hustle%20whip%20outside%20pivot%20turn.md

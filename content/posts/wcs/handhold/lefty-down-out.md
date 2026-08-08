@@ -14,8 +14,13 @@ This is the same as the [righty] position with the [left-down-out] handhold.
 
 - [hairbrush]
 
+💃🏻🕺🏽 Reached via:
+
+- [righty sugar tuck wrist clip]
+
 [West Coast Swing]: ../_index.md
 [Handhold configurations]: _index.md
 [righty]: righty.md
 [left-down-out]: left-down-out.md
 [hairbrush]: ../sugar-push/hairbrush.md
+[righty sugar tuck wrist clip]: ../sugar-push/handshake%20sugar%20tuck%20wrist%20clip.md
