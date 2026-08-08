@@ -7,8 +7,14 @@ use util getRelativePath
 use util arrow
 use util definitionRegex
 
+# Programmatically ensure posts specify:
+# - start position (or unknown)
+# - end position (or unknown)
+# - beats (and extensions)
+# - rhythm (with weight changes)  ss qqs qqs, or  (b=1 q=1/4 h=1/2)  or ss qqs qqs or step step traveling-triple anchor-triple
 # Also, remove unnecessary markdown links
 # Add `Reached via` section
+# Fix dead links
 const skip = [ anchor general position preps sequences style turn two-beat-step ]
 
 # Can sequences be auto-generated?
@@ -44,30 +50,32 @@ def getFileMdLinks [file: string, filter: string] {
 }
 
 
-const relatedPatterns = "💃🏻🕺🏽 Leads to:\n\n"
-def addLink [file: string, linkLabel: string, linkUrl: string] {
+const reachedVia = "💃🏻🕺🏽 Reached via:\n\n"
+const leadsTo = "💃🏻🕺🏽 Leads to:\n\n"
+def addLink [file: string, linkLabel: string, linkUrl: string, section: string] {
     # let definition = '^(\[\^?\w.+?\]: .*)$'
     let definition = '(\[(\^\d|\w.+?)\]: .*)'
     # let link = $"[($linkLabel)]: ($linkUrl)"
     let label = $"- [($linkLabel)]"
     mut content = open --raw $file
-    if ($relatedPatterns not-in $content) {
-        $content = $content | str replace --regex --multiline $definition $"($relatedPatterns)\n$0"
+    if ($section not-in $content) {
+        # Add the section
+        $content = $content | str replace --regex --multiline $definition $"($section)\n$0"
     } else {
-        let relatedPatternLinks = $content | parse -r $"\(?s\)($relatedPatterns)\(.*?\)\(\\s\\s)" | get capture0.0
+        let relatedPatternLinks = $content | parse -r $"\(?s\)($section)\(.*?\)\(\\s\\s)" | get capture0.0
         # print $relatedPatternLinks
         if ($label in $relatedPatternLinks) {
             return
         }
     }
 
-    $content = $content | str replace --multiline $relatedPatterns $"($relatedPatterns)($label)\n"
+    $content = $content | str replace --multiline $section $"($section)($label)\n"
     $content | save --force  $file
 }
 
 
 def removeRelatedPatterns [file: string] {
-    open --raw $file | str replace -r -m $"\(?s\)($relatedPatterns)\(.*?\)\(\\s\\s\)" "" | save $file --force
+    open --raw $file | str replace -r -m $"\(?s\)($leadsTo)\(.*?\)\(\\s\\s\)" "" | save $file --force
 }
 
 export def main [
@@ -76,29 +84,35 @@ export def main [
     cd-top-level
 
 
-    let handholdFiles = git ls-files 'content/posts/wcs/handhold/*.md' 'content/posts/wcs/position/*.md' | lines
+    let handholdAndPositionFiles = git ls-files 'content/posts/wcs/handhold/*.md' 'content/posts/wcs/position/*.md' | lines
 
     if ($remove) {
-        $handholdFiles | each {|file| removeRelatedPatterns $file }
+        $handholdAndPositionFiles | each {|file| removeRelatedPatterns $file }
         return
     }
 
     # let handholdTitles = getFileTitles $handholdFiles
     let files = mdFiles
-        | where ($it not-in $handholdFiles)
+        | where ($it not-in $handholdAndPositionFiles)
         | where ((basename (dirname $it)) not-in $skip)
         | where (basename $it) != _index.md
 
     for file in $files {
-        let fileLinkUrls = getFileMdLinks $file "- Start"
+        let fileStartLinks = getFileMdLinks $file "- Start in"
+        let fileEndLinks = getFileMdLinks $file "- End in"
         # print $fileLinkUrls
         let fileTitle = getFileTitle $file
 
-        for handholdFile in $handholdFiles {
-            let file2HandholdLink = getRelativePath  $file $handholdFile
-            if $file2HandholdLink in $fileLinkUrls {
-                let handhold2FileLink = getRelativePath  $handholdFile $file
-                addLink $handholdFile $fileTitle $handhold2FileLink
+        for handholdOrPositionFile in $handholdAndPositionFiles {
+            let file2HandholdLink = getRelativePath  $file $handholdOrPositionFile
+            if $file2HandholdLink in $fileEndLinks {
+                let handholdPosition2FileLink = getRelativePath  $handholdOrPositionFile $file
+                addLink $handholdOrPositionFile $fileTitle $handholdPosition2FileLink $reachedVia
+            }
+
+            if $file2HandholdLink in $fileStartLinks {
+                let handholdPosition2FileLink = getRelativePath  $handholdOrPositionFile $file
+                addLink $handholdOrPositionFile $fileTitle $handholdPosition2FileLink $leadsTo
             }
         }
     }
