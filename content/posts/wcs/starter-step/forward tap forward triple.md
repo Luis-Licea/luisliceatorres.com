@@ -8,7 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Starter steps]
 
-- Start in [closed] position.
+- Start in a [closed] position.
 - On 1 do a tap with your left foot.
 - On 2 step forward with your left foot such that it points at 10 o'clock.
   - Notice how it was 2 beats but only one weight change.

@@ -11,7 +11,7 @@ tags: West Coast Swing
 - Start in an [open] [right] position.
 - The footwork for the leader is the same as in a [right-side inside turn].
 - The handwork is the mirrored equivalent from a [left-side outside pass].
-- End end in a [open] [right] position.
+- End in a [open] [right] position.
 
 [right]: ../handhold/right.md
 [right-side inside turn]: right-side-inside-turn.md

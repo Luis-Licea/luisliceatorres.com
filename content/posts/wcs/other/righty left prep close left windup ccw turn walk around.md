@@ -7,7 +7,7 @@ description: ""
 → [West Coast Swing] → [Other]
 
 - Start in an [open] [righty] position.
-- Start facing 9:00 while the follower faces 6:00.
+- Begin facing 9:00 while the follower faces 6:00.
 - On 1, step towards 6:00 with the left foot.
 - On 1.5, [left prep] to turn the follower counterclockwise 0.75 turns to go from facing 6:00 to facing 9:00
 - On 2, step towards 12:00 with the right foot, standing split weight (this makes the pattern close)

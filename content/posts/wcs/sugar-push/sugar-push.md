@@ -40,7 +40,7 @@ Connection:
 
 Footwork:
 
-- Start with weight on right foot.
+- Begin with weight on right foot.
 - There are 12 knee flexes. At the knee flexes two and four are independent of each other.
 
 [open]: ../position/open.md

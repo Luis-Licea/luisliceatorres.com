@@ -11,7 +11,7 @@ tags: West Coast Swing
 - Start in [closed] position.
 - A [fold] from [closed] position.
 - On 1 and 2 steps backwards because you're in close position you need two steps backwards instead of one.
-- End an [open] [left] position.
+- End in an [open] [left] position.
 
 [fold]: fold.md
 [closed]: ../position/closed.md
