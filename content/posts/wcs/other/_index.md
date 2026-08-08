@@ -11,3 +11,4 @@ A pattern that is not a [sugar push], [right-side pass], [left-side pass], [whip
 [left-side pass]: ../left-side-pass/left-side-pass.md
 [whip]: ../whip/whip.md
 [sugar push]: ../sugar-push/sugar-push.md
+[right-side pass]: ../right-side-pass/right-side%20pass.md

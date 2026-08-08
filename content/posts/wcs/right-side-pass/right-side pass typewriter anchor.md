@@ -24,3 +24,4 @@ The footwork is the same as a [right-side pass] up to but not including 4.
 [open]: ../position/open.md
 [left]: ../handhold/left.md
 [unknown]: ../position/unknown.md
+[right-side pass]: right-side%20pass.md

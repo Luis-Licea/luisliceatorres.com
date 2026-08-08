@@ -75,3 +75,4 @@ From Luke:
 [open]: ../position/open.md
 [General]: _index.md
 [West Coast Swing]: ../_index.md
+[right-side pass]: ../right-side-pass/right-side%20pass.md
