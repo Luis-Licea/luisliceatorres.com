@@ -9,7 +9,7 @@ tags: West Coast Swing
 → [West Coast Swing] → [Whips]
 
 - Start in a [open] [left] position.
-- The footwork and handwork are exactly the same as a [whip with an outside turn] up to an including step 6.
+- The footwork and handwork are exactly the same as a [whip outside chain turn] up to an including step 6.
 - A common error is to begin leading the outside turn before 6 rather than at the end of 6. Perform a whip with two outside turns.
 - On 7 step forward towards 12 o'clock such that your right foot points at 3 o'clock while leading one full outside pivot turn with the left hand,
 - On 8 lead another outside pivot turn while you turn to face 3 o'clock.
