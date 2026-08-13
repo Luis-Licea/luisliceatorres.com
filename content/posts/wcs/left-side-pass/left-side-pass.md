@@ -8,6 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Left-side passes]
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in an [open] [left] position.
 - On 1, for the footwork, step backwards and to the right 45 degrees counter-clockwise
 - on step 2 step step backwards and to the right 45 degrees counter-clockwise.

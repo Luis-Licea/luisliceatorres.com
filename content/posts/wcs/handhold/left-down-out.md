@@ -18,4 +18,3 @@ The leader’s left-hand ring and middle fingers point to the left at 9:00 while
 [Handholds]: _index.md
 [hustle whip outside pivot turn]: ../whip/hustle%20whip%20outside%20pivot%20turn.md
 [behind-the-back whip]: ../whip/behind-the-back-whip.md
-[left side pass outside pass turn into righty-down-out]: ../left-side-pass/left-side-pass-outside-pass-turn-into-weird-handshake.md

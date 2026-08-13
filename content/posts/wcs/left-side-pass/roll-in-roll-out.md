@@ -10,6 +10,7 @@ tags: West Coast Swing
 
 It is similar to a [free spin].
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in an [open] [right] handhold.
 - End in an [open] [right] position.
 

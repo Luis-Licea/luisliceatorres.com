@@ -8,6 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Left-side passes]
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in an [open] [left] position.
 - The footwork and most of the handwork is the same as a [left-side inside chain turn].
 

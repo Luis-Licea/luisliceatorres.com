@@ -8,6 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Left-side passes]
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in an [open] [right] position.
 - This pattern is identical to the [free spin] up to step 3&.
 - On 3& the follower faces 9 o'clock.

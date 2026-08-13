@@ -8,6 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Left-side passes]
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in [closed] position.
 - A [fold] from [closed] position.
 - On 1 and 2 steps backwards because you're in close position you need two steps backwards instead of one.

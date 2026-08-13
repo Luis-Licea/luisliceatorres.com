@@ -8,10 +8,11 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Whips]
 
+- The rhythm is ss qq (ss)n s (4 + 2n beats).
 - Start in an [open] [left] position.
 - Do a regular whip, then on 3& you should be in a [starter] position with your left foot free to step across on 4.
-- On 4 step across with your foot pointing at 9 o'clock, not 12 o'clock,
-- so on 5 you can use your right foot to propel yourself on a 0.5 clockwise turn so your body, face, and feet face 3 o'clock.
+- On 4, step across with your foot pointing at 9:00, not 12:00.
+- On 5 use your right foot to propel yourself on a 0.5 clockwise turn so your body, face, and right foot face 3:00.
   - It is very important to perform steps 4 and 5 as a single, fluid motion.
 - Then keep stepping across, as if repeating steps 4 and 5, alternating between facing 9 o'clock and 3 o'clock.
   - Make sure that you are not making an orbiting motion.

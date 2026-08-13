@@ -10,6 +10,7 @@ tags: West Coast Swing
 
 Whenever you are in a [closed] or [starter] position, your first two steps are half the length, so the [left prep] for the inside chain turn will happen on 2 rather than between 1 and 2. [^2]
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in a [starter] position.
 - Steps 1, 2, and 3& are done while facing 9 o'clock.
 - Step 1 is to 6 o'clock.

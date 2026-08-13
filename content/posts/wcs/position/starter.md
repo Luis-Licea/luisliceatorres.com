@@ -22,7 +22,7 @@ Reached via:
 - [righty reverse whip]
 - [starter left-side pass redirect]
 - [closed right-side pass redirect]
-- [left side pass outside pass turn into righty-down-out]
+- [left-side pass outside pass turn into righty-down-out]
 - [left-side outside pass]
 - [left-side starter outside turn into a righty-down-out]
 - [left-side starter inside chain turn into open]
@@ -52,7 +52,7 @@ Reached via:
 [righty reverse whip]: ../whip/handshake-reverse-whip.md
 [starter left-side pass redirect]: ../redirect/starter-left-side-pass-redirect.md
 [closed right-side pass redirect]: ../redirect/closed%20right-side-pass%20redirect.md
-[left side pass outside pass turn into righty-down-out]: ../left-side-pass/left-side-pass-outside-pass-turn-into-weird-handshake.md
+[left-side pass outside pass turn into righty-down-out]: ../left-side-pass/left-side%20pass%20outside%20pass%20turn%20into%20righty-down-out.md
 [left-side outside pass]: ../left-side-pass/left-side-outside-pass.md
 [left-side starter outside turn into a righty-down-out]: ../left-side-pass/left-side%20starter%20outside%20turn%20into%20a%20righty-down-out.md
 [left-side starter inside chain turn into open]: ../left-side-pass/left-side%20starter%20inside%20chain%20turn%20into%20open.md

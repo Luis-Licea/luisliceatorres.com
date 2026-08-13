@@ -8,6 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Left-side passes]
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in a [starter] position.
 - On 1, is to lead the follower towards 6 o'clock using a flat right hand.
 - On 1.5 lead the follower towards 7 o'clock with the palm of your right hand, which is the equivalent of the [left prep].

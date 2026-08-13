@@ -10,6 +10,7 @@ tags: West Coast Swing
 
 A [right] unconnected [right-side inside chain turn].
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in a [right] [open] position.
 - The footwork is the same as in a [left-side pass].
 - On 1.5 [left prep].

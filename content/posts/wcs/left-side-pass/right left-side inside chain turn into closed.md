@@ -8,6 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Left-side passes]
 
+- The rhythm is ss qqs qqs (6 beats).
 - A pattern that [Bob Bowlby] and Joan Peeples taught me.
 - Start in an [open] [left] handhold.
 - On 1, prep on line with the follower's shoulder.

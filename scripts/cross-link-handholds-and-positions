@@ -7,11 +7,13 @@ use util getRelativePath
 use util arrow
 use util definitionRegex
 
-# Programmatically ensure posts specify:
-# - start position (or unknown)
-# - end position (or unknown)
-# - beats (and extensions)
-# - rhythm (with weight changes)  ss qqs qqs, or  (b=1 q=1/4 h=1/2)  or ss qqs qqs or step step traveling-triple anchor-triple
+# Programmatically ensure posts:
+# - Have "Leads to:" section
+# - Have "Reached via:" section
+# - Have start position
+# - Have end position
+# - Have rhythm breakdown and beat count
+# - Have style types (neutral, hip hop, smooth, bluesy)
 # Also, remove unnecessary markdown links
 # Add `Reached via` section
 # Fix dead links
@@ -23,6 +25,15 @@ def getFileTitle [file: string] {
         open $file | where type == yaml | first | get attrs.value | from yaml | get title
 }
 
+def verifyString [file: string, string: string] {
+    let matches = open --raw $file | parse -r $"\(?s\)($string)\(.*\)$"
+    if ($matches | is-empty) {
+        error make {
+            msg: $"No pattern '($string)' found in : ($file)"
+        }
+    }
+    return $matches;
+}
 
 def getFileMdLinks [file: string, filter: string] {
         if ($filter | is-not-empty) {
@@ -30,7 +41,7 @@ def getFileMdLinks [file: string, filter: string] {
             let starts = open --raw $file | parse -r $"\(?s\)($filter)\(.*\)$"
             if ($starts | is-empty) {
                 error make {
-                    msg: $"No starting/ending position: ($file)"
+                    msg: $"No pattern '($filter)' found in : ($file)"
                 }
             }
             # print $starts
@@ -98,8 +109,14 @@ export def main [
         | where (basename $it) != _index.md
 
     for file in $files {
-        let fileStartLinks = getFileMdLinks $file "- Start in"
-        let fileEndLinks = getFileMdLinks $file "- End in"
+        let matches = verifyString $file '- The rhythm is (.*) \((.*)\)'
+        if ($matches.capture0?.0 | is-empty) or ($matches.capture1?.0 | is-empty) {
+            error make {
+                msg: $"Missing pattern rhythm in file: ($file)"
+            }
+        }
+        let fileStartLinks = getFileMdLinks $file '- Start in'
+        let fileEndLinks = getFileMdLinks $file '- End in'
         # print $fileLinkUrls
         let fileTitle = getFileTitle $file
 

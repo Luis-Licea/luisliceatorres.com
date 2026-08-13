@@ -8,6 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Left-side passes]
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in a [parallel] position.
 - Step 1 is back and to the right.
 - On 2 step back and face 9 o'clock.

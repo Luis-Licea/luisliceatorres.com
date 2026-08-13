@@ -8,6 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Left-side passes]
 
+- The rhythm is ss qqs (ss)n qqs (6 + 2n beats).
 - In summary, lead an inside chain turn and then go into a [right picture] position and then do a two-step walk-around before anchoring back.
 - Start in a [righty] or a [righty-down-out] handhold.
 - On steps 1 and 2, lead two steps back and [left prep] a [left-side pass inside chain turn].

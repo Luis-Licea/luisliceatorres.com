@@ -29,7 +29,7 @@ Reached via:
 - [lock the knee]
 - [left diagonal tap right diagonal tap]
 - [left collect-tap-return right collect-tap-return]
-- [left side pass outside pass turn into righty-down-out]
+- [left-side pass outside pass turn into righty-down-out]
 - [closed fold]
 
 💃🏻🕺🏽 Reached via:
@@ -54,7 +54,7 @@ Reached via:
 [lock the knee]: ../pre-starter-step/lock-the-knee.md
 [left diagonal tap right diagonal tap]: ../pre-starter-step/left-diagonal-tap-right-diagonal-tap.md
 [left collect-tap-return right collect-tap-return]: ../pre-starter-step/left%20collect-tap-return%20right%20collect-tap-return.md
-[left side pass outside pass turn into righty-down-out]: ../left-side-pass/left-side-pass-outside-pass-turn-into-weird-handshake.md
+[left-side pass outside pass turn into righty-down-out]: ../left-side-pass/left-side%20pass%20outside%20pass%20turn%20into%20righty-down-out.md
 [closed fold]: ../left-side-pass/closed%20fold.md
 [right left-side inside chain turn into closed]: ../left-side-pass/right%20left-side%20inside%20chain%20turn%20into%20closed.md
 [left side inside chain turn into wrap hip catch alternating chain turns]: ../left-side-pass/left-side-inside-chain-turn-into-wrap-hip-catch-alternating-chain-turns.md

@@ -78,8 +78,6 @@ This page is meant to create new front matter boiler plate for Hugo posts.
             title: ${title.value}
             date: ${getLocalISOTime()}
             description: ""
-categories: Dance
-tags: West Coast Swing
             categories: Dance
             tags: West Coast Swing
             ---
