@@ -80,7 +80,7 @@ Reached via:
 [basket whip with arm escape]: ../whip/basket-whip-with-arm-escape.md
 [sugar push lead outside pivot turn to righty]: ../sugar-push/sugar-push-lead-outside-pivot-turn-to-righty.md
 [sugar push clockwise duck to righty]: ../sugar-push/sugar-push-clockwise-duck-to-handshake.md
-[j-hook close half whip right windup free spin]: ../other/j-hook%20close%20half%20whip%20free%20spin.md
+[j-hook close half whip right windup free spin]: ../other/j-hook%20close%20half%20whip%20right%20windup%20free%20spin.md
 [lefty fold RAG free spin]: ../left-side-pass/lefty%20fold%20RAG%20free%20spin.md
 [left-side starter back-lead free spin]: ../left-side-pass/left-side%20starter%20back-lead%20free%20spin.md
 [free spin]: ../left-side-pass/free-spin.md

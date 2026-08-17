@@ -10,6 +10,7 @@ tags: West Coast Swing
 
 A regular [left-side pass] has a slot that looks like a line. This pattern has a slot that looks like an _X_.
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in an [open] [left] position.
 - On 1, step towards 6:00 with left leg such that your left foot and frame point at 9:00. Bend your left should so your arm still points at 6:00. You do not want your left arm to stick out straight at 9:00.
 - On 2, step back towards 2:00 with the right leg to create texture.

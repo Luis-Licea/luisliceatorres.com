@@ -1,9 +1,6 @@
 ---
 title: "half whip"
 date: 2026-06-26T00:41:17-05:00
-params:
-  beats: 4
-  rhythm: 1 1 1 1
 description: ""
 categories: Dance
 tags: West Coast Swing
@@ -11,6 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Other]
 
+- The rhythm is ss ss (4 beats).
 - Start in an [open] [left] position.
 - On 1, step back with the left foot.
 - On 2, step back, left, and outside of the slot while giving a [j-hook] prep.

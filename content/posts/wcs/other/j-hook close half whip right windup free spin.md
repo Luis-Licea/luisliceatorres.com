@@ -3,14 +3,12 @@ title: "j-hook close half whip right windup free spin"
 date: 2026-07-23T23:58:32-05:00
 description: ""
 categories: Dance
-tags:
-  - West Coast Swing
-  - ss ss qqs qqs
-  - 8 beat
+tags: West Coast Swing
 ---
 
 → [West Coast Swing] → [Other]
 
+- The rhythm is ss ss qqs qqs (8 beats).
 - Start in an [open] position
 - On 1, step back with the left foot
 - On 1, [j-hook]

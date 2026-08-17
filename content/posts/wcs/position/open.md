@@ -199,7 +199,7 @@ The leader and the follower are away from each other.
 [left diagonal tap right diagonal tap]: ../pre-starter-step/left-diagonal-tap-right-diagonal-tap.md
 [left collect-tap-return right collect-tap-return]: ../pre-starter-step/left%20collect-tap-return%20right%20collect-tap-return.md
 [righty left prep close left windup ccw turn walk around]: ../other/righty%20left%20prep%20close%20left%20windup%20ccw%20turn%20walk%20around.md
-[j-hook close half whip right windup free spin]: ../other/j-hook%20close%20half%20whip%20free%20spin.md
+[j-hook close half whip right windup free spin]: ../other/j-hook%20close%20half%20whip%20right%20windup%20free%20spin.md
 [half whip]: ../other/half%20wip.md
 [x-shaped left-side pass]: ../left-side-pass/x-shaped-left-side-pass.md
 [shadow position into sweetheart into lefty handhold]: ../left-side-pass/shadow-position-into-sweetheart-into-scout-handhold.md

@@ -10,6 +10,7 @@ tags: West Coast Swing
 
 A pattern that Ray _Trusty_ taught me.
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in a [righty] position.
 - On 1, step back while turning 90 degrees counter-clockwise.
 - On 2, turn 90 degrees counter-clockwise so the follower is facing your back. As you perform the half turn, bring your right hand over your right shoulder and then drop the follower's hand on your shoulder.
