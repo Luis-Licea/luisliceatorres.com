@@ -10,6 +10,7 @@ tags: West Coast Swing
 
 - Also known as a right-side underarm pass or a right-side pass.
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in a [open] [right] position.
 - The footwork for the leader is the same as in a right-side pass.
 - The handwork is the mirrored equivalent from a [left-side outside pass].

@@ -8,6 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Right-side passes]
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in an [open] [right] position.
 - The footwork for the leader is the same as in a [right-side inside turn].
 - The handwork is the mirrored equivalent from a [left-side outside pass].

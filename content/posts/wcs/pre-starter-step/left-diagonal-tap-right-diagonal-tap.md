@@ -8,9 +8,15 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Pre-starter steps]
 
-- Start in an [open] or [closed] position.
-- On 1 do a tap step diagonally forward at 11 o'clock with your left foot and on 2 bring your left foot diagonally backward so you step in place and change weight onto your right leg.
-- On 3 do tap step diagonally forward at 1 o'clock with your right foot and on 4 step diagonally backward with your right foot so you step in place as you change weight onto your left leg. You should be in the original position. Note that tap steps do not require a weight change, meaning that a 4-beat groove cycle only requires 2 weight changes.
+- The rhythm is (ss ss)n (4n beats).
+- The timing and weight changes are the same as in a [left collect-tap-return right collect-tap-return], but you tap diagonally rather than toward [neutral] position.
+- Start in an [open] or [closed], [right-footed] or [split-weight] position.
+- On 1 do a tap step diagonally forward at 11 o'clock with your left foot.
+- On 2 bring your left foot diagonally backward back to [neutral] and change weight onto your left leg.
+- On 3 do tap step diagonally forward at 1 o'clock with your right foot.
+- on 4 step diagonally backward back to [neutral] and change weight onto your right leg.
+- You should be in the original position.
+- Note that tap steps do not require a weight change, meaning that a 4-beat groove cycle only requires 2 weight changes.
 - End in an [open] or [closed] position, accordingly.
 
 This groove can be turned into a [forward tap forward triple].

@@ -1,9 +1,6 @@
 ---
 title: "lower right-side pass rainbow"
 date: 2026-06-27T15:48:51-05:00
-params:
-  beats: 6
-  rhythm: ss qqs qqs
 description: ""
 categories: Dance
 tags: West Coast Swing
@@ -11,6 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Right-side passes]
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in an [lower] handhold.
 - On 1, step back with lef foot. 2 lead a whip with your left hand.
 - On 2, do a [j-hook] prep.

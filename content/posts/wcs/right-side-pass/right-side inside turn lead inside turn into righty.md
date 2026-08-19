@@ -10,6 +10,7 @@ tags: West Coast Swing
 
 A variation of the [right-side inside turn].
 
+- The rhythm is ss qqs qqs (6 beats).
 - Start in an [open] [left] position
 - On 1, step back and to the left
 - On 2, step back and to the left to face 3 o'clock.
