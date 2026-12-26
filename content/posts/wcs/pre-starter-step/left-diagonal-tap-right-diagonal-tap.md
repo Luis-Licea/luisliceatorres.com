@@ -26,3 +26,7 @@ This groove can be turned into a [forward tap forward triple].
 [forward tap forward triple]: ../starter-step/forward%20tap%20forward%20triple.md
 [Pre-starter steps]: _index.md
 [West Coast Swing]: ../_index.md
+[left collect-tap-return right collect-tap-return]: left%20collect-tap-return%20right%20collect-tap-return.md
+[neutral]: ../position/neutral.md
+[right-footed]: ../position/right-footed.md
+[split-weight]: ../position/split-weight.md

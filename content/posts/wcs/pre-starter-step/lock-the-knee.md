@@ -8,6 +8,7 @@ tags: West Coast Swing
 
 → [West Coast Swing] → [Pre-starter steps]
 
+- The rhythm is (ss ss)n (4n beats).
 - Start in an [open] or [closed] position.
 - On 1 put your weight on your right foot and hip, place your left foot at 10:30 about 1 foot away from your center of mass. Use your right hip to counter-balance your left foot for style.
 - On 2, flex your left calve and bend your left knee so only the ball of your left foot touches the floor while still maintaining your weight on your right foot.

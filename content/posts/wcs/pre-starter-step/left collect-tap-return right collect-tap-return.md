@@ -30,3 +30,6 @@ tags: West Coast Swing
 [starter]: ../position/starter.md
 [Pre-starter steps]: _index.md
 [West Coast Swing]: ../_index.md
+[right-footed]: ../position/right-footed.md
+[split-weight]: ../position/split-weight.md
+[left triple forward triple into starter]: ../starter-step/left-triple-forward-triple-into-starter.md

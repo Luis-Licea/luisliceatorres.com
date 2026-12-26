@@ -6,4 +6,9 @@ categories: Dance
 tags: West Coast Swing
 ---
 
+→ [West Coast Swing] → [Positions]
+
 The follower stands to the left of the leader.
+
+[West Coast Swing]: ../_index.md
+[Positions]: _index.md
